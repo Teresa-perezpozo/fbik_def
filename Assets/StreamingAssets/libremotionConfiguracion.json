@@ -1,0 +1,9 @@
+{
+  "samplingFrequency": 90,
+  "recordHMD": true,
+  "recordControllers": true,
+  "recordHands": false,
+  "enableC3D": true,
+  "enableUpload": false,
+  "uploadUrl": "https://tu-backend.com/api"
+}

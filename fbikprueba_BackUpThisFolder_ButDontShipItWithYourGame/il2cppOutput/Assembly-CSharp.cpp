@@ -4,22 +4,142 @@
 
 
 
+template <typename R>
+struct GenericVirtualFuncInvoker0
+{
+	typedef R (*Func)(void*, const RuntimeMethod*);
 
+	static inline R Invoke (const RuntimeMethod* method, RuntimeObject* obj)
+	{
+		VirtualInvokeData invokeData;
+		il2cpp_codegen_get_generic_virtual_invoke_data(method, obj, &invokeData);
+		return ((Func)invokeData.methodPtr)(obj, invokeData.method);
+	}
+};
+struct InterfaceActionInvoker0
+{
+	typedef void (*Action)(void*, const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		((Action)invokeData.methodPtr)(obj, invokeData.method);
+	}
+};
+
+struct Action_1_tFAB0B519749BBE2B7AAD946105FAE8116636A8BC;
+struct Action_1_tEACFE9A51FCD1C277802D684B9FCD40906039752;
+struct Action_1_tCFC7B8B521D00ABC92F334305388902DFB6AC890;
+struct Action_2_tA93638A9D51C46813D719FA524415A74B9B2EADF;
+struct Action_3_t7D778238CD0A45B8368B3EAC4062AD2D477E1997;
+struct HashSet_1_t174593AE6599738C19A33586587D63534CED9F0F;
+struct List_1_t8463D6E8766F823573C7FF81CA9AC38D1F351FFF;
+struct List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE;
+struct List_1_t13126CA31257DBCACDAE419100C519CD749758BE;
+struct List_1_t90832B88D7207769654164CC28440CF594CC397D;
+struct List_1_tA1A04BD6B1EE83992AE369D5DB31A028E9B57822;
 struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031;
+struct CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB;
+struct DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771;
+struct InputDeviceU5BU5D_t1361FC6DDFE12D211F933B024E51B7E5CF073F63;
+struct Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C;
+struct JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954;
+struct SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C;
+struct StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248;
 struct SectionU5BU5D_t9D3017555FFF42E71BE91904A2486EAF429F24C4;
+struct AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03;
+struct AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0;
+struct CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B;
+struct ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965;
+struct DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E;
+struct GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8;
+struct MethodInfo_t;
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71;
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C;
 struct Readme_tE17B99201D0F52BD5727638AD3F41072A65B3BBB;
 struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A;
 struct String_t;
+struct SubsystemProvider_tE1865B8FE698C81A59AED35E0E536BD53F402455;
+struct TelemetriaBootstrap_t288DC21743CA958EC6417176DAEBA8D29CFA403B;
 struct Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4;
+struct UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7;
 struct UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tC95F24D0C6E6B77389433852BB389F39C692926E;
+struct VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63;
+struct VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1;
 struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915;
+struct XRCommonHandGestures_tB24C5F4CF6285CC0D00E1830EE0D3FEB331CC926;
+struct XRGeneralSettings_t8F8D096944606B5AD845D010706BF7094ADEC8CE;
+struct XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C;
+struct XRHandSubsystemDescriptor_tAA2BE61B3F0591B2679C510BA4880412AEBF0C73;
+struct XRHandSubsystemProvider_t29FF95FDBBF36BCA83900425EEB9562C6BA31996;
+struct XRLoader_t80B1B1934C40561C5352ABC95D567DC2A7C9C976;
+struct XRManagerSettings_t7923B66EB3FEE58C7B9F85FF61749B774D3B9E52;
 struct Section_t50C894D0A717C2368EBAAE5477D4E8626D0B5401;
 
+IL2CPP_EXTERN_C RuntimeClass* Action_1_tFAB0B519749BBE2B7AAD946105FAE8116636A8BC_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var;
-IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____90089C247F46AE4548550AF022FBCC2DD138641D093E56C28A32DC531C3E01A2_FieldInfo_var;
-IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____CDB4585BE44E7FD3FC19BC1E0DECA62733799A9B9373CE8E13550CD1800E98DD_FieldInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_t13126CA31257DBCACDAE419100C519CD749758BE_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Marshal_tD976A56A90263C3CE2B780D4B1CADADE2E70B4A7_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* XRGeneralSettings_t8F8D096944606B5AD845D010706BF7094ADEC8CE_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____8DA7E475F6596733655EA32319D41E1D30BEFC5B17FD0D9EE7EC0ABE348FDD1D_FieldInfo_var;
+IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____B7694D2CC7AD23896C0A2987EFF0B51C5F012584E309A614F2047C161218DD16_FieldInfo_var;
+IL2CPP_EXTERN_C String_t* _stringLiteral2C7BDCEAB6ABAA301B735827EA3F18D1C3B9B6DB;
+IL2CPP_EXTERN_C String_t* _stringLiteral3B2C1C62D4D1C2A0C8A9AC42DB00D33C654F9AD0;
+IL2CPP_EXTERN_C String_t* _stringLiteral467B41F32BDEC0B129056D727B0CA9CD5B59B324;
+IL2CPP_EXTERN_C String_t* _stringLiteral4D613657609485AE586A3379BA0E3FC13C1E1078;
+IL2CPP_EXTERN_C String_t* _stringLiteral845601714FB132030B7585887918D078E9CE2267;
+IL2CPP_EXTERN_C String_t* _stringLiteral960E5E7F211EFF3243DF14EDD1901DC9EF314D62;
+IL2CPP_EXTERN_C String_t* _stringLiteralE42E8BB820D4F7550A0F04619F4E15FDC56943B9;
+IL2CPP_EXTERN_C String_t* _stringLiteralFB4AE4F77150C3A8E8E4F8B23E734E0C7277B7D9;
+IL2CPP_EXTERN_C String_t* _stringLiteralFC5603D8C561BECE88290490810020B9B8F93EFD;
+IL2CPP_EXTERN_C const RuntimeMethod* AndroidJavaObject_GetStatic_TisAndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_mD7D192A35EB2B2DA3775FAB081958B72088251DD_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Add_m9E76AA6A72E085E88D26A69D65F00586D85C17C7_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Clear_m90BE1F9C540971223AE0CE4E333ACFC27CDA0275_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_CopyTo_m30B5CB0635B35DD5CA920AE66D45EEF78CF83F45_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_mCF8E925690C05591DC3F16CFA29F5548C7535F82_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_mF7ACC153F11A3260DAACDCA56B0A70A4BFA61EA4_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_get_Count_m9C3EC7FE1A9401268B3C9761A4D96A37197AD0E7_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_get_Count_mE83B689121E912DC573E56AB0C2E6E3BAE0A5716_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_get_Item_mB0ED54544433CE428ACEC0FE2E6FEE53E11EE6D2_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* TelemetriaBootstrap_OnBeforeRenderTick_m524AF961CBA7656B1B0879837A3B74A38B17BD03_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* TelemetriaBootstrap_OnDeviceEvent_mE80CE79E1E8A87173F0E3F3E4142B28F805831D8_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* XRLoader_GetLoadedSubsystem_TisXRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C_m57CC878CA85F7B10470C1F9691CC4A5936D5BEB1_RuntimeMethod_var;
+struct ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965;;
+struct ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshaled_com;
+struct ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshaled_com;;
+struct ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshaled_pinvoke;
+struct ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshaled_pinvoke;;
+struct Delegate_t_marshaled_com;
+struct Delegate_t_marshaled_pinvoke;
+struct JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774;
+struct VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63;;
+struct VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63_marshaled_pinvoke;
+struct VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63_marshaled_pinvoke;;
+struct VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1;;
+struct VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshaled_com;
+struct VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshaled_com;;
+struct VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshaled_pinvoke;
+struct VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshaled_pinvoke;;
 
 struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031;
+struct JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954;
+struct SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C;
+struct StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248;
 
 IL2CPP_EXTERN_C_BEGIN
 IL2CPP_EXTERN_C_END
@@ -32,7 +152,42 @@ IL2CPP_EXTERN_C_END
 struct U3CModuleU3E_tBB65183F1134474D09FF49B95625D25472B9BA8B 
 {
 };
+struct List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE  : public RuntimeObject
+{
+	InputDeviceU5BU5D_t1361FC6DDFE12D211F933B024E51B7E5CF073F63* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_t13126CA31257DBCACDAE419100C519CD749758BE  : public RuntimeObject
+{
+	JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
 struct U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA  : public RuntimeObject
+{
+};
+struct AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0  : public RuntimeObject
+{
+	GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* ___m_jobject;
+	GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* ___m_jclass;
+};
+struct CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1  : public RuntimeObject
+{
+};
+struct String_t  : public RuntimeObject
+{
+	int32_t ____stringLength;
+	Il2CppChar ____firstChar;
+};
+struct SubsystemWithProvider_tC72E35EE2D413A4B0635B058154BABF265F31242  : public RuntimeObject
+{
+	bool ___U3CrunningU3Ek__BackingField;
+	SubsystemProvider_tE1865B8FE698C81A59AED35E0E536BD53F402455* ___U3CproviderBaseU3Ek__BackingField;
+};
+struct TelemetriaAPI_t2F691297BA66E36CC00D937C9D33D59F6D98225C  : public RuntimeObject
 {
 };
 struct UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tC95F24D0C6E6B77389433852BB389F39C692926E  : public RuntimeObject
@@ -54,6 +209,158 @@ struct Section_t50C894D0A717C2368EBAAE5477D4E8626D0B5401  : public RuntimeObject
 	String_t* ___linkText;
 	String_t* ___url;
 };
+struct InputFeatureUsage_1_tE336B2F0B9AC721519BFA17A08D6353FD5221637 
+{
+	String_t* ___U3CnameU3Ek__BackingField;
+};
+#ifndef InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_pinvoke_define
+#define InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_pinvoke_define
+struct InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_pinvoke
+{
+	char* ___U3CnameU3Ek__BackingField;
+};
+#endif
+#ifndef InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_com_define
+#define InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_com_define
+struct InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_com
+{
+	Il2CppChar* ___U3CnameU3Ek__BackingField;
+};
+#endif
+struct InputFeatureUsage_1_tD3FEDCAE0D7F51C7B42182162ACE726E68166B38 
+{
+	String_t* ___U3CnameU3Ek__BackingField;
+};
+#ifndef InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_pinvoke_define
+#define InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_pinvoke_define
+struct InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_pinvoke
+{
+	char* ___U3CnameU3Ek__BackingField;
+};
+#endif
+#ifndef InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_com_define
+#define InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_com_define
+struct InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_com
+{
+	Il2CppChar* ___U3CnameU3Ek__BackingField;
+};
+#endif
+struct InputFeatureUsage_1_t64C1AA42D6E8BD57C54C7E891BD79A70A0F3A170 
+{
+	String_t* ___U3CnameU3Ek__BackingField;
+};
+#ifndef InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_pinvoke_define
+#define InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_pinvoke_define
+struct InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_pinvoke
+{
+	char* ___U3CnameU3Ek__BackingField;
+};
+#endif
+#ifndef InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_com_define
+#define InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_com_define
+struct InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_com
+{
+	Il2CppChar* ___U3CnameU3Ek__BackingField;
+};
+#endif
+struct InputFeatureUsage_1_t4EF7DDCAC35EE23BA72694AC2AB76CF4A879FFD9 
+{
+	String_t* ___U3CnameU3Ek__BackingField;
+};
+#ifndef InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_pinvoke_define
+#define InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_pinvoke_define
+struct InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_pinvoke
+{
+	char* ___U3CnameU3Ek__BackingField;
+};
+#endif
+#ifndef InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_com_define
+#define InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_com_define
+struct InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_com
+{
+	Il2CppChar* ___U3CnameU3Ek__BackingField;
+};
+#endif
+struct InputFeatureUsage_1_t8489CEC68B1EC178F2634079A9D7CD9E90D3CF5D 
+{
+	String_t* ___U3CnameU3Ek__BackingField;
+};
+#ifndef InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_pinvoke_define
+#define InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_pinvoke_define
+struct InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_pinvoke
+{
+	char* ___U3CnameU3Ek__BackingField;
+};
+#endif
+#ifndef InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_com_define
+#define InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_com_define
+struct InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_com
+{
+	Il2CppChar* ___U3CnameU3Ek__BackingField;
+};
+#endif
+struct InputFeatureUsage_1_t311D0F42F1A7BF37D3CEAC15A53A1F24165F1848 
+{
+	String_t* ___U3CnameU3Ek__BackingField;
+};
+#ifndef InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_pinvoke_define
+#define InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_pinvoke_define
+struct InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_pinvoke
+{
+	char* ___U3CnameU3Ek__BackingField;
+};
+#endif
+#ifndef InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_com_define
+#define InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_com_define
+struct InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_com
+{
+	Il2CppChar* ___U3CnameU3Ek__BackingField;
+};
+#endif
+struct InputFeatureUsage_1_tEB160A05BCDCCA4F96072CBA0866498D06B9A27C 
+{
+	String_t* ___U3CnameU3Ek__BackingField;
+};
+#ifndef InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_pinvoke_define
+#define InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_pinvoke_define
+struct InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_pinvoke
+{
+	char* ___U3CnameU3Ek__BackingField;
+};
+#endif
+#ifndef InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_com_define
+#define InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_com_define
+struct InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_com
+{
+	Il2CppChar* ___U3CnameU3Ek__BackingField;
+};
+#endif
+struct InputFeatureUsage_1_t2E901FA41650EB29399194768CAA93D477CEBC58 
+{
+	String_t* ___U3CnameU3Ek__BackingField;
+};
+#ifndef InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_pinvoke_define
+#define InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_pinvoke_define
+struct InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_pinvoke
+{
+	char* ___U3CnameU3Ek__BackingField;
+};
+#endif
+#ifndef InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_com_define
+#define InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_com_define
+struct InputFeatureUsage_1_t66EDAF8AFFA2E9DDC0248C48B76ADAB8E2728858_marshaled_com
+{
+	Il2CppChar* ___U3CnameU3Ek__BackingField;
+};
+#endif
+struct SubsystemWithProvider_3_tE926FFDCD0BC2F75B118A7CCE6FBFA422A41E2B2  : public SubsystemWithProvider_tC72E35EE2D413A4B0635B058154BABF265F31242
+{
+	XRHandSubsystemDescriptor_tAA2BE61B3F0591B2679C510BA4880412AEBF0C73* ___U3CsubsystemDescriptorU3Ek__BackingField;
+	XRHandSubsystemProvider_t29FF95FDBBF36BCA83900425EEB9562C6BA31996* ___U3CproviderU3Ek__BackingField;
+};
+struct AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03  : public AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0
+{
+};
 struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22 
 {
 	bool ___m_value;
@@ -62,6 +369,52 @@ struct Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3
 {
 	uint8_t ___m_value;
 };
+struct DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D 
+{
+	uint64_t ____dateData;
+};
+struct Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F 
+{
+	double ___m_value;
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2  : public ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_pinvoke
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_com
+{
+};
+struct Guid_t 
+{
+	int32_t ____a;
+	int16_t ____b;
+	int16_t ____c;
+	uint8_t ____d;
+	uint8_t ____e;
+	uint8_t ____f;
+	uint8_t ____g;
+	uint8_t ____h;
+	uint8_t ____i;
+	uint8_t ____j;
+	uint8_t ____k;
+};
+struct InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD 
+{
+	uint64_t ___m_DeviceId;
+	bool ___m_Initialized;
+};
+struct InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD_marshaled_pinvoke
+{
+	uint64_t ___m_DeviceId;
+	int32_t ___m_Initialized;
+};
+struct InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD_marshaled_com
+{
+	uint64_t ___m_DeviceId;
+	int32_t ___m_Initialized;
+};
 struct Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C 
 {
 	int32_t ___m_value;
@@ -69,6 +422,45 @@ struct Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C
 struct IntPtr_t 
 {
 	void* ___m_value;
+};
+struct JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774 
+{
+	int32_t ___idIndex;
+	int32_t ___state;
+	float ___px;
+	float ___py;
+	float ___pz;
+	float ___qx;
+	float ___qy;
+	float ___qz;
+	float ___qw;
+	uint8_t ___hasPose;
+};
+struct Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+	float ___w;
+};
+struct Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C 
+{
+	float ___m_value;
+};
+struct UInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B 
+{
+	uint32_t ___m_value;
+};
+struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 
+{
+	float ___x;
+	float ___y;
+};
+struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 
+{
+	float ___x;
+	float ___y;
+	float ___z;
 };
 struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915 
 {
@@ -81,7 +473,7 @@ struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915
 	};
 };
 #pragma pack(push, tp, 1)
-struct __StaticArrayInitTypeSizeU3D31_tE44051BE525F2D625C20B8148059BC228833DBDD 
+struct __StaticArrayInitTypeSizeU3D132_t10FAD9C5C973D0A6AA68EF6B60063C126D303199 
 {
 	union
 	{
@@ -91,12 +483,12 @@ struct __StaticArrayInitTypeSizeU3D31_tE44051BE525F2D625C20B8148059BC228833DBDD
 			{
 			};
 		};
-		uint8_t __StaticArrayInitTypeSizeU3D31_tE44051BE525F2D625C20B8148059BC228833DBDD__padding[31];
+		uint8_t __StaticArrayInitTypeSizeU3D132_t10FAD9C5C973D0A6AA68EF6B60063C126D303199__padding[132];
 	};
 };
 #pragma pack(pop, tp)
 #pragma pack(push, tp, 1)
-struct __StaticArrayInitTypeSizeU3D46_t8967AE7C0A3261C7E6308C000316F0459407B9BC 
+struct __StaticArrayInitTypeSizeU3D188_t6281F50846FE67C84C3FB0CA6D6DA57F6C2744B8 
 {
 	union
 	{
@@ -106,7 +498,7 @@ struct __StaticArrayInitTypeSizeU3D46_t8967AE7C0A3261C7E6308C000316F0459407B9BC
 			{
 			};
 		};
-		uint8_t __StaticArrayInitTypeSizeU3D46_t8967AE7C0A3261C7E6308C000316F0459407B9BC__padding[46];
+		uint8_t __StaticArrayInitTypeSizeU3D188_t6281F50846FE67C84C3FB0CA6D6DA57F6C2744B8__padding[188];
 	};
 };
 #pragma pack(pop, tp)
@@ -134,6 +526,66 @@ struct MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_com
 	int32_t ___TotalFiles;
 	int32_t ___IsEditorOnly;
 };
+struct Allocator_t996642592271AAD9EE688F142741D512C07B5824 
+{
+	int32_t ___value__;
+};
+struct Delegate_t  : public RuntimeObject
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	RuntimeObject* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	bool ___method_is_virtual;
+};
+struct Delegate_t_marshaled_pinvoke
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct Delegate_t_marshaled_com
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct Handedness_tC87DA4E9D99745447BF40B631E8B479E32D8E37F 
+{
+	int32_t ___value__;
+};
+struct InputDeviceCharacteristics_t7BD1A06C6AE9FBD26F4FC105269861694217BD82 
+{
+	uint32_t ___value__;
+};
 struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C  : public RuntimeObject
 {
 	intptr_t ___m_CachedPtr;
@@ -146,9 +598,107 @@ struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
 {
 	intptr_t ___m_CachedPtr;
 };
+struct Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___position;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___rotation;
+};
 struct RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 
 {
 	intptr_t ___value;
+};
+struct TelemetryConfigPlain_t2AC994D2BABA2EB2D5E249C31FC76F035E21E766 
+{
+	intptr_t ___sessionId;
+	intptr_t ___deviceInfo;
+};
+struct VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1 
+{
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___position;
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___rotation;
+};
+struct VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshaled_pinvoke
+{
+	float ___position[3];
+	float ___rotation[4];
+};
+struct VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshaled_com
+{
+	float ___position[3];
+	float ___rotation[4];
+};
+struct XRHandDevicePoseSource_tCB7758BE960CEA74FCD0A36D4F07241F942942BC 
+{
+	int32_t ___value__;
+};
+struct XRHandJointID_tC0BE8E1AC7717425649709BB62AAD56304FCC081 
+{
+	int32_t ___value__;
+};
+struct XRHandJointTrackingState_tFAA84D8000155CA6945B5402532B00365379D6DA 
+{
+	int32_t ___value__;
+};
+struct UpdateSuccessFlags_t7457DB6474B1997021A99D28BFE0299887980B18 
+{
+	int32_t ___value__;
+};
+struct NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB 
+{
+	void* ___m_Buffer;
+	int32_t ___m_Length;
+	int32_t ___m_AllocatorLabel;
+};
+struct NativeArray_1_t8B168617F2E2FBA4473810E911C21C95E6A2E9F6 
+{
+	void* ___m_Buffer;
+	int32_t ___m_Length;
+	int32_t ___m_AllocatorLabel;
+};
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965 
+{
+	VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1 ___pose;
+	uint32_t ___buttons;
+	float ___trigger;
+	float ___grip;
+	float ___stickX;
+	float ___stickY;
+	int32_t ___isActive;
+};
+struct ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshaled_pinvoke
+{
+	VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshaled_pinvoke ___pose;
+	uint32_t ___buttons;
+	float ___trigger;
+	float ___grip;
+	float ___stickX;
+	float ___stickY;
+	int32_t ___isActive;
+};
+struct ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshaled_com
+{
+	VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshaled_com ___pose;
+	uint32_t ___buttons;
+	float ___trigger;
+	float ___grip;
+	float ___stickX;
+	float ___stickY;
+	int32_t ___isActive;
+};
+struct MulticastDelegate_t  : public Delegate_t
+{
+	DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* ___delegates;
+};
+struct MulticastDelegate_t_marshaled_pinvoke : public Delegate_t_marshaled_pinvoke
+{
+	Delegate_t_marshaled_pinvoke** ___delegates;
+};
+struct MulticastDelegate_t_marshaled_com : public Delegate_t_marshaled_com
+{
+	Delegate_t_marshaled_com** ___delegates;
 };
 struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
 {
@@ -159,6 +709,25 @@ struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A_marshaled_pinv
 struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A_marshaled_com : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
 {
 };
+struct XRHandJoint_tDB955774276659AFD2294D516FC8A76A51E94783 
+{
+	int32_t ___m_IdAndHandedness;
+	Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 ___m_Pose;
+	float ___m_Radius;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_LinearVelocity;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_AngularVelocity;
+	int32_t ___m_TrackingState;
+};
+struct XRHandSubsystemConfiguration_tD08889BA189D072767D33A6F95E36B6D5894B591 
+{
+	int32_t ___U3CxrHandDevicePoseSourceU3Ek__BackingField;
+};
+struct Action_1_tFAB0B519749BBE2B7AAD946105FAE8116636A8BC  : public MulticastDelegate_t
+{
+};
+struct Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
 struct Readme_tE17B99201D0F52BD5727638AD3F41072A65B3BBB  : public ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A
 {
 	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___icon;
@@ -166,19 +735,380 @@ struct Readme_tE17B99201D0F52BD5727638AD3F41072A65B3BBB  : public ScriptableObje
 	SectionU5BU5D_t9D3017555FFF42E71BE91904A2486EAF429F24C4* ___sections;
 	bool ___loadedLayout;
 };
+struct UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7  : public MulticastDelegate_t
+{
+};
+struct VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63 
+{
+	double ___timestampSec;
+	VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1 ___hmdPose;
+	ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965 ___leftCtrl;
+	ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965 ___rightCtrl;
+	JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954* ___leftHandJoints;
+	int32_t ___leftHandJointCount;
+	JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954* ___rightHandJoints;
+	int32_t ___rightHandJointCount;
+};
+struct VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63_marshaled_pinvoke
+{
+	double ___timestampSec;
+	VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshaled_pinvoke ___hmdPose;
+	ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshaled_pinvoke ___leftCtrl;
+	ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshaled_pinvoke ___rightCtrl;
+	JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774 ___leftHandJoints[30];
+	int32_t ___leftHandJointCount;
+	JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774 ___rightHandJoints[30];
+	int32_t ___rightHandJointCount;
+};
+struct VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63_marshaled_com
+{
+	double ___timestampSec;
+	VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshaled_com ___hmdPose;
+	ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshaled_com ___leftCtrl;
+	ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshaled_com ___rightCtrl;
+	JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774 ___leftHandJoints[30];
+	int32_t ___leftHandJointCount;
+	JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774 ___rightHandJoints[30];
+	int32_t ___rightHandJointCount;
+};
+struct XRGeneralSettings_t8F8D096944606B5AD845D010706BF7094ADEC8CE  : public ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A
+{
+	XRManagerSettings_t7923B66EB3FEE58C7B9F85FF61749B774D3B9E52* ___m_LoaderManagerInstance;
+	bool ___m_InitManagerOnStart;
+	XRManagerSettings_t7923B66EB3FEE58C7B9F85FF61749B774D3B9E52* ___m_XRManager;
+	bool ___m_ProviderIntialized;
+	bool ___m_ProviderStarted;
+};
+struct XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 
+{
+	NativeArray_1_t8B168617F2E2FBA4473810E911C21C95E6A2E9F6 ___m_Joints;
+	Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 ___m_RootPose;
+	int32_t ___m_Handedness;
+	bool ___U3CisTrackedU3Ek__BackingField;
+};
+struct XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471_marshaled_pinvoke
+{
+	NativeArray_1_t8B168617F2E2FBA4473810E911C21C95E6A2E9F6 ___m_Joints;
+	Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 ___m_RootPose;
+	int32_t ___m_Handedness;
+	int32_t ___U3CisTrackedU3Ek__BackingField;
+};
+struct XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471_marshaled_com
+{
+	NativeArray_1_t8B168617F2E2FBA4473810E911C21C95E6A2E9F6 ___m_Joints;
+	Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 ___m_RootPose;
+	int32_t ___m_Handedness;
+	int32_t ___U3CisTrackedU3Ek__BackingField;
+};
+struct XRLoader_t80B1B1934C40561C5352ABC95D567DC2A7C9C976  : public ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A
+{
+};
+struct XRManagerSettings_t7923B66EB3FEE58C7B9F85FF61749B774D3B9E52  : public ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A
+{
+	bool ___m_InitializationComplete;
+	bool ___m_RequiresSettingsUpdate;
+	bool ___m_AutomaticLoading;
+	bool ___m_AutomaticRunning;
+	List_1_tA1A04BD6B1EE83992AE369D5DB31A028E9B57822* ___m_Loaders;
+	HashSet_1_t174593AE6599738C19A33586587D63534CED9F0F* ___m_RegisteredLoaders;
+	XRLoader_t80B1B1934C40561C5352ABC95D567DC2A7C9C976* ___U3CactiveLoaderU3Ek__BackingField;
+};
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+	CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B* ___m_CancellationTokenSource;
+};
+struct XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C  : public SubsystemWithProvider_3_tE926FFDCD0BC2F75B118A7CCE6FBFA422A41E2B2
+{
+	XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 ___m_LeftHand;
+	XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 ___m_RightHand;
+	Action_1_tCFC7B8B521D00ABC92F334305388902DFB6AC890* ___U3CconfigurationUpdatedU3Ek__BackingField;
+	XRHandSubsystemConfiguration_tD08889BA189D072767D33A6F95E36B6D5894B591 ___m_XRHandSubsystemConfiguration;
+	NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB ___m_JointsInLayout;
+	int32_t ___U3CupdateSuccessFlagsU3Ek__BackingField;
+	Action_3_t7D778238CD0A45B8368B3EAC4062AD2D477E1997* ___updatedHands;
+	Action_1_tEACFE9A51FCD1C277802D684B9FCD40906039752* ___trackingAcquired;
+	Action_1_tEACFE9A51FCD1C277802D684B9FCD40906039752* ___trackingLost;
+	Action_3_t7D778238CD0A45B8368B3EAC4062AD2D477E1997* ___preprocessJoints;
+	List_1_t8463D6E8766F823573C7FF81CA9AC38D1F351FFF* ___m_Processors;
+	XRCommonHandGestures_tB24C5F4CF6285CC0D00E1830EE0D3FEB331CC926* ___m_LeftHandCommonGestures;
+	XRCommonHandGestures_tB24C5F4CF6285CC0D00E1830EE0D3FEB331CC926* ___m_RightHandCommonGestures;
+	Action_2_tA93638A9D51C46813D719FA524415A74B9B2EADF* ___handsUpdated;
+};
+struct TelemetriaBootstrap_t288DC21743CA958EC6417176DAEBA8D29CFA403B  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	intptr_t ___sessPtr;
+	intptr_t ___devInfoPtr;
+	List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* ___devs;
+	InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD ___hmd;
+	InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD ___left;
+	InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD ___right;
+	InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD ___leftMano;
+	InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD ___rightMano;
+	XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* ____xrHands;
+	int32_t ___frameRateHz;
+	double ___periodSec;
+	double ___nextTickSec;
+	double ___t0;
+	bool ___zeroed;
+	bool ___subscribed;
+	bool ___fHand;
+	bool ___fPrimary;
+	bool ___fSecondary;
+	bool ___fGrip;
+	bool ___fTrigger;
+	bool ___fJoystick;
+	NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB ___jointsAvailable;
+};
+struct List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE_StaticFields
+{
+	InputDeviceU5BU5D_t1361FC6DDFE12D211F933B024E51B7E5CF073F63* ___s_emptyArray;
+};
+struct List_1_t13126CA31257DBCACDAE419100C519CD749758BE_StaticFields
+{
+	JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954* ___s_emptyArray;
+};
 struct U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA_StaticFields
 {
-	__StaticArrayInitTypeSizeU3D46_t8967AE7C0A3261C7E6308C000316F0459407B9BC ___90089C247F46AE4548550AF022FBCC2DD138641D093E56C28A32DC531C3E01A2;
-	__StaticArrayInitTypeSizeU3D31_tE44051BE525F2D625C20B8148059BC228833DBDD ___CDB4585BE44E7FD3FC19BC1E0DECA62733799A9B9373CE8E13550CD1800E98DD;
+	__StaticArrayInitTypeSizeU3D132_t10FAD9C5C973D0A6AA68EF6B60063C126D303199 ___8DA7E475F6596733655EA32319D41E1D30BEFC5B17FD0D9EE7EC0ABE348FDD1D;
+	__StaticArrayInitTypeSizeU3D188_t6281F50846FE67C84C3FB0CA6D6DA57F6C2744B8 ___B7694D2CC7AD23896C0A2987EFF0B51C5F012584E309A614F2047C161218DD16;
+};
+struct AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_StaticFields
+{
+	bool ___enableDebugPrints;
+};
+struct CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_StaticFields
+{
+	InputFeatureUsage_1_tE336B2F0B9AC721519BFA17A08D6353FD5221637 ___isTracked;
+	InputFeatureUsage_1_tE336B2F0B9AC721519BFA17A08D6353FD5221637 ___primaryButton;
+	InputFeatureUsage_1_tE336B2F0B9AC721519BFA17A08D6353FD5221637 ___primaryTouch;
+	InputFeatureUsage_1_tE336B2F0B9AC721519BFA17A08D6353FD5221637 ___secondaryButton;
+	InputFeatureUsage_1_tE336B2F0B9AC721519BFA17A08D6353FD5221637 ___secondaryTouch;
+	InputFeatureUsage_1_tE336B2F0B9AC721519BFA17A08D6353FD5221637 ___gripButton;
+	InputFeatureUsage_1_tE336B2F0B9AC721519BFA17A08D6353FD5221637 ___triggerButton;
+	InputFeatureUsage_1_tE336B2F0B9AC721519BFA17A08D6353FD5221637 ___menuButton;
+	InputFeatureUsage_1_tE336B2F0B9AC721519BFA17A08D6353FD5221637 ___primary2DAxisClick;
+	InputFeatureUsage_1_tE336B2F0B9AC721519BFA17A08D6353FD5221637 ___primary2DAxisTouch;
+	InputFeatureUsage_1_tE336B2F0B9AC721519BFA17A08D6353FD5221637 ___secondary2DAxisClick;
+	InputFeatureUsage_1_tE336B2F0B9AC721519BFA17A08D6353FD5221637 ___secondary2DAxisTouch;
+	InputFeatureUsage_1_tE336B2F0B9AC721519BFA17A08D6353FD5221637 ___userPresence;
+	InputFeatureUsage_1_t4EF7DDCAC35EE23BA72694AC2AB76CF4A879FFD9 ___trackingState;
+	InputFeatureUsage_1_t311D0F42F1A7BF37D3CEAC15A53A1F24165F1848 ___batteryLevel;
+	InputFeatureUsage_1_t311D0F42F1A7BF37D3CEAC15A53A1F24165F1848 ___trigger;
+	InputFeatureUsage_1_t311D0F42F1A7BF37D3CEAC15A53A1F24165F1848 ___grip;
+	InputFeatureUsage_1_tEB160A05BCDCCA4F96072CBA0866498D06B9A27C ___primary2DAxis;
+	InputFeatureUsage_1_tEB160A05BCDCCA4F96072CBA0866498D06B9A27C ___secondary2DAxis;
+	InputFeatureUsage_1_t2E901FA41650EB29399194768CAA93D477CEBC58 ___devicePosition;
+	InputFeatureUsage_1_t2E901FA41650EB29399194768CAA93D477CEBC58 ___leftEyePosition;
+	InputFeatureUsage_1_t2E901FA41650EB29399194768CAA93D477CEBC58 ___rightEyePosition;
+	InputFeatureUsage_1_t2E901FA41650EB29399194768CAA93D477CEBC58 ___centerEyePosition;
+	InputFeatureUsage_1_t2E901FA41650EB29399194768CAA93D477CEBC58 ___colorCameraPosition;
+	InputFeatureUsage_1_t2E901FA41650EB29399194768CAA93D477CEBC58 ___deviceVelocity;
+	InputFeatureUsage_1_t2E901FA41650EB29399194768CAA93D477CEBC58 ___deviceAngularVelocity;
+	InputFeatureUsage_1_t2E901FA41650EB29399194768CAA93D477CEBC58 ___leftEyeVelocity;
+	InputFeatureUsage_1_t2E901FA41650EB29399194768CAA93D477CEBC58 ___leftEyeAngularVelocity;
+	InputFeatureUsage_1_t2E901FA41650EB29399194768CAA93D477CEBC58 ___rightEyeVelocity;
+	InputFeatureUsage_1_t2E901FA41650EB29399194768CAA93D477CEBC58 ___rightEyeAngularVelocity;
+	InputFeatureUsage_1_t2E901FA41650EB29399194768CAA93D477CEBC58 ___centerEyeVelocity;
+	InputFeatureUsage_1_t2E901FA41650EB29399194768CAA93D477CEBC58 ___centerEyeAngularVelocity;
+	InputFeatureUsage_1_t2E901FA41650EB29399194768CAA93D477CEBC58 ___colorCameraVelocity;
+	InputFeatureUsage_1_t2E901FA41650EB29399194768CAA93D477CEBC58 ___colorCameraAngularVelocity;
+	InputFeatureUsage_1_t2E901FA41650EB29399194768CAA93D477CEBC58 ___deviceAcceleration;
+	InputFeatureUsage_1_t2E901FA41650EB29399194768CAA93D477CEBC58 ___deviceAngularAcceleration;
+	InputFeatureUsage_1_t2E901FA41650EB29399194768CAA93D477CEBC58 ___leftEyeAcceleration;
+	InputFeatureUsage_1_t2E901FA41650EB29399194768CAA93D477CEBC58 ___leftEyeAngularAcceleration;
+	InputFeatureUsage_1_t2E901FA41650EB29399194768CAA93D477CEBC58 ___rightEyeAcceleration;
+	InputFeatureUsage_1_t2E901FA41650EB29399194768CAA93D477CEBC58 ___rightEyeAngularAcceleration;
+	InputFeatureUsage_1_t2E901FA41650EB29399194768CAA93D477CEBC58 ___centerEyeAcceleration;
+	InputFeatureUsage_1_t2E901FA41650EB29399194768CAA93D477CEBC58 ___centerEyeAngularAcceleration;
+	InputFeatureUsage_1_t2E901FA41650EB29399194768CAA93D477CEBC58 ___colorCameraAcceleration;
+	InputFeatureUsage_1_t2E901FA41650EB29399194768CAA93D477CEBC58 ___colorCameraAngularAcceleration;
+	InputFeatureUsage_1_t8489CEC68B1EC178F2634079A9D7CD9E90D3CF5D ___deviceRotation;
+	InputFeatureUsage_1_t8489CEC68B1EC178F2634079A9D7CD9E90D3CF5D ___leftEyeRotation;
+	InputFeatureUsage_1_t8489CEC68B1EC178F2634079A9D7CD9E90D3CF5D ___rightEyeRotation;
+	InputFeatureUsage_1_t8489CEC68B1EC178F2634079A9D7CD9E90D3CF5D ___centerEyeRotation;
+	InputFeatureUsage_1_t8489CEC68B1EC178F2634079A9D7CD9E90D3CF5D ___colorCameraRotation;
+	InputFeatureUsage_1_t64C1AA42D6E8BD57C54C7E891BD79A70A0F3A170 ___handData;
+	InputFeatureUsage_1_tD3FEDCAE0D7F51C7B42182162ACE726E68166B38 ___eyesData;
+	InputFeatureUsage_1_tEB160A05BCDCCA4F96072CBA0866498D06B9A27C ___dPad;
+	InputFeatureUsage_1_t311D0F42F1A7BF37D3CEAC15A53A1F24165F1848 ___indexFinger;
+	InputFeatureUsage_1_t311D0F42F1A7BF37D3CEAC15A53A1F24165F1848 ___middleFinger;
+	InputFeatureUsage_1_t311D0F42F1A7BF37D3CEAC15A53A1F24165F1848 ___ringFinger;
+	InputFeatureUsage_1_t311D0F42F1A7BF37D3CEAC15A53A1F24165F1848 ___pinkyFinger;
+	InputFeatureUsage_1_tE336B2F0B9AC721519BFA17A08D6353FD5221637 ___thumbrest;
+	InputFeatureUsage_1_t311D0F42F1A7BF37D3CEAC15A53A1F24165F1848 ___indexTouch;
+	InputFeatureUsage_1_t311D0F42F1A7BF37D3CEAC15A53A1F24165F1848 ___thumbTouch;
+};
+struct String_t_StaticFields
+{
+	String_t* ___Empty;
 };
 struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticFields
 {
 	String_t* ___TrueString;
 	String_t* ___FalseString;
 };
+struct DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticFields
+{
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___s_daysToMonth365;
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___s_daysToMonth366;
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___MinValue;
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___MaxValue;
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___UnixEpoch;
+};
+struct Guid_t_StaticFields
+{
+	Guid_t ___Empty;
+};
+struct InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD_StaticFields
+{
+	List_1_t90832B88D7207769654164CC28440CF594CC397D* ___s_InputSubsystemCache;
+};
+struct IntPtr_t_StaticFields
+{
+	intptr_t ___Zero;
+};
+struct Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_StaticFields
+{
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___identityQuaternion;
+};
+struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_StaticFields
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___zeroVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___oneVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___upVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___downVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___leftVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___rightVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___positiveInfinityVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___negativeInfinityVector;
+};
+struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___zeroVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___oneVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___upVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___downVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___leftVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___rightVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___forwardVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___backVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___positiveInfinityVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___negativeInfinityVector;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticFields
+{
+	int32_t ___OffsetOfInstanceIDInCPlusPlusObject;
+};
+struct Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971_StaticFields
+{
+	Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 ___k_Identity;
+};
+struct XRGeneralSettings_t8F8D096944606B5AD845D010706BF7094ADEC8CE_StaticFields
+{
+	String_t* ___k_SettingsKey;
+	XRGeneralSettings_t8F8D096944606B5AD845D010706BF7094ADEC8CE* ___s_RuntimeSettingsInstance;
+};
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
+struct SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C  : public RuntimeArray
+{
+	ALIGN_FIELD (8) float m_Items[1];
+
+	inline float GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline float* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, float value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline float GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline float* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, float value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954  : public RuntimeArray
+{
+	ALIGN_FIELD (8) JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774 m_Items[1];
+
+	inline JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774 GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774 value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774 GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774 value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248  : public RuntimeArray
+{
+	ALIGN_FIELD (8) String_t* m_Items[1];
+
+	inline String_t* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline String_t** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, String_t* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline String_t* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline String_t** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, String_t* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
 struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031  : public RuntimeArray
 {
 	ALIGN_FIELD (8) uint8_t m_Items[1];
@@ -212,11 +1142,163 @@ struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031  : public RuntimeArr
 	}
 };
 
+IL2CPP_EXTERN_C void VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63_marshal_pinvoke(const VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63& unmarshaled, VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63_marshaled_pinvoke& marshaled);
+IL2CPP_EXTERN_C void VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63_marshal_pinvoke_back(const VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63_marshaled_pinvoke& marshaled, VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63& unmarshaled);
+IL2CPP_EXTERN_C void VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63_marshal_pinvoke_cleanup(VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63_marshaled_pinvoke& marshaled);
+IL2CPP_EXTERN_C void VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshal_pinvoke(const VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1& unmarshaled, VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshaled_pinvoke& marshaled);
+IL2CPP_EXTERN_C void VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshal_pinvoke_back(const VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshaled_pinvoke& marshaled, VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1& unmarshaled);
+IL2CPP_EXTERN_C void VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshal_pinvoke_cleanup(VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshaled_pinvoke& marshaled);
+IL2CPP_EXTERN_C void VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshal_com(const VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1& unmarshaled, VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshaled_com& marshaled);
+IL2CPP_EXTERN_C void VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshal_com_back(const VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshaled_com& marshaled, VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1& unmarshaled);
+IL2CPP_EXTERN_C void VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshal_com_cleanup(VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshaled_com& marshaled);
+IL2CPP_EXTERN_C void ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshal_pinvoke(const ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965& unmarshaled, ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshaled_pinvoke& marshaled);
+IL2CPP_EXTERN_C void ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshal_pinvoke_back(const ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshaled_pinvoke& marshaled, ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965& unmarshaled);
+IL2CPP_EXTERN_C void ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshal_pinvoke_cleanup(ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshaled_pinvoke& marshaled);
+IL2CPP_EXTERN_C void ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshal_com(const ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965& unmarshaled, ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshaled_com& marshaled);
+IL2CPP_EXTERN_C void ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshal_com_back(const ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshaled_com& marshaled, ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965& unmarshaled);
+IL2CPP_EXTERN_C void ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshal_com_cleanup(ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshaled_com& marshaled);
 
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* AndroidJavaObject_GetStatic_TisRuntimeObject_m4EF4E4761A0A6E99E0A298F653E8129B1494E4C9_gshared (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, String_t* ___0_fieldName, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_m9EFC6656FE579E4D72FFCA991DE5860FA28DD71E_gshared (Action_1_tFAB0B519749BBE2B7AAD946105FAE8116636A8BC* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_mCF8E925690C05591DC3F16CFA29F5548C7535F82_gshared (List_1_t13126CA31257DBCACDAE419100C519CD749758BE* __this, int32_t ___0_capacity, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m9E76AA6A72E085E88D26A69D65F00586D85C17C7_gshared_inline (List_1_t13126CA31257DBCACDAE419100C519CD749758BE* __this, JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774 ___0_item, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mE83B689121E912DC573E56AB0C2E6E3BAE0A5716_gshared_inline (List_1_t13126CA31257DBCACDAE419100C519CD749758BE* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_CopyTo_m30B5CB0635B35DD5CA920AE66D45EEF78CF83F45_gshared (List_1_t13126CA31257DBCACDAE419100C519CD749758BE* __this, int32_t ___0_index, JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954* ___1_array, int32_t ___2_arrayIndex, int32_t ___3_count, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Clear_m90BE1F9C540971223AE0CE4E333ACFC27CDA0275_gshared_inline (List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m9C3EC7FE1A9401268B3C9761A4D96A37197AD0E7_gshared_inline (List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD List_1_get_Item_mB0ED54544433CE428ACEC0FE2E6FEE53E11EE6D2_gshared (List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* __this, int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_mF7ACC153F11A3260DAACDCA56B0A70A4BFA61EA4_gshared (List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_mA6BEA6F3101DBE9CE95BB9178C9315E03F0416F0_gshared (List_1_t13126CA31257DBCACDAE419100C519CD749758BE* __this, JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774 ___0_item, const RuntimeMethod* method) ;
 
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaClass__ctor_mB5466169E1151B8CC44C8FED234D79984B431389 (AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* __this, String_t* ___0_className, const RuntimeMethod* method) ;
+inline AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* AndroidJavaObject_GetStatic_TisAndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_mD7D192A35EB2B2DA3775FAB081958B72088251DD (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, String_t* ___0_fieldName, const RuntimeMethod* method)
+{
+	return ((  AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* (*) (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0*, String_t*, const RuntimeMethod*))AndroidJavaObject_GetStatic_TisRuntimeObject_m4EF4E4761A0A6E99E0A298F653E8129B1494E4C9_gshared)(__this, ___0_fieldName, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJavaObject_GetRawObject_m536F043B5CE2C21369FF6173C9D2A9A62136BC48 (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TelemetriaAPI_telemetry_set_java_context_m5A96DB33F2BAA90B067307D2AD47874B392AE020 (intptr_t ___0_vm, intptr_t ___1_activity, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRHandJoint_tDB955774276659AFD2294D516FC8A76A51E94783 XRHand_GetJoint_mDD5E7D4F45C9701AF8911EA4394F258CB5E68035 (XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471* __this, int32_t ___0_id, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t XRHandJoint_get_trackingState_mD1202D64E796D92C38FA87BD02DFBD58AF5E4696_inline (XRHandJoint_tDB955774276659AFD2294D516FC8A76A51E94783* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool XRHandJoint_TryGetPose_m1AA1E69E7753E1CC4E64F8649751BF7D30CE113E (XRHandJoint_tDB955774276659AFD2294D516FC8A76A51E94783* __this, Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* ___0_pose, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Quaternion__ctor_m868FD60AA65DD5A8AC0C5DEB0608381A8D85FCD8_inline (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974* __this, float ___0_x, float ___1_y, float ___2_z, float ___3_w, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t XRHandJointIDUtility_ToIndex_mBF5EC77C077B14029F71E64F112F37544BFD9E02 (int32_t ___0_jointId, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D DateTime_get_UtcNow_m06B6E9995FE16846A0F71EC9DB23E90BE2C5F9FA (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* DateTime_ToString_m6963A84785C320DA776C9FCFFEDAF26C8F1A8D78 (DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D* __this, String_t* ___0_format, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Guid_t Guid_NewGuid_m1F4894E8DC089811D6252148AD5858E58D43A7BD (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Guid_ToString_mDAA91A4A993E3A7AD8339665E3F0CC35FE00E833 (Guid_t* __this, String_t* ___0_format, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Substring_mB1D94F47935D22E130FF2C01DBB6A4135FBB76CE (String_t* __this, int32_t ___0_startIndex, int32_t ___1_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m647EBF831F54B6DF7D5AFA5FD012CF4EE7571B6A (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___0_values, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR XRGeneralSettings_t8F8D096944606B5AD845D010706BF7094ADEC8CE* XRGeneralSettings_get_Instance_m9F222F982E62E066E119754858D8E73CFE42048C_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR XRManagerSettings_t7923B66EB3FEE58C7B9F85FF61749B774D3B9E52* XRGeneralSettings_get_Manager_m112FEB4E6DFB7B5F5C4A2DEC4E975CF2EBD51B42_inline (XRGeneralSettings_t8F8D096944606B5AD845D010706BF7094ADEC8CE* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR XRLoader_t80B1B1934C40561C5352ABC95D567DC2A7C9C976* XRManagerSettings_get_activeLoader_mFB3B679005792D3DF871EAA7120DD86DCA1D5DEA_inline (XRManagerSettings_t7923B66EB3FEE58C7B9F85FF61749B774D3B9E52* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_x, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TelemetriaAPI_InyectarContextoJava_m47E0D5F2A6B998801F810BFD3EF9AB7E48143F4D (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Application_get_productName_m9314FB94C4DE1F1731084FF30B9555F44BA477EB (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* TelemetriaBootstrap_GenerateSessionIdHuman_m08063A0629DCE84445FC51848847D94BA57CA0F8 (String_t* ___0_appPrefix, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* SystemInfo_get_deviceModel_m308FFBADED4BF6CB34C318A0BBDA762D09A7F185 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B (String_t* ___0_str0, String_t* ___1_str1, String_t* ___2_str2, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t Marshal_StringToHGlobalAnsi_mE6070591B7CC1DC279324657D93B6EB0FD4CACDD (String_t* ___0_s, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TelemetriaAPI_telemetry_initialize_m18ECDE3E53E92BD00482AA95A60F01E257576ED6 (TelemetryConfigPlain_t2AC994D2BABA2EB2D5E249C31FC76F035E21E766* ___0_cfg, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5 (int32_t* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m9E3155FB84015C823606188F53B47CB44C444991 (String_t* ___0_str0, String_t* ___1_str1, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB (RuntimeObject* ___0_message, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Math_Max_m530EBA549AFD98CFC2BD29FE86C6376E67DF11CF (int32_t ___0_val1, int32_t ___1_val2, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t TelemetriaAPI_telemetry_get_feature_flags_mBFCC5E3E128A1995CD5EF4C40529B573250FF53E (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8 (String_t* ___0_format, RuntimeObject* ___1_arg0, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TelemetriaBootstrap_AsignarDispositivos_m126A6F5C2F88526BA56B5913D18F780EE27E3FE6 (TelemetriaBootstrap_t288DC21743CA958EC6417176DAEBA8D29CFA403B* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB XRHandSubsystem_get_jointsInLayout_m4C3FFC2BE1D371669B3A0EE43E496D69AA20952A_inline (XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* __this, const RuntimeMethod* method) ;
+inline void Action_1__ctor_m9EFC6656FE579E4D72FFCA991DE5860FA28DD71E (Action_1_tFAB0B519749BBE2B7AAD946105FAE8116636A8BC* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (Action_1_tFAB0B519749BBE2B7AAD946105FAE8116636A8BC*, RuntimeObject*, intptr_t, const RuntimeMethod*))Action_1__ctor_m9EFC6656FE579E4D72FFCA991DE5860FA28DD71E_gshared)(__this, ___0_object, ___1_method, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputDevices_add_deviceConnected_m0329DBAE47CA4A20778F7DCBA470FCF9A672E9C9 (Action_1_tFAB0B519749BBE2B7AAD946105FAE8116636A8BC* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputDevices_add_deviceDisconnected_mADAB4CDAFF3655811C41D7715B29DCC0A2082F1B (Action_1_tFAB0B519749BBE2B7AAD946105FAE8116636A8BC* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityAction__ctor_mC53E20D6B66E0D5688CD81B88DBB34F5A58B7131 (UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Application_add_onBeforeRender_mEE8925294C807AD08FA0FF35D4C663E098510394 (UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputDevices_remove_deviceConnected_m52D0C5E73A9BBEEF775E21DF93DDF0DD4F7D1BB5 (Action_1_tFAB0B519749BBE2B7AAD946105FAE8116636A8BC* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputDevices_remove_deviceDisconnected_m1F052759E0E0911D2AB2B1275D49381BBFDCED1A (Action_1_tFAB0B519749BBE2B7AAD946105FAE8116636A8BC* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Application_remove_onBeforeRender_m9F54448ED4059A26C9972E5C9ED2F6DCD58B4E24 (UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double Time_get_realtimeSinceStartupAsDouble_m0CACE59E6CF8330D285551AE87951FF6749975B0 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double Math_Max_m7BAC743E1752A51F258BB82DEBDD13E7C6D3ED26 (double ___0_val1, double ___1_val2, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InputDevice_get_isValid_mA908CF8195CECA44FF457430AFF9198C3FEC0948 (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InputDevice_TryGetFeatureValue_m472B5ECE996FB7440CACCF1E85722DA4963E3167 (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* __this, InputFeatureUsage_1_t2E901FA41650EB29399194768CAA93D477CEBC58 ___0_usage, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InputDevice_TryGetFeatureValue_m0C1A9761DD0D1C6D1EF4BAB2FAF1BC1A9541BB9F (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* __this, InputFeatureUsage_1_t8489CEC68B1EC178F2634079A9D7CD9E90D3CF5D ___0_usage, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974* ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InputDevice_TryGetFeatureValue_m675D52240379FEF80D6499B5031941812FDFD081 (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* __this, InputFeatureUsage_1_t311D0F42F1A7BF37D3CEAC15A53A1F24165F1848 ___0_usage, float* ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InputDevice_TryGetFeatureValue_m24EC3B6C41AE4098269427232AD5F52E786BF884 (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* __this, InputFeatureUsage_1_tE336B2F0B9AC721519BFA17A08D6353FD5221637 ___0_usage, bool* ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InputDevice_TryGetFeatureValue_mB2C15D1FC747DA9FB5958FA17E77049886FB3BBA (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* __this, InputFeatureUsage_1_tEB160A05BCDCCA4F96072CBA0866498D06B9A27C ___0_usage, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* ___1_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 XRHandSubsystem_get_leftHand_mD3B931E5129348FEE34C3965A0CF8E62A0CFFB97_inline (XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool XRHand_get_isTracked_mDFC9D4FDE271E2DC90D5459B1A6EA304F97B7428_inline (XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471* __this, const RuntimeMethod* method) ;
+inline void List_1__ctor_mCF8E925690C05591DC3F16CFA29F5548C7535F82 (List_1_t13126CA31257DBCACDAE419100C519CD749758BE* __this, int32_t ___0_capacity, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t13126CA31257DBCACDAE419100C519CD749758BE*, int32_t, const RuntimeMethod*))List_1__ctor_mCF8E925690C05591DC3F16CFA29F5548C7535F82_gshared)(__this, ___0_capacity, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t XRHandJointIDUtility_FromIndex_m3A7C3DE3C3C5F89090C7B3B01B2E93ADC526BA2E (int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TelemetriaBootstrap_TryWriteJoint_m97C10C78462976E55C548D0AD7EDCC2C248845AF (TelemetriaBootstrap_t288DC21743CA958EC6417176DAEBA8D29CFA403B* __this, XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 ___0_hand, int32_t ___1_id, JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774* ___2_js, const RuntimeMethod* method) ;
+inline void List_1_Add_m9E76AA6A72E085E88D26A69D65F00586D85C17C7_inline (List_1_t13126CA31257DBCACDAE419100C519CD749758BE* __this, JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774 ___0_item, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t13126CA31257DBCACDAE419100C519CD749758BE*, JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774, const RuntimeMethod*))List_1_Add_m9E76AA6A72E085E88D26A69D65F00586D85C17C7_gshared_inline)(__this, ___0_item, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_Clear_m50BAA3751899858B097D3FF2ED31F284703FE5CB (RuntimeArray* ___0_array, int32_t ___1_index, int32_t ___2_length, const RuntimeMethod* method) ;
+inline int32_t List_1_get_Count_mE83B689121E912DC573E56AB0C2E6E3BAE0A5716_inline (List_1_t13126CA31257DBCACDAE419100C519CD749758BE* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (List_1_t13126CA31257DBCACDAE419100C519CD749758BE*, const RuntimeMethod*))List_1_get_Count_mE83B689121E912DC573E56AB0C2E6E3BAE0A5716_gshared_inline)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Math_Min_m53C488772A34D53917BCA2A491E79A0A5356ED52 (int32_t ___0_val1, int32_t ___1_val2, const RuntimeMethod* method) ;
+inline void List_1_CopyTo_m30B5CB0635B35DD5CA920AE66D45EEF78CF83F45 (List_1_t13126CA31257DBCACDAE419100C519CD749758BE* __this, int32_t ___0_index, JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954* ___1_array, int32_t ___2_arrayIndex, int32_t ___3_count, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t13126CA31257DBCACDAE419100C519CD749758BE*, int32_t, JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954*, int32_t, int32_t, const RuntimeMethod*))List_1_CopyTo_m30B5CB0635B35DD5CA920AE66D45EEF78CF83F45_gshared)(__this, ___0_index, ___1_array, ___2_arrayIndex, ___3_count, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 XRHandSubsystem_get_rightHand_mDE333FDF35460E1A06BE051AF9C2144B7053ED3C_inline (XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TelemetriaAPI_telemetry_record_frame_m8743F70BF80E6E44476267F50496A0A08EFC83BE (VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63* ___0_frame, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TelemetriaAPI_telemetry_force_upload_m633D9A719E1E989A9D74A88FFE96756A23A0354E (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TelemetriaAPI_telemetry_shutdown_mA4ECC107D7ECAF5B3DAC7C58A2655257184C568D (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline (intptr_t ___0_value1, intptr_t ___1_value2, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Marshal_FreeHGlobal_m298EF0650E82E326EDA8048488DC384BB9171EB9 (intptr_t ___0_hglobal, const RuntimeMethod* method) ;
+inline void List_1_Clear_m90BE1F9C540971223AE0CE4E333ACFC27CDA0275_inline (List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE*, const RuntimeMethod*))List_1_Clear_m90BE1F9C540971223AE0CE4E333ACFC27CDA0275_gshared_inline)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputDevices_GetDevicesWithCharacteristics_m82F54DE2802FCE4EB730FCFBF8731CA91A27DEB0 (uint32_t ___0_desiredCharacteristics, List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* ___1_inputDevices, const RuntimeMethod* method) ;
+inline int32_t List_1_get_Count_m9C3EC7FE1A9401268B3C9761A4D96A37197AD0E7_inline (List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE*, const RuntimeMethod*))List_1_get_Count_m9C3EC7FE1A9401268B3C9761A4D96A37197AD0E7_gshared_inline)(__this, method);
+}
+inline InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD List_1_get_Item_mB0ED54544433CE428ACEC0FE2E6FEE53E11EE6D2 (List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* __this, int32_t ___0_index, const RuntimeMethod* method)
+{
+	return ((  InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD (*) (List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE*, int32_t, const RuntimeMethod*))List_1_get_Item_mB0ED54544433CE428ACEC0FE2E6FEE53E11EE6D2_gshared)(__this, ___0_index, method);
+}
+inline void List_1__ctor_mF7ACC153F11A3260DAACDCA56B0A70A4BFA61EA4 (List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE*, const RuntimeMethod*))List_1__ctor_mF7ACC153F11A3260DAACDCA56B0A70A4BFA61EA4_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E (MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScriptableObject__ctor_mD037FDB0B487295EA47F79A4DB1BF1846C9087FF (ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2 (RuntimeObject* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B (RuntimeArray* ___0_array, RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 ___1_fldHandle, const RuntimeMethod* method) ;
+inline void List_1_AddWithResize_mA6BEA6F3101DBE9CE95BB9178C9315E03F0416F0 (List_1_t13126CA31257DBCACDAE419100C519CD749758BE* __this, JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774 ___0_item, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t13126CA31257DBCACDAE419100C519CD749758BE*, JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774, const RuntimeMethod*))List_1_AddWithResize_mA6BEA6F3101DBE9CE95BB9178C9315E03F0416F0_gshared)(__this, ___0_item, method);
+}
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_telemetria_INTERNAL
+IL2CPP_EXTERN_C void DEFAULT_CALL telemetry_set_java_context(intptr_t, intptr_t);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_telemetria_INTERNAL
+IL2CPP_EXTERN_C int32_t DEFAULT_CALL telemetry_initialize(TelemetryConfigPlain_t2AC994D2BABA2EB2D5E249C31FC76F035E21E766*);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_telemetria_INTERNAL
+IL2CPP_EXTERN_C void DEFAULT_CALL telemetry_record_frame(VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63_marshaled_pinvoke*);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_telemetria_INTERNAL
+IL2CPP_EXTERN_C void DEFAULT_CALL telemetry_force_upload();
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_telemetria_INTERNAL
+IL2CPP_EXTERN_C void DEFAULT_CALL telemetry_shutdown();
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_telemetria_INTERNAL
+IL2CPP_EXTERN_C uint32_t DEFAULT_CALL telemetry_get_feature_flags();
+#endif
 #ifdef __clang__
 #pragma clang diagnostic push
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
@@ -230,7 +1312,2882 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RuntimeHelpers_InitializeArray_m751372AA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 102225
+// Method Definition Index: 91555
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TelemetriaAPI_telemetry_set_java_context_m5A96DB33F2BAA90B067307D2AD47874B392AE020 (intptr_t ___0_vm, intptr_t ___1_activity, const RuntimeMethod* method) 
+{
+	typedef void (DEFAULT_CALL *PInvokeFunc) (intptr_t, intptr_t);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_telemetria_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(intptr_t) + sizeof(intptr_t);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("telemetria"), "telemetry_set_java_context", IL2CPP_CALL_DEFAULT, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_telemetria_INTERNAL
+	reinterpret_cast<PInvokeFunc>(telemetry_set_java_context)(___0_vm, ___1_activity);
+	#else
+	il2cppPInvokeFunc(___0_vm, ___1_activity);
+	#endif
+
+}
+// Method Definition Index: 91556
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TelemetriaAPI_telemetry_initialize_m18ECDE3E53E92BD00482AA95A60F01E257576ED6 (TelemetryConfigPlain_t2AC994D2BABA2EB2D5E249C31FC76F035E21E766* ___0_cfg, const RuntimeMethod* method) 
+{
+	typedef int32_t (DEFAULT_CALL *PInvokeFunc) (TelemetryConfigPlain_t2AC994D2BABA2EB2D5E249C31FC76F035E21E766*);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_telemetria_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(TelemetryConfigPlain_t2AC994D2BABA2EB2D5E249C31FC76F035E21E766*);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("telemetria"), "telemetry_initialize", IL2CPP_CALL_DEFAULT, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_telemetria_INTERNAL
+	int32_t returnValue = reinterpret_cast<PInvokeFunc>(telemetry_initialize)(___0_cfg);
+	#else
+	int32_t returnValue = il2cppPInvokeFunc(___0_cfg);
+	#endif
+
+	return returnValue;
+}
+// Method Definition Index: 91557
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TelemetriaAPI_telemetry_record_frame_m8743F70BF80E6E44476267F50496A0A08EFC83BE (VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63* ___0_frame, const RuntimeMethod* method) 
+{
+
+
+	typedef void (DEFAULT_CALL *PInvokeFunc) (VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63_marshaled_pinvoke*);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_telemetria_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63_marshaled_pinvoke*);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("telemetria"), "telemetry_record_frame", IL2CPP_CALL_DEFAULT, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63_marshaled_pinvoke* ____0_frame_marshaled = NULL;
+	VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63_marshaled_pinvoke ____0_frame_marshaled_dereferenced = {};
+	VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63_marshal_pinvoke(*___0_frame, ____0_frame_marshaled_dereferenced);
+	____0_frame_marshaled = &____0_frame_marshaled_dereferenced;
+
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_telemetria_INTERNAL
+	reinterpret_cast<PInvokeFunc>(telemetry_record_frame)(____0_frame_marshaled);
+	#else
+	il2cppPInvokeFunc(____0_frame_marshaled);
+	#endif
+
+	VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63 _____0_frame_marshaled_unmarshaled_dereferenced;
+	memset((&_____0_frame_marshaled_unmarshaled_dereferenced), 0, sizeof(_____0_frame_marshaled_unmarshaled_dereferenced));
+	VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63_marshal_pinvoke_back(*____0_frame_marshaled, _____0_frame_marshaled_unmarshaled_dereferenced);
+	VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63_marshal_pinvoke_cleanup(*____0_frame_marshaled);
+	*___0_frame = _____0_frame_marshaled_unmarshaled_dereferenced;
+	Il2CppCodeGenWriteBarrier((void**)&((&((___0_frame)->___hmdPose))->___position), (void*)NULL);
+	#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+	Il2CppCodeGenWriteBarrier((void**)&((&((___0_frame)->___hmdPose))->___rotation), (void*)NULL);
+	#endif
+	#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+	Il2CppCodeGenWriteBarrier((void**)&((&((&((___0_frame)->___leftCtrl))->___pose))->___position), (void*)NULL);
+	#endif
+	#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+	Il2CppCodeGenWriteBarrier((void**)&((&((&((___0_frame)->___leftCtrl))->___pose))->___rotation), (void*)NULL);
+	#endif
+	#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+	Il2CppCodeGenWriteBarrier((void**)&((&((&((___0_frame)->___rightCtrl))->___pose))->___position), (void*)NULL);
+	#endif
+	#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+	Il2CppCodeGenWriteBarrier((void**)&((&((&((___0_frame)->___rightCtrl))->___pose))->___rotation), (void*)NULL);
+	#endif
+	#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+	Il2CppCodeGenWriteBarrier((void**)&((___0_frame)->___leftHandJoints), (void*)NULL);
+	#endif
+	#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+	Il2CppCodeGenWriteBarrier((void**)&((___0_frame)->___rightHandJoints), (void*)NULL);
+	#endif
+
+}
+// Method Definition Index: 91558
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TelemetriaAPI_telemetry_force_upload_m633D9A719E1E989A9D74A88FFE96756A23A0354E (const RuntimeMethod* method) 
+{
+	typedef void (DEFAULT_CALL *PInvokeFunc) ();
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_telemetria_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = 0;
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("telemetria"), "telemetry_force_upload", IL2CPP_CALL_DEFAULT, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_telemetria_INTERNAL
+	reinterpret_cast<PInvokeFunc>(telemetry_force_upload)();
+	#else
+	il2cppPInvokeFunc();
+	#endif
+
+}
+// Method Definition Index: 91559
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TelemetriaAPI_telemetry_shutdown_mA4ECC107D7ECAF5B3DAC7C58A2655257184C568D (const RuntimeMethod* method) 
+{
+	typedef void (DEFAULT_CALL *PInvokeFunc) ();
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_telemetria_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = 0;
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("telemetria"), "telemetry_shutdown", IL2CPP_CALL_DEFAULT, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_telemetria_INTERNAL
+	reinterpret_cast<PInvokeFunc>(telemetry_shutdown)();
+	#else
+	il2cppPInvokeFunc();
+	#endif
+
+}
+// Method Definition Index: 91560
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t TelemetriaAPI_telemetry_get_feature_flags_mBFCC5E3E128A1995CD5EF4C40529B573250FF53E (const RuntimeMethod* method) 
+{
+	typedef uint32_t (DEFAULT_CALL *PInvokeFunc) ();
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_telemetria_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = 0;
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("telemetria"), "telemetry_get_feature_flags", IL2CPP_CALL_DEFAULT, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_telemetria_INTERNAL
+	uint32_t returnValue = reinterpret_cast<PInvokeFunc>(telemetry_get_feature_flags)();
+	#else
+	uint32_t returnValue = il2cppPInvokeFunc();
+	#endif
+
+	return returnValue;
+}
+// Method Definition Index: 91561
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TelemetriaAPI_InyectarContextoJava_m47E0D5F2A6B998801F810BFD3EF9AB7E48143F4D (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AndroidJavaObject_GetStatic_TisAndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_mD7D192A35EB2B2DA3775FAB081958B72088251DD_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral4D613657609485AE586A3379BA0E3FC13C1E1078);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralFB4AE4F77150C3A8E8E4F8B23E734E0C7277B7D9);
+		s_Il2CppMethodInitialized = true;
+	}
+	AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* V_0 = NULL;
+	AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* V_1 = NULL;
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaAPI.cs:28>
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = (AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03*)il2cpp_codegen_object_new(AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03_il2cpp_TypeInfo_var);
+		AndroidJavaClass__ctor_mB5466169E1151B8CC44C8FED234D79984B431389(L_0, _stringLiteral4D613657609485AE586A3379BA0E3FC13C1E1078, NULL);
+		V_0 = L_0;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0033:
+			{
+				{
+					AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_1 = V_0;
+					if (!L_1)
+					{
+						goto IL_003c;
+					}
+				}
+				{
+					AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_2 = V_0;
+					NullCheck(L_2);
+					InterfaceActionInvoker0::Invoke(0, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_2);
+				}
+
+IL_003c:
+				{
+					return;
+				}
+			}
+		});
+		try
+		{
+			{
+				//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaAPI.cs:29>
+				AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_3 = V_0;
+				NullCheck(L_3);
+				AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_4;
+				L_4 = AndroidJavaObject_GetStatic_TisAndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_mD7D192A35EB2B2DA3775FAB081958B72088251DD(L_3, _stringLiteralFB4AE4F77150C3A8E8E4F8B23E734E0C7277B7D9, AndroidJavaObject_GetStatic_TisAndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_mD7D192A35EB2B2DA3775FAB081958B72088251DD_RuntimeMethod_var);
+				V_1 = L_4;
+			}
+			{
+				auto __finallyBlock = il2cpp::utils::Finally([&]
+				{
+
+FINALLY_0029_1:
+					{
+						{
+							AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_5 = V_1;
+							if (!L_5)
+							{
+								goto IL_0032_1;
+							}
+						}
+						{
+							AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_6 = V_1;
+							NullCheck(L_6);
+							InterfaceActionInvoker0::Invoke(0, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_6);
+						}
+
+IL_0032_1:
+						{
+							return;
+						}
+					}
+				});
+				try
+				{
+					//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaAPI.cs:31>
+					AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_7 = V_1;
+					NullCheck(L_7);
+					intptr_t L_8;
+					L_8 = AndroidJavaObject_GetRawObject_m536F043B5CE2C21369FF6173C9D2A9A62136BC48(L_7, NULL);
+					TelemetriaAPI_telemetry_set_java_context_m5A96DB33F2BAA90B067307D2AD47874B392AE020(0, L_8, NULL);
+					//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaAPI.cs:32>
+					goto IL_003d;
+				}
+				catch(Il2CppExceptionWrapper& e)
+				{
+					__finallyBlock.StoreException(e.ex);
+				}
+			}
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_003d:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaAPI.cs:34>
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C void VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshal_pinvoke(const VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1& unmarshaled, VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshaled_pinvoke& marshaled)
+{
+	if (unmarshaled.___position != NULL)
+	{
+		if (3 > (unmarshaled.___position)->max_length)
+		{
+			IL2CPP_RAISE_MANAGED_EXCEPTION(il2cpp_codegen_get_argument_exception("", "Type could not be marshaled because the length of an embedded array instance does not match the declared length in the layout."), NULL);
+		}
+
+		for (int32_t i = 0; i < ARRAY_LENGTH_AS_INT32(3); i++)
+		{
+			(marshaled.___position)[i] = (unmarshaled.___position)->GetAtUnchecked(static_cast<il2cpp_array_size_t>(i));
+		}
+	}
+	if (unmarshaled.___rotation != NULL)
+	{
+		if (4 > (unmarshaled.___rotation)->max_length)
+		{
+			IL2CPP_RAISE_MANAGED_EXCEPTION(il2cpp_codegen_get_argument_exception("", "Type could not be marshaled because the length of an embedded array instance does not match the declared length in the layout."), NULL);
+		}
+
+		for (int32_t i = 0; i < ARRAY_LENGTH_AS_INT32(4); i++)
+		{
+			(marshaled.___rotation)[i] = (unmarshaled.___rotation)->GetAtUnchecked(static_cast<il2cpp_array_size_t>(i));
+		}
+	}
+}
+IL2CPP_EXTERN_C void VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshal_pinvoke_back(const VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshaled_pinvoke& marshaled, VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1& unmarshaled)
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	unmarshaled.___position = reinterpret_cast<SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*>((SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, 3));
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___position), (void*)reinterpret_cast<SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*>((SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, 3)));
+	for (int32_t i = 0; i < ARRAY_LENGTH_AS_INT32(3); i++)
+	{
+		(unmarshaled.___position)->SetAtUnchecked(static_cast<il2cpp_array_size_t>(i), (marshaled.___position)[i]);
+	}
+	unmarshaled.___rotation = reinterpret_cast<SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*>((SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, 4));
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___rotation), (void*)reinterpret_cast<SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*>((SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, 4)));
+	for (int32_t i = 0; i < ARRAY_LENGTH_AS_INT32(4); i++)
+	{
+		(unmarshaled.___rotation)->SetAtUnchecked(static_cast<il2cpp_array_size_t>(i), (marshaled.___rotation)[i]);
+	}
+}
+IL2CPP_EXTERN_C void VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshal_pinvoke_cleanup(VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshaled_pinvoke& marshaled)
+{
+}
+IL2CPP_EXTERN_C void VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshal_com(const VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1& unmarshaled, VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshaled_com& marshaled)
+{
+	if (unmarshaled.___position != NULL)
+	{
+		if (3 > (unmarshaled.___position)->max_length)
+		{
+			IL2CPP_RAISE_MANAGED_EXCEPTION(il2cpp_codegen_get_argument_exception("", "Type could not be marshaled because the length of an embedded array instance does not match the declared length in the layout."), NULL);
+		}
+
+		for (int32_t i = 0; i < ARRAY_LENGTH_AS_INT32(3); i++)
+		{
+			(marshaled.___position)[i] = (unmarshaled.___position)->GetAtUnchecked(static_cast<il2cpp_array_size_t>(i));
+		}
+	}
+	if (unmarshaled.___rotation != NULL)
+	{
+		if (4 > (unmarshaled.___rotation)->max_length)
+		{
+			IL2CPP_RAISE_MANAGED_EXCEPTION(il2cpp_codegen_get_argument_exception("", "Type could not be marshaled because the length of an embedded array instance does not match the declared length in the layout."), NULL);
+		}
+
+		for (int32_t i = 0; i < ARRAY_LENGTH_AS_INT32(4); i++)
+		{
+			(marshaled.___rotation)[i] = (unmarshaled.___rotation)->GetAtUnchecked(static_cast<il2cpp_array_size_t>(i));
+		}
+	}
+}
+IL2CPP_EXTERN_C void VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshal_com_back(const VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshaled_com& marshaled, VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1& unmarshaled)
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	unmarshaled.___position = reinterpret_cast<SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*>((SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, 3));
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___position), (void*)reinterpret_cast<SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*>((SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, 3)));
+	for (int32_t i = 0; i < ARRAY_LENGTH_AS_INT32(3); i++)
+	{
+		(unmarshaled.___position)->SetAtUnchecked(static_cast<il2cpp_array_size_t>(i), (marshaled.___position)[i]);
+	}
+	unmarshaled.___rotation = reinterpret_cast<SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*>((SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, 4));
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___rotation), (void*)reinterpret_cast<SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*>((SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, 4)));
+	for (int32_t i = 0; i < ARRAY_LENGTH_AS_INT32(4); i++)
+	{
+		(unmarshaled.___rotation)->SetAtUnchecked(static_cast<il2cpp_array_size_t>(i), (marshaled.___rotation)[i]);
+	}
+}
+IL2CPP_EXTERN_C void VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshal_com_cleanup(VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshaled_com& marshaled)
+{
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+
+
+IL2CPP_EXTERN_C void ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshal_pinvoke(const ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965& unmarshaled, ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshaled_pinvoke& marshaled)
+{
+	VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshal_pinvoke(unmarshaled.___pose, marshaled.___pose);
+	marshaled.___buttons = unmarshaled.___buttons;
+	marshaled.___trigger = unmarshaled.___trigger;
+	marshaled.___grip = unmarshaled.___grip;
+	marshaled.___stickX = unmarshaled.___stickX;
+	marshaled.___stickY = unmarshaled.___stickY;
+	marshaled.___isActive = unmarshaled.___isActive;
+}
+IL2CPP_EXTERN_C void ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshal_pinvoke_back(const ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshaled_pinvoke& marshaled, ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965& unmarshaled)
+{
+	VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1 unmarshaledpose_temp_0;
+	memset((&unmarshaledpose_temp_0), 0, sizeof(unmarshaledpose_temp_0));
+	VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshal_pinvoke_back(marshaled.___pose, unmarshaledpose_temp_0);
+	unmarshaled.___pose = unmarshaledpose_temp_0;
+	Il2CppCodeGenWriteBarrier((void**)&(((&unmarshaled.___pose))->___position), (void*)NULL);
+	#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+	Il2CppCodeGenWriteBarrier((void**)&(((&unmarshaled.___pose))->___rotation), (void*)NULL);
+	#endif
+	uint32_t unmarshaledbuttons_temp_1 = 0;
+	unmarshaledbuttons_temp_1 = marshaled.___buttons;
+	unmarshaled.___buttons = unmarshaledbuttons_temp_1;
+	float unmarshaledtrigger_temp_2 = 0.0f;
+	unmarshaledtrigger_temp_2 = marshaled.___trigger;
+	unmarshaled.___trigger = unmarshaledtrigger_temp_2;
+	float unmarshaledgrip_temp_3 = 0.0f;
+	unmarshaledgrip_temp_3 = marshaled.___grip;
+	unmarshaled.___grip = unmarshaledgrip_temp_3;
+	float unmarshaledstickX_temp_4 = 0.0f;
+	unmarshaledstickX_temp_4 = marshaled.___stickX;
+	unmarshaled.___stickX = unmarshaledstickX_temp_4;
+	float unmarshaledstickY_temp_5 = 0.0f;
+	unmarshaledstickY_temp_5 = marshaled.___stickY;
+	unmarshaled.___stickY = unmarshaledstickY_temp_5;
+	int32_t unmarshaledisActive_temp_6 = 0;
+	unmarshaledisActive_temp_6 = marshaled.___isActive;
+	unmarshaled.___isActive = unmarshaledisActive_temp_6;
+}
+IL2CPP_EXTERN_C void ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshal_pinvoke_cleanup(ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshaled_pinvoke& marshaled)
+{
+	VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshal_pinvoke_cleanup(marshaled.___pose);
+}
+
+
+IL2CPP_EXTERN_C void ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshal_com(const ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965& unmarshaled, ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshaled_com& marshaled)
+{
+	VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshal_com(unmarshaled.___pose, marshaled.___pose);
+	marshaled.___buttons = unmarshaled.___buttons;
+	marshaled.___trigger = unmarshaled.___trigger;
+	marshaled.___grip = unmarshaled.___grip;
+	marshaled.___stickX = unmarshaled.___stickX;
+	marshaled.___stickY = unmarshaled.___stickY;
+	marshaled.___isActive = unmarshaled.___isActive;
+}
+IL2CPP_EXTERN_C void ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshal_com_back(const ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshaled_com& marshaled, ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965& unmarshaled)
+{
+	VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1 unmarshaledpose_temp_0;
+	memset((&unmarshaledpose_temp_0), 0, sizeof(unmarshaledpose_temp_0));
+	VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshal_com_back(marshaled.___pose, unmarshaledpose_temp_0);
+	unmarshaled.___pose = unmarshaledpose_temp_0;
+	Il2CppCodeGenWriteBarrier((void**)&(((&unmarshaled.___pose))->___position), (void*)NULL);
+	#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+	Il2CppCodeGenWriteBarrier((void**)&(((&unmarshaled.___pose))->___rotation), (void*)NULL);
+	#endif
+	uint32_t unmarshaledbuttons_temp_1 = 0;
+	unmarshaledbuttons_temp_1 = marshaled.___buttons;
+	unmarshaled.___buttons = unmarshaledbuttons_temp_1;
+	float unmarshaledtrigger_temp_2 = 0.0f;
+	unmarshaledtrigger_temp_2 = marshaled.___trigger;
+	unmarshaled.___trigger = unmarshaledtrigger_temp_2;
+	float unmarshaledgrip_temp_3 = 0.0f;
+	unmarshaledgrip_temp_3 = marshaled.___grip;
+	unmarshaled.___grip = unmarshaledgrip_temp_3;
+	float unmarshaledstickX_temp_4 = 0.0f;
+	unmarshaledstickX_temp_4 = marshaled.___stickX;
+	unmarshaled.___stickX = unmarshaledstickX_temp_4;
+	float unmarshaledstickY_temp_5 = 0.0f;
+	unmarshaledstickY_temp_5 = marshaled.___stickY;
+	unmarshaled.___stickY = unmarshaledstickY_temp_5;
+	int32_t unmarshaledisActive_temp_6 = 0;
+	unmarshaledisActive_temp_6 = marshaled.___isActive;
+	unmarshaled.___isActive = unmarshaledisActive_temp_6;
+}
+IL2CPP_EXTERN_C void ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshal_com_cleanup(ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshaled_com& marshaled)
+{
+	VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshal_com_cleanup(marshaled.___pose);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+
+
+
+
+
+
+IL2CPP_EXTERN_C void VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63_marshal_pinvoke(const VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63& unmarshaled, VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63_marshaled_pinvoke& marshaled)
+{
+	marshaled.___timestampSec = unmarshaled.___timestampSec;
+	VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshal_pinvoke(unmarshaled.___hmdPose, marshaled.___hmdPose);
+	ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshal_pinvoke(unmarshaled.___leftCtrl, marshaled.___leftCtrl);
+	ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshal_pinvoke(unmarshaled.___rightCtrl, marshaled.___rightCtrl);
+	if (unmarshaled.___leftHandJoints != NULL)
+	{
+		if (30 > (unmarshaled.___leftHandJoints)->max_length)
+		{
+			IL2CPP_RAISE_MANAGED_EXCEPTION(il2cpp_codegen_get_argument_exception("", "Type could not be marshaled because the length of an embedded array instance does not match the declared length in the layout."), NULL);
+		}
+
+		for (int32_t i = 0; i < ARRAY_LENGTH_AS_INT32(30); i++)
+		{
+			(marshaled.___leftHandJoints)[i] = (unmarshaled.___leftHandJoints)->GetAtUnchecked(static_cast<il2cpp_array_size_t>(i));
+		}
+	}
+	marshaled.___leftHandJointCount = unmarshaled.___leftHandJointCount;
+	if (unmarshaled.___rightHandJoints != NULL)
+	{
+		if (30 > (unmarshaled.___rightHandJoints)->max_length)
+		{
+			IL2CPP_RAISE_MANAGED_EXCEPTION(il2cpp_codegen_get_argument_exception("", "Type could not be marshaled because the length of an embedded array instance does not match the declared length in the layout."), NULL);
+		}
+
+		for (int32_t i = 0; i < ARRAY_LENGTH_AS_INT32(30); i++)
+		{
+			(marshaled.___rightHandJoints)[i] = (unmarshaled.___rightHandJoints)->GetAtUnchecked(static_cast<il2cpp_array_size_t>(i));
+		}
+	}
+	marshaled.___rightHandJointCount = unmarshaled.___rightHandJointCount;
+}
+IL2CPP_EXTERN_C void VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63_marshal_pinvoke_back(const VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63_marshaled_pinvoke& marshaled, VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63& unmarshaled)
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	double unmarshaledtimestampSec_temp_0 = 0.0;
+	unmarshaledtimestampSec_temp_0 = marshaled.___timestampSec;
+	unmarshaled.___timestampSec = unmarshaledtimestampSec_temp_0;
+	VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1 unmarshaledhmdPose_temp_1;
+	memset((&unmarshaledhmdPose_temp_1), 0, sizeof(unmarshaledhmdPose_temp_1));
+	VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshal_pinvoke_back(marshaled.___hmdPose, unmarshaledhmdPose_temp_1);
+	unmarshaled.___hmdPose = unmarshaledhmdPose_temp_1;
+	Il2CppCodeGenWriteBarrier((void**)&(((&unmarshaled.___hmdPose))->___position), (void*)NULL);
+	#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+	Il2CppCodeGenWriteBarrier((void**)&(((&unmarshaled.___hmdPose))->___rotation), (void*)NULL);
+	#endif
+	ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965 unmarshaledleftCtrl_temp_2;
+	memset((&unmarshaledleftCtrl_temp_2), 0, sizeof(unmarshaledleftCtrl_temp_2));
+	ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshal_pinvoke_back(marshaled.___leftCtrl, unmarshaledleftCtrl_temp_2);
+	unmarshaled.___leftCtrl = unmarshaledleftCtrl_temp_2;
+	Il2CppCodeGenWriteBarrier((void**)&((&(((&unmarshaled.___leftCtrl))->___pose))->___position), (void*)NULL);
+	#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+	Il2CppCodeGenWriteBarrier((void**)&((&(((&unmarshaled.___leftCtrl))->___pose))->___rotation), (void*)NULL);
+	#endif
+	ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965 unmarshaledrightCtrl_temp_3;
+	memset((&unmarshaledrightCtrl_temp_3), 0, sizeof(unmarshaledrightCtrl_temp_3));
+	ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshal_pinvoke_back(marshaled.___rightCtrl, unmarshaledrightCtrl_temp_3);
+	unmarshaled.___rightCtrl = unmarshaledrightCtrl_temp_3;
+	Il2CppCodeGenWriteBarrier((void**)&((&(((&unmarshaled.___rightCtrl))->___pose))->___position), (void*)NULL);
+	#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+	Il2CppCodeGenWriteBarrier((void**)&((&(((&unmarshaled.___rightCtrl))->___pose))->___rotation), (void*)NULL);
+	#endif
+	unmarshaled.___leftHandJoints = reinterpret_cast<JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954*>((JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954*)SZArrayNew(JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954_il2cpp_TypeInfo_var, 30));
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___leftHandJoints), (void*)reinterpret_cast<JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954*>((JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954*)SZArrayNew(JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954_il2cpp_TypeInfo_var, 30)));
+	for (int32_t i = 0; i < ARRAY_LENGTH_AS_INT32(30); i++)
+	{
+		(unmarshaled.___leftHandJoints)->SetAtUnchecked(static_cast<il2cpp_array_size_t>(i), (marshaled.___leftHandJoints)[i]);
+	}
+	int32_t unmarshaledleftHandJointCount_temp_5 = 0;
+	unmarshaledleftHandJointCount_temp_5 = marshaled.___leftHandJointCount;
+	unmarshaled.___leftHandJointCount = unmarshaledleftHandJointCount_temp_5;
+	unmarshaled.___rightHandJoints = reinterpret_cast<JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954*>((JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954*)SZArrayNew(JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954_il2cpp_TypeInfo_var, 30));
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___rightHandJoints), (void*)reinterpret_cast<JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954*>((JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954*)SZArrayNew(JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954_il2cpp_TypeInfo_var, 30)));
+	for (int32_t i = 0; i < ARRAY_LENGTH_AS_INT32(30); i++)
+	{
+		(unmarshaled.___rightHandJoints)->SetAtUnchecked(static_cast<il2cpp_array_size_t>(i), (marshaled.___rightHandJoints)[i]);
+	}
+	int32_t unmarshaledrightHandJointCount_temp_7 = 0;
+	unmarshaledrightHandJointCount_temp_7 = marshaled.___rightHandJointCount;
+	unmarshaled.___rightHandJointCount = unmarshaledrightHandJointCount_temp_7;
+}
+IL2CPP_EXTERN_C void VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63_marshal_pinvoke_cleanup(VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63_marshaled_pinvoke& marshaled)
+{
+	VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshal_pinvoke_cleanup(marshaled.___hmdPose);
+	ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshal_pinvoke_cleanup(marshaled.___leftCtrl);
+	ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshal_pinvoke_cleanup(marshaled.___rightCtrl);
+}
+
+
+
+
+
+
+IL2CPP_EXTERN_C void VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63_marshal_com(const VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63& unmarshaled, VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63_marshaled_com& marshaled)
+{
+	marshaled.___timestampSec = unmarshaled.___timestampSec;
+	VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshal_com(unmarshaled.___hmdPose, marshaled.___hmdPose);
+	ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshal_com(unmarshaled.___leftCtrl, marshaled.___leftCtrl);
+	ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshal_com(unmarshaled.___rightCtrl, marshaled.___rightCtrl);
+	if (unmarshaled.___leftHandJoints != NULL)
+	{
+		if (30 > (unmarshaled.___leftHandJoints)->max_length)
+		{
+			IL2CPP_RAISE_MANAGED_EXCEPTION(il2cpp_codegen_get_argument_exception("", "Type could not be marshaled because the length of an embedded array instance does not match the declared length in the layout."), NULL);
+		}
+
+		for (int32_t i = 0; i < ARRAY_LENGTH_AS_INT32(30); i++)
+		{
+			(marshaled.___leftHandJoints)[i] = (unmarshaled.___leftHandJoints)->GetAtUnchecked(static_cast<il2cpp_array_size_t>(i));
+		}
+	}
+	marshaled.___leftHandJointCount = unmarshaled.___leftHandJointCount;
+	if (unmarshaled.___rightHandJoints != NULL)
+	{
+		if (30 > (unmarshaled.___rightHandJoints)->max_length)
+		{
+			IL2CPP_RAISE_MANAGED_EXCEPTION(il2cpp_codegen_get_argument_exception("", "Type could not be marshaled because the length of an embedded array instance does not match the declared length in the layout."), NULL);
+		}
+
+		for (int32_t i = 0; i < ARRAY_LENGTH_AS_INT32(30); i++)
+		{
+			(marshaled.___rightHandJoints)[i] = (unmarshaled.___rightHandJoints)->GetAtUnchecked(static_cast<il2cpp_array_size_t>(i));
+		}
+	}
+	marshaled.___rightHandJointCount = unmarshaled.___rightHandJointCount;
+}
+IL2CPP_EXTERN_C void VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63_marshal_com_back(const VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63_marshaled_com& marshaled, VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63& unmarshaled)
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	double unmarshaledtimestampSec_temp_0 = 0.0;
+	unmarshaledtimestampSec_temp_0 = marshaled.___timestampSec;
+	unmarshaled.___timestampSec = unmarshaledtimestampSec_temp_0;
+	VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1 unmarshaledhmdPose_temp_1;
+	memset((&unmarshaledhmdPose_temp_1), 0, sizeof(unmarshaledhmdPose_temp_1));
+	VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshal_com_back(marshaled.___hmdPose, unmarshaledhmdPose_temp_1);
+	unmarshaled.___hmdPose = unmarshaledhmdPose_temp_1;
+	Il2CppCodeGenWriteBarrier((void**)&(((&unmarshaled.___hmdPose))->___position), (void*)NULL);
+	#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+	Il2CppCodeGenWriteBarrier((void**)&(((&unmarshaled.___hmdPose))->___rotation), (void*)NULL);
+	#endif
+	ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965 unmarshaledleftCtrl_temp_2;
+	memset((&unmarshaledleftCtrl_temp_2), 0, sizeof(unmarshaledleftCtrl_temp_2));
+	ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshal_com_back(marshaled.___leftCtrl, unmarshaledleftCtrl_temp_2);
+	unmarshaled.___leftCtrl = unmarshaledleftCtrl_temp_2;
+	Il2CppCodeGenWriteBarrier((void**)&((&(((&unmarshaled.___leftCtrl))->___pose))->___position), (void*)NULL);
+	#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+	Il2CppCodeGenWriteBarrier((void**)&((&(((&unmarshaled.___leftCtrl))->___pose))->___rotation), (void*)NULL);
+	#endif
+	ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965 unmarshaledrightCtrl_temp_3;
+	memset((&unmarshaledrightCtrl_temp_3), 0, sizeof(unmarshaledrightCtrl_temp_3));
+	ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshal_com_back(marshaled.___rightCtrl, unmarshaledrightCtrl_temp_3);
+	unmarshaled.___rightCtrl = unmarshaledrightCtrl_temp_3;
+	Il2CppCodeGenWriteBarrier((void**)&((&(((&unmarshaled.___rightCtrl))->___pose))->___position), (void*)NULL);
+	#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+	Il2CppCodeGenWriteBarrier((void**)&((&(((&unmarshaled.___rightCtrl))->___pose))->___rotation), (void*)NULL);
+	#endif
+	unmarshaled.___leftHandJoints = reinterpret_cast<JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954*>((JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954*)SZArrayNew(JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954_il2cpp_TypeInfo_var, 30));
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___leftHandJoints), (void*)reinterpret_cast<JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954*>((JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954*)SZArrayNew(JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954_il2cpp_TypeInfo_var, 30)));
+	for (int32_t i = 0; i < ARRAY_LENGTH_AS_INT32(30); i++)
+	{
+		(unmarshaled.___leftHandJoints)->SetAtUnchecked(static_cast<il2cpp_array_size_t>(i), (marshaled.___leftHandJoints)[i]);
+	}
+	int32_t unmarshaledleftHandJointCount_temp_5 = 0;
+	unmarshaledleftHandJointCount_temp_5 = marshaled.___leftHandJointCount;
+	unmarshaled.___leftHandJointCount = unmarshaledleftHandJointCount_temp_5;
+	unmarshaled.___rightHandJoints = reinterpret_cast<JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954*>((JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954*)SZArrayNew(JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954_il2cpp_TypeInfo_var, 30));
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___rightHandJoints), (void*)reinterpret_cast<JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954*>((JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954*)SZArrayNew(JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954_il2cpp_TypeInfo_var, 30)));
+	for (int32_t i = 0; i < ARRAY_LENGTH_AS_INT32(30); i++)
+	{
+		(unmarshaled.___rightHandJoints)->SetAtUnchecked(static_cast<il2cpp_array_size_t>(i), (marshaled.___rightHandJoints)[i]);
+	}
+	int32_t unmarshaledrightHandJointCount_temp_7 = 0;
+	unmarshaledrightHandJointCount_temp_7 = marshaled.___rightHandJointCount;
+	unmarshaled.___rightHandJointCount = unmarshaledrightHandJointCount_temp_7;
+}
+IL2CPP_EXTERN_C void VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63_marshal_com_cleanup(VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63_marshaled_com& marshaled)
+{
+	VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1_marshal_com_cleanup(marshaled.___hmdPose);
+	ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshal_com_cleanup(marshaled.___leftCtrl);
+	ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965_marshal_com_cleanup(marshaled.___rightCtrl);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 91562
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TelemetriaBootstrap_TryWriteJoint_m97C10C78462976E55C548D0AD7EDCC2C248845AF (TelemetriaBootstrap_t288DC21743CA958EC6417176DAEBA8D29CFA403B* __this, XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 ___0_hand, int32_t ___1_id, JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774* ___2_js, const RuntimeMethod* method) 
+{
+	XRHandJoint_tDB955774276659AFD2294D516FC8A76A51E94783 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	int32_t V_1 = 0;
+	bool V_2 = false;
+	Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 V_3;
+	memset((&V_3), 0, sizeof(V_3));
+	bool V_4 = false;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_5;
+	memset((&V_5), 0, sizeof(V_5));
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774 V_7;
+	memset((&V_7), 0, sizeof(V_7));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 G_B3_0;
+	memset((&G_B3_0), 0, sizeof(G_B3_0));
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 G_B6_0;
+	memset((&G_B6_0), 0, sizeof(G_B6_0));
+	JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774* G_B8_0 = NULL;
+	JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774* G_B8_1 = NULL;
+	JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774* G_B7_0 = NULL;
+	JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774* G_B7_1 = NULL;
+	int32_t G_B9_0 = 0;
+	JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774* G_B9_1 = NULL;
+	JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774* G_B9_2 = NULL;
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:41>
+		JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774* L_0 = ___2_js;
+		il2cpp_codegen_initobj(L_0, sizeof(JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774));
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:42>
+		int32_t L_1 = ___1_id;
+		XRHandJoint_tDB955774276659AFD2294D516FC8A76A51E94783 L_2;
+		L_2 = XRHand_GetJoint_mDD5E7D4F45C9701AF8911EA4394F258CB5E68035((&___0_hand), L_1, NULL);
+		V_0 = L_2;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:45>
+		int32_t L_3;
+		L_3 = XRHandJoint_get_trackingState_mD1202D64E796D92C38FA87BD02DFBD58AF5E4696_inline((&V_0), NULL);
+		V_1 = L_3;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:46>
+		int32_t L_4;
+		L_4 = XRHandJoint_get_trackingState_mD1202D64E796D92C38FA87BD02DFBD58AF5E4696_inline((&V_0), NULL);
+		V_2 = (bool)((!(((uint32_t)((int32_t)((int32_t)L_4&2))) <= ((uint32_t)0)))? 1 : 0);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:50>
+		bool L_5;
+		L_5 = XRHandJoint_TryGetPose_m1AA1E69E7753E1CC4E64F8649751BF7D30CE113E((&V_0), (&V_3), NULL);
+		V_4 = L_5;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:51>
+		bool L_6 = V_4;
+		if (L_6)
+		{
+			goto IL_003b;
+		}
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7;
+		L_7 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
+		G_B3_0 = L_7;
+		goto IL_0041;
+	}
+
+IL_003b:
+	{
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_8 = V_3;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9 = L_8.___position;
+		G_B3_0 = L_9;
+	}
+
+IL_0041:
+	{
+		V_5 = G_B3_0;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:52>
+		bool L_10 = V_4;
+		if (L_10)
+		{
+			goto IL_004e;
+		}
+	}
+	{
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_11;
+		L_11 = Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline(NULL);
+		G_B6_0 = L_11;
+		goto IL_0054;
+	}
+
+IL_004e:
+	{
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_12 = V_3;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_13 = L_12.___rotation;
+		G_B6_0 = L_13;
+	}
+
+IL_0054:
+	{
+		V_6 = G_B6_0;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:55>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14 = V_5;
+		float L_15 = L_14.___z;
+		(&V_5)->___z = ((-L_15));
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:56>
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_16 = V_6;
+		float L_17 = L_16.___x;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_18 = V_6;
+		float L_19 = L_18.___y;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_20 = V_6;
+		float L_21 = L_20.___z;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_22 = V_6;
+		float L_23 = L_22.___w;
+		Quaternion__ctor_m868FD60AA65DD5A8AC0C5DEB0608381A8D85FCD8_inline((&V_6), ((-L_17)), ((-L_19)), L_21, L_23, NULL);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:58>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:59>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:60>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:61>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:62>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:63>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:64>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:65>
+		JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774* L_24 = ___2_js;
+		il2cpp_codegen_initobj((&V_7), sizeof(JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774));
+		int32_t L_25 = ___1_id;
+		int32_t L_26;
+		L_26 = XRHandJointIDUtility_ToIndex_mBF5EC77C077B14029F71E64F112F37544BFD9E02(L_25, NULL);
+		(&V_7)->___idIndex = L_26;
+		int32_t L_27 = V_1;
+		(&V_7)->___state = L_27;
+		bool L_28 = V_2;
+		bool L_29 = V_4;
+		if (((int32_t)((int32_t)L_28&(int32_t)L_29)))
+		{
+			G_B8_0 = (&V_7);
+			G_B8_1 = L_24;
+			goto IL_00b3;
+		}
+		G_B7_0 = (&V_7);
+		G_B7_1 = L_24;
+	}
+	{
+		G_B9_0 = 0;
+		G_B9_1 = G_B7_0;
+		G_B9_2 = G_B7_1;
+		goto IL_00b4;
+	}
+
+IL_00b3:
+	{
+		G_B9_0 = 1;
+		G_B9_1 = G_B8_0;
+		G_B9_2 = G_B8_1;
+	}
+
+IL_00b4:
+	{
+		G_B9_1->___hasPose = (uint8_t)((int32_t)(uint8_t)G_B9_0);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_30 = V_5;
+		float L_31 = L_30.___x;
+		(&V_7)->___px = L_31;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_32 = V_5;
+		float L_33 = L_32.___y;
+		(&V_7)->___py = L_33;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_34 = V_5;
+		float L_35 = L_34.___z;
+		(&V_7)->___pz = L_35;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_36 = V_6;
+		float L_37 = L_36.___x;
+		(&V_7)->___qx = L_37;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_38 = V_6;
+		float L_39 = L_38.___y;
+		(&V_7)->___qy = L_39;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_40 = V_6;
+		float L_41 = L_40.___z;
+		(&V_7)->___qz = L_41;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_42 = V_6;
+		float L_43 = L_42.___w;
+		(&V_7)->___qw = L_43;
+		JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774 L_44 = V_7;
+		*(JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774*)G_B9_2 = L_44;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:66>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 91563
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* TelemetriaBootstrap_GenerateSessionIdHuman_m08063A0629DCE84445FC51848847D94BA57CA0F8 (String_t* ___0_appPrefix, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral3B2C1C62D4D1C2A0C8A9AC42DB00D33C654F9AD0);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral845601714FB132030B7585887918D078E9CE2267);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE42E8BB820D4F7550A0F04619F4E15FDC56943B9);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* V_0 = NULL;
+	String_t* V_1 = NULL;
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	Guid_t V_3;
+	memset((&V_3), 0, sizeof(V_3));
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:72>
+		il2cpp_codegen_runtime_class_init_inline(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var);
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_0;
+		L_0 = DateTime_get_UtcNow_m06B6E9995FE16846A0F71EC9DB23E90BE2C5F9FA(NULL);
+		V_2 = L_0;
+		String_t* L_1;
+		L_1 = DateTime_ToString_m6963A84785C320DA776C9FCFFEDAF26C8F1A8D78((&V_2), _stringLiteral845601714FB132030B7585887918D078E9CE2267, NULL);
+		V_0 = L_1;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:73>
+		Guid_t L_2;
+		L_2 = Guid_NewGuid_m1F4894E8DC089811D6252148AD5858E58D43A7BD(NULL);
+		V_3 = L_2;
+		String_t* L_3;
+		L_3 = Guid_ToString_mDAA91A4A993E3A7AD8339665E3F0CC35FE00E833((&V_3), _stringLiteralE42E8BB820D4F7550A0F04619F4E15FDC56943B9, NULL);
+		NullCheck(L_3);
+		String_t* L_4;
+		L_4 = String_Substring_mB1D94F47935D22E130FF2C01DBB6A4135FBB76CE(L_3, 0, 6, NULL);
+		V_1 = L_4;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:74>
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_5 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)5);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_6 = L_5;
+		String_t* L_7 = ___0_appPrefix;
+		NullCheck(L_6);
+		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(0), (String_t*)L_7);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_8 = L_6;
+		NullCheck(L_8);
+		(L_8)->SetAt(static_cast<il2cpp_array_size_t>(1), (String_t*)_stringLiteral3B2C1C62D4D1C2A0C8A9AC42DB00D33C654F9AD0);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_9 = L_8;
+		String_t* L_10 = V_0;
+		NullCheck(L_9);
+		(L_9)->SetAt(static_cast<il2cpp_array_size_t>(2), (String_t*)L_10);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_11 = L_9;
+		NullCheck(L_11);
+		(L_11)->SetAt(static_cast<il2cpp_array_size_t>(3), (String_t*)_stringLiteral3B2C1C62D4D1C2A0C8A9AC42DB00D33C654F9AD0);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_12 = L_11;
+		String_t* L_13 = V_1;
+		NullCheck(L_12);
+		(L_12)->SetAt(static_cast<il2cpp_array_size_t>(4), (String_t*)L_13);
+		String_t* L_14;
+		L_14 = String_Concat_m647EBF831F54B6DF7D5AFA5FD012CF4EE7571B6A(L_12, NULL);
+		return L_14;
+	}
+}
+// Method Definition Index: 91564
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TelemetriaBootstrap_Awake_mFCBB13885A4EB504021ADFB5431468B73057BBD7 (TelemetriaBootstrap_t288DC21743CA958EC6417176DAEBA8D29CFA403B* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Marshal_tD976A56A90263C3CE2B780D4B1CADADE2E70B4A7_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&XRGeneralSettings_t8F8D096944606B5AD845D010706BF7094ADEC8CE_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&XRLoader_GetLoadedSubsystem_TisXRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C_m57CC878CA85F7B10470C1F9691CC4A5936D5BEB1_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2C7BDCEAB6ABAA301B735827EA3F18D1C3B9B6DB);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral467B41F32BDEC0B129056D727B0CA9CD5B59B324);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral960E5E7F211EFF3243DF14EDD1901DC9EF314D62);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralFC5603D8C561BECE88290490810020B9B8F93EFD);
+		s_Il2CppMethodInitialized = true;
+	}
+	XRLoader_t80B1B1934C40561C5352ABC95D567DC2A7C9C976* V_0 = NULL;
+	String_t* V_1 = NULL;
+	String_t* V_2 = NULL;
+	TelemetryConfigPlain_t2AC994D2BABA2EB2D5E249C31FC76F035E21E766 V_3;
+	memset((&V_3), 0, sizeof(V_3));
+	int32_t V_4 = 0;
+	uint32_t V_5 = 0;
+	TelemetryConfigPlain_t2AC994D2BABA2EB2D5E249C31FC76F035E21E766 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	XRGeneralSettings_t8F8D096944606B5AD845D010706BF7094ADEC8CE* G_B2_0 = NULL;
+	XRGeneralSettings_t8F8D096944606B5AD845D010706BF7094ADEC8CE* G_B1_0 = NULL;
+	XRLoader_t80B1B1934C40561C5352ABC95D567DC2A7C9C976* G_B5_0 = NULL;
+	XRManagerSettings_t7923B66EB3FEE58C7B9F85FF61749B774D3B9E52* G_B4_0 = NULL;
+	XRManagerSettings_t7923B66EB3FEE58C7B9F85FF61749B774D3B9E52* G_B3_0 = NULL;
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:80>
+		il2cpp_codegen_runtime_class_init_inline(XRGeneralSettings_t8F8D096944606B5AD845D010706BF7094ADEC8CE_il2cpp_TypeInfo_var);
+		XRGeneralSettings_t8F8D096944606B5AD845D010706BF7094ADEC8CE* L_0;
+		L_0 = XRGeneralSettings_get_Instance_m9F222F982E62E066E119754858D8E73CFE42048C_inline(NULL);
+		XRGeneralSettings_t8F8D096944606B5AD845D010706BF7094ADEC8CE* L_1 = L_0;
+		if (L_1)
+		{
+			G_B2_0 = L_1;
+			goto IL_000c;
+		}
+		G_B1_0 = L_1;
+	}
+	{
+		G_B5_0 = ((XRLoader_t80B1B1934C40561C5352ABC95D567DC2A7C9C976*)(NULL));
+		goto IL_001d;
+	}
+
+IL_000c:
+	{
+		NullCheck(G_B2_0);
+		XRManagerSettings_t7923B66EB3FEE58C7B9F85FF61749B774D3B9E52* L_2;
+		L_2 = XRGeneralSettings_get_Manager_m112FEB4E6DFB7B5F5C4A2DEC4E975CF2EBD51B42_inline(G_B2_0, NULL);
+		XRManagerSettings_t7923B66EB3FEE58C7B9F85FF61749B774D3B9E52* L_3 = L_2;
+		if (L_3)
+		{
+			G_B4_0 = L_3;
+			goto IL_0018;
+		}
+		G_B3_0 = L_3;
+	}
+	{
+		G_B5_0 = ((XRLoader_t80B1B1934C40561C5352ABC95D567DC2A7C9C976*)(NULL));
+		goto IL_001d;
+	}
+
+IL_0018:
+	{
+		NullCheck(G_B4_0);
+		XRLoader_t80B1B1934C40561C5352ABC95D567DC2A7C9C976* L_4;
+		L_4 = XRManagerSettings_get_activeLoader_mFB3B679005792D3DF871EAA7120DD86DCA1D5DEA_inline(G_B4_0, NULL);
+		G_B5_0 = L_4;
+	}
+
+IL_001d:
+	{
+		V_0 = G_B5_0;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:81>
+		XRLoader_t80B1B1934C40561C5352ABC95D567DC2A7C9C976* L_5 = V_0;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_6;
+		L_6 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_5, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_6)
+		{
+			goto IL_0033;
+		}
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:82>
+		XRLoader_t80B1B1934C40561C5352ABC95D567DC2A7C9C976* L_7 = V_0;
+		NullCheck(L_7);
+		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_8;
+		L_8 = GenericVirtualFuncInvoker0< XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* >::Invoke(XRLoader_GetLoadedSubsystem_TisXRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C_m57CC878CA85F7B10470C1F9691CC4A5936D5BEB1_RuntimeMethod_var, L_7);
+		__this->____xrHands = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->____xrHands), (void*)L_8);
+	}
+
+IL_0033:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:84>
+		TelemetriaAPI_InyectarContextoJava_m47E0D5F2A6B998801F810BFD3EF9AB7E48143F4D(NULL);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:87>
+		il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+		String_t* L_9;
+		L_9 = Application_get_productName_m9314FB94C4DE1F1731084FF30B9555F44BA477EB(NULL);
+		String_t* L_10;
+		L_10 = TelemetriaBootstrap_GenerateSessionIdHuman_m08063A0629DCE84445FC51848847D94BA57CA0F8(L_9, NULL);
+		V_1 = L_10;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:88>
+		String_t* L_11;
+		L_11 = SystemInfo_get_deviceModel_m308FFBADED4BF6CB34C318A0BBDA762D09A7F185(NULL);
+		String_t* L_12;
+		L_12 = Application_get_productName_m9314FB94C4DE1F1731084FF30B9555F44BA477EB(NULL);
+		String_t* L_13;
+		L_13 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(L_11, _stringLiteral960E5E7F211EFF3243DF14EDD1901DC9EF314D62, L_12, NULL);
+		V_2 = L_13;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:91>
+		String_t* L_14 = V_1;
+		il2cpp_codegen_runtime_class_init_inline(Marshal_tD976A56A90263C3CE2B780D4B1CADADE2E70B4A7_il2cpp_TypeInfo_var);
+		intptr_t L_15;
+		L_15 = Marshal_StringToHGlobalAnsi_mE6070591B7CC1DC279324657D93B6EB0FD4CACDD(L_14, NULL);
+		__this->___sessPtr = L_15;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:92>
+		String_t* L_16 = V_2;
+		intptr_t L_17;
+		L_17 = Marshal_StringToHGlobalAnsi_mE6070591B7CC1DC279324657D93B6EB0FD4CACDD(L_16, NULL);
+		__this->___devInfoPtr = L_17;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:94>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:95>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:96>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:97>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:98>
+		il2cpp_codegen_initobj((&V_6), sizeof(TelemetryConfigPlain_t2AC994D2BABA2EB2D5E249C31FC76F035E21E766));
+		intptr_t L_18 = __this->___sessPtr;
+		(&V_6)->___sessionId = L_18;
+		intptr_t L_19 = __this->___devInfoPtr;
+		(&V_6)->___deviceInfo = L_19;
+		TelemetryConfigPlain_t2AC994D2BABA2EB2D5E249C31FC76F035E21E766 L_20 = V_6;
+		V_3 = L_20;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:100>
+		int32_t L_21;
+		L_21 = TelemetriaAPI_telemetry_initialize_m18ECDE3E53E92BD00482AA95A60F01E257576ED6((&V_3), NULL);
+		V_4 = L_21;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:101>
+		String_t* L_22;
+		L_22 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_4), NULL);
+		String_t* L_23;
+		L_23 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteralFC5603D8C561BECE88290490810020B9B8F93EFD, L_22, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_23, NULL);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:104>
+		int32_t L_24 = V_4;
+		if ((((int32_t)L_24) < ((int32_t)1)))
+		{
+			goto IL_00cc;
+		}
+	}
+	{
+		int32_t L_25 = V_4;
+		if ((((int32_t)L_25) > ((int32_t)((int32_t)240))))
+		{
+			goto IL_00cc;
+		}
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:105>
+		int32_t L_26 = V_4;
+		__this->___frameRateHz = L_26;
+		goto IL_00d4;
+	}
+
+IL_00cc:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:107>
+		__this->___frameRateHz = ((int32_t)60);
+	}
+
+IL_00d4:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:108>
+		int32_t L_27 = __this->___frameRateHz;
+		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		int32_t L_28;
+		L_28 = Math_Max_m530EBA549AFD98CFC2BD29FE86C6376E67DF11CF(1, L_27, NULL);
+		__this->___periodSec = ((double)((1.0)/((double)L_28)));
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:111>
+		uint32_t L_29;
+		L_29 = TelemetriaAPI_telemetry_get_feature_flags_mBFCC5E3E128A1995CD5EF4C40529B573250FF53E(NULL);
+		V_5 = L_29;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:112>
+		uint32_t L_30 = V_5;
+		__this->___fHand = (bool)((!(((uint32_t)((int32_t)((int32_t)L_30&1))) <= ((uint32_t)0)))? 1 : 0);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:113>
+		uint32_t L_31 = V_5;
+		__this->___fPrimary = (bool)((!(((uint32_t)((int32_t)((int32_t)L_31&2))) <= ((uint32_t)0)))? 1 : 0);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:114>
+		uint32_t L_32 = V_5;
+		__this->___fSecondary = (bool)((!(((uint32_t)((int32_t)((int32_t)L_32&4))) <= ((uint32_t)0)))? 1 : 0);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:115>
+		uint32_t L_33 = V_5;
+		__this->___fGrip = (bool)((!(((uint32_t)((int32_t)((int32_t)L_33&8))) <= ((uint32_t)0)))? 1 : 0);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:116>
+		uint32_t L_34 = V_5;
+		__this->___fTrigger = (bool)((!(((uint32_t)((int32_t)((int32_t)L_34&((int32_t)16)))) <= ((uint32_t)0)))? 1 : 0);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:117>
+		uint32_t L_35 = V_5;
+		__this->___fJoystick = (bool)((!(((uint32_t)((int32_t)((int32_t)L_35&((int32_t)32)))) <= ((uint32_t)0)))? 1 : 0);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:118>
+		uint32_t L_36 = V_5;
+		uint32_t L_37 = L_36;
+		RuntimeObject* L_38 = Box(il2cpp_defaults.uint32_class, &L_37);
+		String_t* L_39;
+		L_39 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteral467B41F32BDEC0B129056D727B0CA9CD5B59B324, L_38, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_39, NULL);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:121>
+		TelemetriaBootstrap_AsignarDispositivos_m126A6F5C2F88526BA56B5913D18F780EE27E3FE6(__this, NULL);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:123>
+		bool L_40 = __this->___fHand;
+		if (!L_40)
+		{
+			goto IL_0190;
+		}
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:125>
+		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_41 = __this->____xrHands;
+		if (L_41)
+		{
+			goto IL_017f;
+		}
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:125>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteral2C7BDCEAB6ABAA301B735827EA3F18D1C3B9B6DB, NULL);
+		return;
+	}
+
+IL_017f:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:126>
+		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_42 = __this->____xrHands;
+		NullCheck(L_42);
+		NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB L_43;
+		L_43 = XRHandSubsystem_get_jointsInLayout_m4C3FFC2BE1D371669B3A0EE43E496D69AA20952A_inline(L_42, NULL);
+		__this->___jointsAvailable = L_43;
+	}
+
+IL_0190:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:128>
+		return;
+	}
+}
+// Method Definition Index: 91565
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TelemetriaBootstrap_OnEnable_m3EDA4D82E3FF75CFCBB91F9F81D11F6D764C968E (TelemetriaBootstrap_t288DC21743CA958EC6417176DAEBA8D29CFA403B* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_tFAB0B519749BBE2B7AAD946105FAE8116636A8BC_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TelemetriaBootstrap_OnBeforeRenderTick_m524AF961CBA7656B1B0879837A3B74A38B17BD03_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TelemetriaBootstrap_OnDeviceEvent_mE80CE79E1E8A87173F0E3F3E4142B28F805831D8_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:132>
+		Action_1_tFAB0B519749BBE2B7AAD946105FAE8116636A8BC* L_0 = (Action_1_tFAB0B519749BBE2B7AAD946105FAE8116636A8BC*)il2cpp_codegen_object_new(Action_1_tFAB0B519749BBE2B7AAD946105FAE8116636A8BC_il2cpp_TypeInfo_var);
+		Action_1__ctor_m9EFC6656FE579E4D72FFCA991DE5860FA28DD71E(L_0, __this, (intptr_t)((void*)TelemetriaBootstrap_OnDeviceEvent_mE80CE79E1E8A87173F0E3F3E4142B28F805831D8_RuntimeMethod_var), NULL);
+		InputDevices_add_deviceConnected_m0329DBAE47CA4A20778F7DCBA470FCF9A672E9C9(L_0, NULL);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:133>
+		Action_1_tFAB0B519749BBE2B7AAD946105FAE8116636A8BC* L_1 = (Action_1_tFAB0B519749BBE2B7AAD946105FAE8116636A8BC*)il2cpp_codegen_object_new(Action_1_tFAB0B519749BBE2B7AAD946105FAE8116636A8BC_il2cpp_TypeInfo_var);
+		Action_1__ctor_m9EFC6656FE579E4D72FFCA991DE5860FA28DD71E(L_1, __this, (intptr_t)((void*)TelemetriaBootstrap_OnDeviceEvent_mE80CE79E1E8A87173F0E3F3E4142B28F805831D8_RuntimeMethod_var), NULL);
+		InputDevices_add_deviceDisconnected_mADAB4CDAFF3655811C41D7715B29DCC0A2082F1B(L_1, NULL);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:136>
+		UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* L_2 = (UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7*)il2cpp_codegen_object_new(UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7_il2cpp_TypeInfo_var);
+		UnityAction__ctor_mC53E20D6B66E0D5688CD81B88DBB34F5A58B7131(L_2, __this, (intptr_t)((void*)TelemetriaBootstrap_OnBeforeRenderTick_m524AF961CBA7656B1B0879837A3B74A38B17BD03_RuntimeMethod_var), NULL);
+		il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+		Application_add_onBeforeRender_mEE8925294C807AD08FA0FF35D4C663E098510394(L_2, NULL);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:137>
+		__this->___subscribed = (bool)1;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:138>
+		return;
+	}
+}
+// Method Definition Index: 91566
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TelemetriaBootstrap_OnDisable_mC7AFA57A38BD31CF1C7EC756F6C9C5FAE79B2EE3 (TelemetriaBootstrap_t288DC21743CA958EC6417176DAEBA8D29CFA403B* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_tFAB0B519749BBE2B7AAD946105FAE8116636A8BC_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TelemetriaBootstrap_OnBeforeRenderTick_m524AF961CBA7656B1B0879837A3B74A38B17BD03_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TelemetriaBootstrap_OnDeviceEvent_mE80CE79E1E8A87173F0E3F3E4142B28F805831D8_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:142>
+		Action_1_tFAB0B519749BBE2B7AAD946105FAE8116636A8BC* L_0 = (Action_1_tFAB0B519749BBE2B7AAD946105FAE8116636A8BC*)il2cpp_codegen_object_new(Action_1_tFAB0B519749BBE2B7AAD946105FAE8116636A8BC_il2cpp_TypeInfo_var);
+		Action_1__ctor_m9EFC6656FE579E4D72FFCA991DE5860FA28DD71E(L_0, __this, (intptr_t)((void*)TelemetriaBootstrap_OnDeviceEvent_mE80CE79E1E8A87173F0E3F3E4142B28F805831D8_RuntimeMethod_var), NULL);
+		InputDevices_remove_deviceConnected_m52D0C5E73A9BBEEF775E21DF93DDF0DD4F7D1BB5(L_0, NULL);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:143>
+		Action_1_tFAB0B519749BBE2B7AAD946105FAE8116636A8BC* L_1 = (Action_1_tFAB0B519749BBE2B7AAD946105FAE8116636A8BC*)il2cpp_codegen_object_new(Action_1_tFAB0B519749BBE2B7AAD946105FAE8116636A8BC_il2cpp_TypeInfo_var);
+		Action_1__ctor_m9EFC6656FE579E4D72FFCA991DE5860FA28DD71E(L_1, __this, (intptr_t)((void*)TelemetriaBootstrap_OnDeviceEvent_mE80CE79E1E8A87173F0E3F3E4142B28F805831D8_RuntimeMethod_var), NULL);
+		InputDevices_remove_deviceDisconnected_m1F052759E0E0911D2AB2B1275D49381BBFDCED1A(L_1, NULL);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:145>
+		bool L_2 = __this->___subscribed;
+		if (!L_2)
+		{
+			goto IL_0042;
+		}
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:147>
+		UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* L_3 = (UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7*)il2cpp_codegen_object_new(UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7_il2cpp_TypeInfo_var);
+		UnityAction__ctor_mC53E20D6B66E0D5688CD81B88DBB34F5A58B7131(L_3, __this, (intptr_t)((void*)TelemetriaBootstrap_OnBeforeRenderTick_m524AF961CBA7656B1B0879837A3B74A38B17BD03_RuntimeMethod_var), NULL);
+		il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+		Application_remove_onBeforeRender_m9F54448ED4059A26C9972E5C9ED2F6DCD58B4E24(L_3, NULL);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:148>
+		__this->___subscribed = (bool)0;
+	}
+
+IL_0042:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:150>
+		return;
+	}
+}
+// Method Definition Index: 91567
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TelemetriaBootstrap_OnBeforeRenderTick_m524AF961CBA7656B1B0879837A3B74A38B17BD03 (TelemetriaBootstrap_t288DC21743CA958EC6417176DAEBA8D29CFA403B* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_m9E76AA6A72E085E88D26A69D65F00586D85C17C7_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_CopyTo_m30B5CB0635B35DD5CA920AE66D45EEF78CF83F45_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_mCF8E925690C05591DC3F16CFA29F5548C7535F82_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Count_mE83B689121E912DC573E56AB0C2E6E3BAE0A5716_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_t13126CA31257DBCACDAE419100C519CD749758BE_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	double V_0 = 0.0;
+	VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 V_3;
+	memset((&V_3), 0, sizeof(V_3));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_4;
+	memset((&V_4), 0, sizeof(V_4));
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 V_5;
+	memset((&V_5), 0, sizeof(V_5));
+	float V_6 = 0.0f;
+	float V_7 = 0.0f;
+	bool V_8 = false;
+	bool V_9 = false;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_10;
+	memset((&V_10), 0, sizeof(V_10));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_11;
+	memset((&V_11), 0, sizeof(V_11));
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 V_12;
+	memset((&V_12), 0, sizeof(V_12));
+	float V_13 = 0.0f;
+	float V_14 = 0.0f;
+	bool V_15 = false;
+	bool V_16 = false;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_17;
+	memset((&V_17), 0, sizeof(V_17));
+	XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 V_18;
+	memset((&V_18), 0, sizeof(V_18));
+	XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 V_19;
+	memset((&V_19), 0, sizeof(V_19));
+	List_1_t13126CA31257DBCACDAE419100C519CD749758BE* V_20 = NULL;
+	int32_t V_21 = 0;
+	int32_t V_22 = 0;
+	int32_t V_23 = 0;
+	JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774 V_24;
+	memset((&V_24), 0, sizeof(V_24));
+	List_1_t13126CA31257DBCACDAE419100C519CD749758BE* V_25 = NULL;
+	int32_t V_26 = 0;
+	int32_t V_27 = 0;
+	int32_t V_28 = 0;
+	JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774 V_29;
+	memset((&V_29), 0, sizeof(V_29));
+	ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* G_B14_0 = NULL;
+	ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* G_B13_0 = NULL;
+	int32_t G_B15_0 = 0;
+	ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* G_B15_1 = NULL;
+	int32_t G_B27_0 = 0;
+	int32_t G_B32_0 = 0;
+	ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* G_B41_0 = NULL;
+	ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* G_B40_0 = NULL;
+	int32_t G_B42_0 = 0;
+	ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* G_B42_1 = NULL;
+	int32_t G_B54_0 = 0;
+	int32_t G_B59_0 = 0;
+	JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954* G_B76_0 = NULL;
+	VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63* G_B76_1 = NULL;
+	JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954* G_B75_0 = NULL;
+	VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63* G_B75_1 = NULL;
+	JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954* G_B88_0 = NULL;
+	VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63* G_B88_1 = NULL;
+	JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954* G_B87_0 = NULL;
+	VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63* G_B87_1 = NULL;
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:155>
+		double L_0;
+		L_0 = Time_get_realtimeSinceStartupAsDouble_m0CACE59E6CF8330D285551AE87951FF6749975B0(NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:157>
+		bool L_1 = __this->___zeroed;
+		if (L_1)
+		{
+			goto IL_001c;
+		}
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:159>
+		double L_2 = V_0;
+		__this->___t0 = L_2;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:160>
+		__this->___zeroed = (bool)1;
+	}
+
+IL_001c:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:164>
+		double L_3 = V_0;
+		double L_4 = __this->___nextTickSec;
+		if ((!(((double)L_3) < ((double)L_4))))
+		{
+			goto IL_0026;
+		}
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:165>
+		return;
+	}
+
+IL_0026:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:169>
+		double L_5 = V_0;
+		double L_6 = __this->___nextTickSec;
+		if ((!(((double)((double)il2cpp_codegen_subtract(L_5, L_6))) > ((double)(0.5)))))
+		{
+			goto IL_0049;
+		}
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:170>
+		double L_7 = V_0;
+		double L_8 = __this->___periodSec;
+		__this->___nextTickSec = ((double)il2cpp_codegen_add(L_7, L_8));
+		goto IL_005c;
+	}
+
+IL_0049:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:172>
+		double L_9 = __this->___nextTickSec;
+		double L_10 = __this->___periodSec;
+		__this->___nextTickSec = ((double)il2cpp_codegen_add(L_9, L_10));
+	}
+
+IL_005c:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:175>
+		il2cpp_codegen_initobj((&V_1), sizeof(VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63));
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:176>
+		double L_11 = V_0;
+		double L_12 = __this->___t0;
+		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		double L_13;
+		L_13 = Math_Max_m7BAC743E1752A51F258BB82DEBDD13E7C6D3ED26((0.0), ((double)il2cpp_codegen_subtract(L_11, L_12)), NULL);
+		(&V_1)->___timestampSec = L_13;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:179>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:180>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:181>
+		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* L_14 = (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD*)(&__this->___hmd);
+		bool L_15;
+		L_15 = InputDevice_get_isValid_mA908CF8195CECA44FF457430AFF9198C3FEC0948(L_14, NULL);
+		if (!L_15)
+		{
+			goto IL_0121;
+		}
+	}
+	{
+		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* L_16 = (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD*)(&__this->___hmd);
+		il2cpp_codegen_runtime_class_init_inline(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var);
+		InputFeatureUsage_1_t2E901FA41650EB29399194768CAA93D477CEBC58 L_17 = ((CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_StaticFields*)il2cpp_codegen_static_fields_for(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var))->___centerEyePosition;
+		bool L_18;
+		L_18 = InputDevice_TryGetFeatureValue_m472B5ECE996FB7440CACCF1E85722DA4963E3167(L_16, L_17, (&V_2), NULL);
+		if (!L_18)
+		{
+			goto IL_0121;
+		}
+	}
+	{
+		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* L_19 = (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD*)(&__this->___hmd);
+		il2cpp_codegen_runtime_class_init_inline(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var);
+		InputFeatureUsage_1_t8489CEC68B1EC178F2634079A9D7CD9E90D3CF5D L_20 = ((CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_StaticFields*)il2cpp_codegen_static_fields_for(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var))->___centerEyeRotation;
+		bool L_21;
+		L_21 = InputDevice_TryGetFeatureValue_m0C1A9761DD0D1C6D1EF4BAB2FAF1BC1A9541BB9F(L_19, L_20, (&V_3), NULL);
+		if (!L_21)
+		{
+			goto IL_0121;
+		}
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:183>
+		VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1* L_22 = (VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1*)(&(&V_1)->___hmdPose);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_23 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)3);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_24 = L_23;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_25 = V_2;
+		float L_26 = L_25.___x;
+		NullCheck(L_24);
+		(L_24)->SetAt(static_cast<il2cpp_array_size_t>(0), (float)L_26);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_27 = L_24;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_28 = V_2;
+		float L_29 = L_28.___y;
+		NullCheck(L_27);
+		(L_27)->SetAt(static_cast<il2cpp_array_size_t>(1), (float)L_29);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_30 = L_27;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_31 = V_2;
+		float L_32 = L_31.___z;
+		NullCheck(L_30);
+		(L_30)->SetAt(static_cast<il2cpp_array_size_t>(2), (float)((-L_32)));
+		L_22->___position = L_30;
+		Il2CppCodeGenWriteBarrier((void**)(&L_22->___position), (void*)L_30);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:184>
+		VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1* L_33 = (VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1*)(&(&V_1)->___hmdPose);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_34 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)4);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_35 = L_34;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_36 = V_3;
+		float L_37 = L_36.___x;
+		NullCheck(L_35);
+		(L_35)->SetAt(static_cast<il2cpp_array_size_t>(0), (float)((-L_37)));
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_38 = L_35;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_39 = V_3;
+		float L_40 = L_39.___y;
+		NullCheck(L_38);
+		(L_38)->SetAt(static_cast<il2cpp_array_size_t>(1), (float)((-L_40)));
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_41 = L_38;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_42 = V_3;
+		float L_43 = L_42.___z;
+		NullCheck(L_41);
+		(L_41)->SetAt(static_cast<il2cpp_array_size_t>(2), (float)L_43);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_44 = L_41;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_45 = V_3;
+		float L_46 = L_45.___w;
+		NullCheck(L_44);
+		(L_44)->SetAt(static_cast<il2cpp_array_size_t>(3), (float)L_46);
+		L_33->___rotation = L_44;
+		Il2CppCodeGenWriteBarrier((void**)(&L_33->___rotation), (void*)L_44);
+		goto IL_014d;
+	}
+
+IL_0121:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:188>
+		VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1* L_47 = (VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1*)(&(&V_1)->___hmdPose);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_48 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)3);
+		L_47->___position = L_48;
+		Il2CppCodeGenWriteBarrier((void**)(&L_47->___position), (void*)L_48);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:189>
+		VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1* L_49 = (VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1*)(&(&V_1)->___hmdPose);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_50 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)4);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_51 = L_50;
+		NullCheck(L_51);
+		(L_51)->SetAt(static_cast<il2cpp_array_size_t>(3), (float)(1.0f));
+		L_49->___rotation = L_51;
+		Il2CppCodeGenWriteBarrier((void**)(&L_49->___rotation), (void*)L_51);
+	}
+
+IL_014d:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:193>
+		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_52 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___leftCtrl);
+		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* L_53 = (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD*)(&__this->___left);
+		bool L_54;
+		L_54 = InputDevice_get_isValid_mA908CF8195CECA44FF457430AFF9198C3FEC0948(L_53, NULL);
+		if (L_54)
+		{
+			G_B14_0 = L_52;
+			goto IL_0164;
+		}
+		G_B13_0 = L_52;
+	}
+	{
+		G_B15_0 = 0;
+		G_B15_1 = G_B13_0;
+		goto IL_0165;
+	}
+
+IL_0164:
+	{
+		G_B15_0 = 1;
+		G_B15_1 = G_B14_0;
+	}
+
+IL_0165:
+	{
+		G_B15_1->___isActive = G_B15_0;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:194>
+		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* L_55 = (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD*)(&__this->___left);
+		bool L_56;
+		L_56 = InputDevice_get_isValid_mA908CF8195CECA44FF457430AFF9198C3FEC0948(L_55, NULL);
+		if (!L_56)
+		{
+			goto IL_033e;
+		}
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:196>
+		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* L_57 = (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD*)(&__this->___left);
+		il2cpp_codegen_runtime_class_init_inline(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var);
+		InputFeatureUsage_1_t2E901FA41650EB29399194768CAA93D477CEBC58 L_58 = ((CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_StaticFields*)il2cpp_codegen_static_fields_for(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var))->___devicePosition;
+		bool L_59;
+		L_59 = InputDevice_TryGetFeatureValue_m472B5ECE996FB7440CACCF1E85722DA4963E3167(L_57, L_58, (&V_4), NULL);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:197>
+		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* L_60 = (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD*)(&__this->___left);
+		InputFeatureUsage_1_t8489CEC68B1EC178F2634079A9D7CD9E90D3CF5D L_61 = ((CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_StaticFields*)il2cpp_codegen_static_fields_for(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var))->___deviceRotation;
+		bool L_62;
+		L_62 = InputDevice_TryGetFeatureValue_m0C1A9761DD0D1C6D1EF4BAB2FAF1BC1A9541BB9F(L_60, L_61, (&V_5), NULL);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:198>
+		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_63 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___leftCtrl);
+		VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1* L_64 = (VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1*)(&L_63->___pose);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_65 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)3);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_66 = L_65;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_67 = V_4;
+		float L_68 = L_67.___x;
+		NullCheck(L_66);
+		(L_66)->SetAt(static_cast<il2cpp_array_size_t>(0), (float)L_68);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_69 = L_66;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_70 = V_4;
+		float L_71 = L_70.___y;
+		NullCheck(L_69);
+		(L_69)->SetAt(static_cast<il2cpp_array_size_t>(1), (float)L_71);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_72 = L_69;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_73 = V_4;
+		float L_74 = L_73.___z;
+		NullCheck(L_72);
+		(L_72)->SetAt(static_cast<il2cpp_array_size_t>(2), (float)((-L_74)));
+		L_64->___position = L_72;
+		Il2CppCodeGenWriteBarrier((void**)(&L_64->___position), (void*)L_72);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:199>
+		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_75 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___leftCtrl);
+		VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1* L_76 = (VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1*)(&L_75->___pose);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_77 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)4);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_78 = L_77;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_79 = V_5;
+		float L_80 = L_79.___x;
+		NullCheck(L_78);
+		(L_78)->SetAt(static_cast<il2cpp_array_size_t>(0), (float)((-L_80)));
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_81 = L_78;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_82 = V_5;
+		float L_83 = L_82.___y;
+		NullCheck(L_81);
+		(L_81)->SetAt(static_cast<il2cpp_array_size_t>(1), (float)((-L_83)));
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_84 = L_81;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_85 = V_5;
+		float L_86 = L_85.___z;
+		NullCheck(L_84);
+		(L_84)->SetAt(static_cast<il2cpp_array_size_t>(2), (float)L_86);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_87 = L_84;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_88 = V_5;
+		float L_89 = L_88.___w;
+		NullCheck(L_87);
+		(L_87)->SetAt(static_cast<il2cpp_array_size_t>(3), (float)L_89);
+		L_76->___rotation = L_87;
+		Il2CppCodeGenWriteBarrier((void**)(&L_76->___rotation), (void*)L_87);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:201>
+		bool L_90 = __this->___fTrigger;
+		if (!L_90)
+		{
+			goto IL_0243;
+		}
+	}
+	{
+		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* L_91 = (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD*)(&__this->___left);
+		il2cpp_codegen_runtime_class_init_inline(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var);
+		InputFeatureUsage_1_t311D0F42F1A7BF37D3CEAC15A53A1F24165F1848 L_92 = ((CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_StaticFields*)il2cpp_codegen_static_fields_for(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var))->___trigger;
+		bool L_93;
+		L_93 = InputDevice_TryGetFeatureValue_m675D52240379FEF80D6499B5031941812FDFD081(L_91, L_92, (&V_6), NULL);
+		if (!L_93)
+		{
+			goto IL_0243;
+		}
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:202>
+		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_94 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___leftCtrl);
+		float L_95 = V_6;
+		L_94->___trigger = L_95;
+		goto IL_0254;
+	}
+
+IL_0243:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:204>
+		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_96 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___leftCtrl);
+		L_96->___trigger = (0.0f);
+	}
+
+IL_0254:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:206>
+		bool L_97 = __this->___fGrip;
+		if (!L_97)
+		{
+			goto IL_0280;
+		}
+	}
+	{
+		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* L_98 = (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD*)(&__this->___left);
+		il2cpp_codegen_runtime_class_init_inline(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var);
+		InputFeatureUsage_1_t311D0F42F1A7BF37D3CEAC15A53A1F24165F1848 L_99 = ((CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_StaticFields*)il2cpp_codegen_static_fields_for(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var))->___grip;
+		bool L_100;
+		L_100 = InputDevice_TryGetFeatureValue_m675D52240379FEF80D6499B5031941812FDFD081(L_98, L_99, (&V_7), NULL);
+		if (!L_100)
+		{
+			goto IL_0280;
+		}
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:207>
+		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_101 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___leftCtrl);
+		float L_102 = V_7;
+		L_101->___grip = L_102;
+		goto IL_0291;
+	}
+
+IL_0280:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:209>
+		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_103 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___leftCtrl);
+		L_103->___grip = (0.0f);
+	}
+
+IL_0291:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:211>
+		bool L_104 = __this->___fPrimary;
+		if (!L_104)
+		{
+			goto IL_02ad;
+		}
+	}
+	{
+		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* L_105 = (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD*)(&__this->___left);
+		il2cpp_codegen_runtime_class_init_inline(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var);
+		InputFeatureUsage_1_tE336B2F0B9AC721519BFA17A08D6353FD5221637 L_106 = ((CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_StaticFields*)il2cpp_codegen_static_fields_for(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var))->___primaryButton;
+		bool L_107;
+		L_107 = InputDevice_TryGetFeatureValue_m24EC3B6C41AE4098269427232AD5F52E786BF884(L_105, L_106, (&V_8), NULL);
+		G_B27_0 = ((int32_t)(L_107));
+		goto IL_02ae;
+	}
+
+IL_02ad:
+	{
+		G_B27_0 = 0;
+	}
+
+IL_02ae:
+	{
+		bool L_108 = V_8;
+		if (!((int32_t)(G_B27_0&(int32_t)L_108)))
+		{
+			goto IL_02c4;
+		}
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:212>
+		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_109 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___leftCtrl);
+		uint32_t* L_110 = (uint32_t*)(&L_109->___buttons);
+		uint32_t* L_111 = L_110;
+		int32_t L_112 = *((uint32_t*)L_111);
+		*((int32_t*)L_111) = (int32_t)((int32_t)(L_112|1));
+	}
+
+IL_02c4:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:213>
+		bool L_113 = __this->___fSecondary;
+		if (!L_113)
+		{
+			goto IL_02e0;
+		}
+	}
+	{
+		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* L_114 = (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD*)(&__this->___left);
+		il2cpp_codegen_runtime_class_init_inline(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var);
+		InputFeatureUsage_1_tE336B2F0B9AC721519BFA17A08D6353FD5221637 L_115 = ((CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_StaticFields*)il2cpp_codegen_static_fields_for(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var))->___secondaryButton;
+		bool L_116;
+		L_116 = InputDevice_TryGetFeatureValue_m24EC3B6C41AE4098269427232AD5F52E786BF884(L_114, L_115, (&V_9), NULL);
+		G_B32_0 = ((int32_t)(L_116));
+		goto IL_02e1;
+	}
+
+IL_02e0:
+	{
+		G_B32_0 = 0;
+	}
+
+IL_02e1:
+	{
+		bool L_117 = V_9;
+		if (!((int32_t)(G_B32_0&(int32_t)L_117)))
+		{
+			goto IL_02f7;
+		}
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:214>
+		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_118 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___leftCtrl);
+		uint32_t* L_119 = (uint32_t*)(&L_118->___buttons);
+		uint32_t* L_120 = L_119;
+		int32_t L_121 = *((uint32_t*)L_120);
+		*((int32_t*)L_120) = (int32_t)((int32_t)(L_121|2));
+	}
+
+IL_02f7:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:215>
+		bool L_122 = __this->___fJoystick;
+		if (!L_122)
+		{
+			goto IL_03a3;
+		}
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:218>
+		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* L_123 = (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD*)(&__this->___left);
+		il2cpp_codegen_runtime_class_init_inline(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var);
+		InputFeatureUsage_1_tEB160A05BCDCCA4F96072CBA0866498D06B9A27C L_124 = ((CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_StaticFields*)il2cpp_codegen_static_fields_for(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var))->___primary2DAxis;
+		bool L_125;
+		L_125 = InputDevice_TryGetFeatureValue_mB2C15D1FC747DA9FB5958FA17E77049886FB3BBA(L_123, L_124, (&V_10), NULL);
+		if (!L_125)
+		{
+			goto IL_0329;
+		}
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:219>
+		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_126 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___leftCtrl);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_127 = V_10;
+		float L_128 = L_127.___x;
+		L_126->___stickX = L_128;
+	}
+
+IL_0329:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:220>
+		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_129 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___leftCtrl);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_130 = V_10;
+		float L_131 = L_130.___y;
+		L_129->___stickY = L_131;
+		goto IL_03a3;
+	}
+
+IL_033e:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:225>
+		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_132 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___leftCtrl);
+		VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1* L_133 = (VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1*)(&L_132->___pose);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_134 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)3);
+		L_133->___position = L_134;
+		Il2CppCodeGenWriteBarrier((void**)(&L_133->___position), (void*)L_134);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:226>
+		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_135 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___leftCtrl);
+		VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1* L_136 = (VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1*)(&L_135->___pose);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_137 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)4);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_138 = L_137;
+		NullCheck(L_138);
+		(L_138)->SetAt(static_cast<il2cpp_array_size_t>(3), (float)(1.0f));
+		L_136->___rotation = L_138;
+		Il2CppCodeGenWriteBarrier((void**)(&L_136->___rotation), (void*)L_138);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:227>
+		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_139 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___leftCtrl);
+		L_139->___trigger = (0.0f);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:227>
+		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_140 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___leftCtrl);
+		L_140->___grip = (0.0f);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:227>
+		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_141 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___leftCtrl);
+		L_141->___buttons = 0;
+	}
+
+IL_03a3:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:232>
+		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_142 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___rightCtrl);
+		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* L_143 = (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD*)(&__this->___right);
+		bool L_144;
+		L_144 = InputDevice_get_isValid_mA908CF8195CECA44FF457430AFF9198C3FEC0948(L_143, NULL);
+		if (L_144)
+		{
+			G_B41_0 = L_142;
+			goto IL_03ba;
+		}
+		G_B40_0 = L_142;
+	}
+	{
+		G_B42_0 = 0;
+		G_B42_1 = G_B40_0;
+		goto IL_03bb;
+	}
+
+IL_03ba:
+	{
+		G_B42_0 = 1;
+		G_B42_1 = G_B41_0;
+	}
+
+IL_03bb:
+	{
+		G_B42_1->___isActive = G_B42_0;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:233>
+		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* L_145 = (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD*)(&__this->___right);
+		bool L_146;
+		L_146 = InputDevice_get_isValid_mA908CF8195CECA44FF457430AFF9198C3FEC0948(L_145, NULL);
+		if (!L_146)
+		{
+			goto IL_0597;
+		}
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:235>
+		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* L_147 = (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD*)(&__this->___right);
+		il2cpp_codegen_runtime_class_init_inline(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var);
+		InputFeatureUsage_1_t2E901FA41650EB29399194768CAA93D477CEBC58 L_148 = ((CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_StaticFields*)il2cpp_codegen_static_fields_for(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var))->___devicePosition;
+		bool L_149;
+		L_149 = InputDevice_TryGetFeatureValue_m472B5ECE996FB7440CACCF1E85722DA4963E3167(L_147, L_148, (&V_11), NULL);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:236>
+		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* L_150 = (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD*)(&__this->___right);
+		InputFeatureUsage_1_t8489CEC68B1EC178F2634079A9D7CD9E90D3CF5D L_151 = ((CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_StaticFields*)il2cpp_codegen_static_fields_for(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var))->___deviceRotation;
+		bool L_152;
+		L_152 = InputDevice_TryGetFeatureValue_m0C1A9761DD0D1C6D1EF4BAB2FAF1BC1A9541BB9F(L_150, L_151, (&V_12), NULL);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:237>
+		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_153 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___rightCtrl);
+		VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1* L_154 = (VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1*)(&L_153->___pose);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_155 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)3);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_156 = L_155;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_157 = V_11;
+		float L_158 = L_157.___x;
+		NullCheck(L_156);
+		(L_156)->SetAt(static_cast<il2cpp_array_size_t>(0), (float)L_158);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_159 = L_156;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_160 = V_11;
+		float L_161 = L_160.___y;
+		NullCheck(L_159);
+		(L_159)->SetAt(static_cast<il2cpp_array_size_t>(1), (float)L_161);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_162 = L_159;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_163 = V_11;
+		float L_164 = L_163.___z;
+		NullCheck(L_162);
+		(L_162)->SetAt(static_cast<il2cpp_array_size_t>(2), (float)((-L_164)));
+		L_154->___position = L_162;
+		Il2CppCodeGenWriteBarrier((void**)(&L_154->___position), (void*)L_162);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:238>
+		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_165 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___rightCtrl);
+		VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1* L_166 = (VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1*)(&L_165->___pose);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_167 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)4);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_168 = L_167;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_169 = V_12;
+		float L_170 = L_169.___x;
+		NullCheck(L_168);
+		(L_168)->SetAt(static_cast<il2cpp_array_size_t>(0), (float)((-L_170)));
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_171 = L_168;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_172 = V_12;
+		float L_173 = L_172.___y;
+		NullCheck(L_171);
+		(L_171)->SetAt(static_cast<il2cpp_array_size_t>(1), (float)((-L_173)));
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_174 = L_171;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_175 = V_12;
+		float L_176 = L_175.___z;
+		NullCheck(L_174);
+		(L_174)->SetAt(static_cast<il2cpp_array_size_t>(2), (float)L_176);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_177 = L_174;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_178 = V_12;
+		float L_179 = L_178.___w;
+		NullCheck(L_177);
+		(L_177)->SetAt(static_cast<il2cpp_array_size_t>(3), (float)L_179);
+		L_166->___rotation = L_177;
+		Il2CppCodeGenWriteBarrier((void**)(&L_166->___rotation), (void*)L_177);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:240>
+		bool L_180 = __this->___fTrigger;
+		if (!L_180)
+		{
+			goto IL_0499;
+		}
+	}
+	{
+		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* L_181 = (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD*)(&__this->___right);
+		il2cpp_codegen_runtime_class_init_inline(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var);
+		InputFeatureUsage_1_t311D0F42F1A7BF37D3CEAC15A53A1F24165F1848 L_182 = ((CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_StaticFields*)il2cpp_codegen_static_fields_for(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var))->___trigger;
+		bool L_183;
+		L_183 = InputDevice_TryGetFeatureValue_m675D52240379FEF80D6499B5031941812FDFD081(L_181, L_182, (&V_13), NULL);
+		if (!L_183)
+		{
+			goto IL_0499;
+		}
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:241>
+		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_184 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___rightCtrl);
+		float L_185 = V_13;
+		L_184->___trigger = L_185;
+		goto IL_04aa;
+	}
+
+IL_0499:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:243>
+		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_186 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___rightCtrl);
+		L_186->___trigger = (0.0f);
+	}
+
+IL_04aa:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:245>
+		bool L_187 = __this->___fGrip;
+		if (!L_187)
+		{
+			goto IL_04d6;
+		}
+	}
+	{
+		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* L_188 = (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD*)(&__this->___right);
+		il2cpp_codegen_runtime_class_init_inline(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var);
+		InputFeatureUsage_1_t311D0F42F1A7BF37D3CEAC15A53A1F24165F1848 L_189 = ((CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_StaticFields*)il2cpp_codegen_static_fields_for(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var))->___grip;
+		bool L_190;
+		L_190 = InputDevice_TryGetFeatureValue_m675D52240379FEF80D6499B5031941812FDFD081(L_188, L_189, (&V_14), NULL);
+		if (!L_190)
+		{
+			goto IL_04d6;
+		}
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:246>
+		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_191 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___rightCtrl);
+		float L_192 = V_14;
+		L_191->___grip = L_192;
+		goto IL_04e7;
+	}
+
+IL_04d6:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:248>
+		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_193 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___rightCtrl);
+		L_193->___grip = (0.0f);
+	}
+
+IL_04e7:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:250>
+		bool L_194 = __this->___fPrimary;
+		if (!L_194)
+		{
+			goto IL_0503;
+		}
+	}
+	{
+		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* L_195 = (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD*)(&__this->___right);
+		il2cpp_codegen_runtime_class_init_inline(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var);
+		InputFeatureUsage_1_tE336B2F0B9AC721519BFA17A08D6353FD5221637 L_196 = ((CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_StaticFields*)il2cpp_codegen_static_fields_for(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var))->___primaryButton;
+		bool L_197;
+		L_197 = InputDevice_TryGetFeatureValue_m24EC3B6C41AE4098269427232AD5F52E786BF884(L_195, L_196, (&V_15), NULL);
+		G_B54_0 = ((int32_t)(L_197));
+		goto IL_0504;
+	}
+
+IL_0503:
+	{
+		G_B54_0 = 0;
+	}
+
+IL_0504:
+	{
+		bool L_198 = V_15;
+		if (!((int32_t)(G_B54_0&(int32_t)L_198)))
+		{
+			goto IL_051a;
+		}
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:251>
+		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_199 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___rightCtrl);
+		uint32_t* L_200 = (uint32_t*)(&L_199->___buttons);
+		uint32_t* L_201 = L_200;
+		int32_t L_202 = *((uint32_t*)L_201);
+		*((int32_t*)L_201) = (int32_t)((int32_t)(L_202|1));
+	}
+
+IL_051a:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:252>
+		bool L_203 = __this->___fSecondary;
+		if (!L_203)
+		{
+			goto IL_0536;
+		}
+	}
+	{
+		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* L_204 = (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD*)(&__this->___right);
+		il2cpp_codegen_runtime_class_init_inline(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var);
+		InputFeatureUsage_1_tE336B2F0B9AC721519BFA17A08D6353FD5221637 L_205 = ((CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_StaticFields*)il2cpp_codegen_static_fields_for(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var))->___secondaryButton;
+		bool L_206;
+		L_206 = InputDevice_TryGetFeatureValue_m24EC3B6C41AE4098269427232AD5F52E786BF884(L_204, L_205, (&V_16), NULL);
+		G_B59_0 = ((int32_t)(L_206));
+		goto IL_0537;
+	}
+
+IL_0536:
+	{
+		G_B59_0 = 0;
+	}
+
+IL_0537:
+	{
+		bool L_207 = V_16;
+		if (!((int32_t)(G_B59_0&(int32_t)L_207)))
+		{
+			goto IL_054d;
+		}
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:253>
+		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_208 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___rightCtrl);
+		uint32_t* L_209 = (uint32_t*)(&L_208->___buttons);
+		uint32_t* L_210 = L_209;
+		int32_t L_211 = *((uint32_t*)L_210);
+		*((int32_t*)L_210) = (int32_t)((int32_t)(L_211|2));
+	}
+
+IL_054d:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:254>
+		bool L_212 = __this->___fJoystick;
+		if (!L_212)
+		{
+			goto IL_05fc;
+		}
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:256>
+		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* L_213 = (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD*)(&__this->___right);
+		il2cpp_codegen_runtime_class_init_inline(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var);
+		InputFeatureUsage_1_tEB160A05BCDCCA4F96072CBA0866498D06B9A27C L_214 = ((CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_StaticFields*)il2cpp_codegen_static_fields_for(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var))->___primary2DAxis;
+		bool L_215;
+		L_215 = InputDevice_TryGetFeatureValue_mB2C15D1FC747DA9FB5958FA17E77049886FB3BBA(L_213, L_214, (&V_17), NULL);
+		if (!L_215)
+		{
+			goto IL_05fc;
+		}
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:257>
+		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_216 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___rightCtrl);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_217 = V_17;
+		float L_218 = L_217.___x;
+		L_216->___stickX = L_218;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:258>
+		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_219 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___rightCtrl);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_220 = V_17;
+		float L_221 = L_220.___y;
+		L_219->___stickY = L_221;
+		goto IL_05fc;
+	}
+
+IL_0597:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:264>
+		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_222 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___rightCtrl);
+		VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1* L_223 = (VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1*)(&L_222->___pose);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_224 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)3);
+		L_223->___position = L_224;
+		Il2CppCodeGenWriteBarrier((void**)(&L_223->___position), (void*)L_224);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:265>
+		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_225 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___rightCtrl);
+		VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1* L_226 = (VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1*)(&L_225->___pose);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_227 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)4);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_228 = L_227;
+		NullCheck(L_228);
+		(L_228)->SetAt(static_cast<il2cpp_array_size_t>(3), (float)(1.0f));
+		L_226->___rotation = L_228;
+		Il2CppCodeGenWriteBarrier((void**)(&L_226->___rotation), (void*)L_228);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:266>
+		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_229 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___rightCtrl);
+		L_229->___trigger = (0.0f);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:266>
+		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_230 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___rightCtrl);
+		L_230->___grip = (0.0f);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:266>
+		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_231 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___rightCtrl);
+		L_231->___buttons = 0;
+	}
+
+IL_05fc:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:270>
+		bool L_232 = __this->___fHand;
+		if (!L_232)
+		{
+			goto IL_07be;
+		}
+	}
+	{
+		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_233 = __this->____xrHands;
+		if (!L_233)
+		{
+			goto IL_07be;
+		}
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:273>
+		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_234 = __this->____xrHands;
+		NullCheck(L_234);
+		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 L_235;
+		L_235 = XRHandSubsystem_get_leftHand_mD3B931E5129348FEE34C3965A0CF8E62A0CFFB97_inline(L_234, NULL);
+		V_18 = L_235;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:274>
+		bool L_236;
+		L_236 = XRHand_get_isTracked_mDFC9D4FDE271E2DC90D5459B1A6EA304F97B7428_inline((&V_18), NULL);
+		if (!L_236)
+		{
+			goto IL_06e8;
+		}
+	}
+	{
+		NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB L_237 = __this->___jointsAvailable;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:276>
+		NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB* L_238 = (NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB*)(&__this->___jointsAvailable);
+		int32_t L_239;
+		L_239 = IL2CPP_NATIVEARRAY_GET_LENGTH((L_238)->___m_Length);
+		List_1_t13126CA31257DBCACDAE419100C519CD749758BE* L_240 = (List_1_t13126CA31257DBCACDAE419100C519CD749758BE*)il2cpp_codegen_object_new(List_1_t13126CA31257DBCACDAE419100C519CD749758BE_il2cpp_TypeInfo_var);
+		List_1__ctor_mCF8E925690C05591DC3F16CFA29F5548C7535F82(L_240, L_239, List_1__ctor_mCF8E925690C05591DC3F16CFA29F5548C7535F82_RuntimeMethod_var);
+		V_20 = L_240;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:277>
+		V_22 = 0;
+		goto IL_067e;
+	}
+
+IL_0649:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:279>
+		NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB* L_241 = (NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB*)(&__this->___jointsAvailable);
+		int32_t L_242 = V_22;
+		bool L_243;
+		L_243 = IL2CPP_NATIVEARRAY_GET_ITEM(bool, (L_241)->___m_Buffer, L_242);
+		if (!L_243)
+		{
+			goto IL_0678;
+		}
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:280>
+		int32_t L_244 = V_22;
+		int32_t L_245;
+		L_245 = XRHandJointIDUtility_FromIndex_m3A7C3DE3C3C5F89090C7B3B01B2E93ADC526BA2E(L_244, NULL);
+		V_23 = L_245;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:281>
+		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 L_246 = V_18;
+		int32_t L_247 = V_23;
+		bool L_248;
+		L_248 = TelemetriaBootstrap_TryWriteJoint_m97C10C78462976E55C548D0AD7EDCC2C248845AF(__this, L_246, L_247, (&V_24), NULL);
+		if (!L_248)
+		{
+			goto IL_0678;
+		}
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:282>
+		List_1_t13126CA31257DBCACDAE419100C519CD749758BE* L_249 = V_20;
+		JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774 L_250 = V_24;
+		NullCheck(L_249);
+		List_1_Add_m9E76AA6A72E085E88D26A69D65F00586D85C17C7_inline(L_249, L_250, List_1_Add_m9E76AA6A72E085E88D26A69D65F00586D85C17C7_RuntimeMethod_var);
+	}
+
+IL_0678:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:277>
+		int32_t L_251 = V_22;
+		V_22 = ((int32_t)il2cpp_codegen_add(L_251, 1));
+	}
+
+IL_067e:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:277>
+		int32_t L_252 = V_22;
+		NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB* L_253 = (NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB*)(&__this->___jointsAvailable);
+		int32_t L_254;
+		L_254 = IL2CPP_NATIVEARRAY_GET_LENGTH((L_253)->___m_Length);
+		if ((((int32_t)L_252) < ((int32_t)L_254)))
+		{
+			goto IL_0649;
+		}
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:284>
+		VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63 L_255 = V_1;
+		JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954* L_256 = L_255.___leftHandJoints;
+		JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954* L_257 = L_256;
+		if (L_257)
+		{
+			G_B76_0 = L_257;
+			G_B76_1 = (&V_1);
+			goto IL_06a0;
+		}
+		G_B75_0 = L_257;
+		G_B75_1 = (&V_1);
+	}
+	{
+		JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954* L_258 = (JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954*)(JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954*)SZArrayNew(JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954_il2cpp_TypeInfo_var, (uint32_t)((int32_t)30));
+		G_B76_0 = L_258;
+		G_B76_1 = G_B75_1;
+	}
+
+IL_06a0:
+	{
+		G_B76_1->___leftHandJoints = G_B76_0;
+		Il2CppCodeGenWriteBarrier((void**)(&G_B76_1->___leftHandJoints), (void*)G_B76_0);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:285>
+		VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63 L_259 = V_1;
+		JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954* L_260 = L_259.___leftHandJoints;
+		VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63 L_261 = V_1;
+		JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954* L_262 = L_261.___leftHandJoints;
+		NullCheck(L_262);
+		Array_Clear_m50BAA3751899858B097D3FF2ED31F284703FE5CB((RuntimeArray*)L_260, 0, ((int32_t)(((RuntimeArray*)L_262)->max_length)), NULL);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:286>
+		List_1_t13126CA31257DBCACDAE419100C519CD749758BE* L_263 = V_20;
+		NullCheck(L_263);
+		int32_t L_264;
+		L_264 = List_1_get_Count_mE83B689121E912DC573E56AB0C2E6E3BAE0A5716_inline(L_263, List_1_get_Count_mE83B689121E912DC573E56AB0C2E6E3BAE0A5716_RuntimeMethod_var);
+		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		int32_t L_265;
+		L_265 = Math_Min_m53C488772A34D53917BCA2A491E79A0A5356ED52(L_264, ((int32_t)30), NULL);
+		V_21 = L_265;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:287>
+		int32_t L_266 = V_21;
+		if ((((int32_t)L_266) <= ((int32_t)0)))
+		{
+			goto IL_06df;
+		}
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:287>
+		List_1_t13126CA31257DBCACDAE419100C519CD749758BE* L_267 = V_20;
+		VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63 L_268 = V_1;
+		JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954* L_269 = L_268.___leftHandJoints;
+		int32_t L_270 = V_21;
+		NullCheck(L_267);
+		List_1_CopyTo_m30B5CB0635B35DD5CA920AE66D45EEF78CF83F45(L_267, 0, L_269, 0, L_270, List_1_CopyTo_m30B5CB0635B35DD5CA920AE66D45EEF78CF83F45_RuntimeMethod_var);
+	}
+
+IL_06df:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:288>
+		int32_t L_271 = V_21;
+		(&V_1)->___leftHandJointCount = L_271;
+	}
+
+IL_06e8:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:292>
+		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_272 = __this->____xrHands;
+		NullCheck(L_272);
+		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 L_273;
+		L_273 = XRHandSubsystem_get_rightHand_mDE333FDF35460E1A06BE051AF9C2144B7053ED3C_inline(L_272, NULL);
+		V_19 = L_273;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:293>
+		bool L_274;
+		L_274 = XRHand_get_isTracked_mDFC9D4FDE271E2DC90D5459B1A6EA304F97B7428_inline((&V_19), NULL);
+		if (!L_274)
+		{
+			goto IL_07be;
+		}
+	}
+	{
+		NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB L_275 = __this->___jointsAvailable;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:295>
+		NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB* L_276 = (NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB*)(&__this->___jointsAvailable);
+		int32_t L_277;
+		L_277 = IL2CPP_NATIVEARRAY_GET_LENGTH((L_276)->___m_Length);
+		List_1_t13126CA31257DBCACDAE419100C519CD749758BE* L_278 = (List_1_t13126CA31257DBCACDAE419100C519CD749758BE*)il2cpp_codegen_object_new(List_1_t13126CA31257DBCACDAE419100C519CD749758BE_il2cpp_TypeInfo_var);
+		List_1__ctor_mCF8E925690C05591DC3F16CFA29F5548C7535F82(L_278, L_277, List_1__ctor_mCF8E925690C05591DC3F16CFA29F5548C7535F82_RuntimeMethod_var);
+		V_25 = L_278;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:296>
+		V_27 = 0;
+		goto IL_0754;
+	}
+
+IL_071f:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:298>
+		NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB* L_279 = (NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB*)(&__this->___jointsAvailable);
+		int32_t L_280 = V_27;
+		bool L_281;
+		L_281 = IL2CPP_NATIVEARRAY_GET_ITEM(bool, (L_279)->___m_Buffer, L_280);
+		if (!L_281)
+		{
+			goto IL_074e;
+		}
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:299>
+		int32_t L_282 = V_27;
+		int32_t L_283;
+		L_283 = XRHandJointIDUtility_FromIndex_m3A7C3DE3C3C5F89090C7B3B01B2E93ADC526BA2E(L_282, NULL);
+		V_28 = L_283;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:300>
+		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 L_284 = V_19;
+		int32_t L_285 = V_28;
+		bool L_286;
+		L_286 = TelemetriaBootstrap_TryWriteJoint_m97C10C78462976E55C548D0AD7EDCC2C248845AF(__this, L_284, L_285, (&V_29), NULL);
+		if (!L_286)
+		{
+			goto IL_074e;
+		}
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:301>
+		List_1_t13126CA31257DBCACDAE419100C519CD749758BE* L_287 = V_25;
+		JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774 L_288 = V_29;
+		NullCheck(L_287);
+		List_1_Add_m9E76AA6A72E085E88D26A69D65F00586D85C17C7_inline(L_287, L_288, List_1_Add_m9E76AA6A72E085E88D26A69D65F00586D85C17C7_RuntimeMethod_var);
+	}
+
+IL_074e:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:296>
+		int32_t L_289 = V_27;
+		V_27 = ((int32_t)il2cpp_codegen_add(L_289, 1));
+	}
+
+IL_0754:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:296>
+		int32_t L_290 = V_27;
+		NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB* L_291 = (NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB*)(&__this->___jointsAvailable);
+		int32_t L_292;
+		L_292 = IL2CPP_NATIVEARRAY_GET_LENGTH((L_291)->___m_Length);
+		if ((((int32_t)L_290) < ((int32_t)L_292)))
+		{
+			goto IL_071f;
+		}
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:303>
+		VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63 L_293 = V_1;
+		JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954* L_294 = L_293.___rightHandJoints;
+		JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954* L_295 = L_294;
+		if (L_295)
+		{
+			G_B88_0 = L_295;
+			G_B88_1 = (&V_1);
+			goto IL_0776;
+		}
+		G_B87_0 = L_295;
+		G_B87_1 = (&V_1);
+	}
+	{
+		JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954* L_296 = (JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954*)(JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954*)SZArrayNew(JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954_il2cpp_TypeInfo_var, (uint32_t)((int32_t)30));
+		G_B88_0 = L_296;
+		G_B88_1 = G_B87_1;
+	}
+
+IL_0776:
+	{
+		G_B88_1->___rightHandJoints = G_B88_0;
+		Il2CppCodeGenWriteBarrier((void**)(&G_B88_1->___rightHandJoints), (void*)G_B88_0);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:304>
+		VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63 L_297 = V_1;
+		JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954* L_298 = L_297.___rightHandJoints;
+		VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63 L_299 = V_1;
+		JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954* L_300 = L_299.___rightHandJoints;
+		NullCheck(L_300);
+		Array_Clear_m50BAA3751899858B097D3FF2ED31F284703FE5CB((RuntimeArray*)L_298, 0, ((int32_t)(((RuntimeArray*)L_300)->max_length)), NULL);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:305>
+		List_1_t13126CA31257DBCACDAE419100C519CD749758BE* L_301 = V_25;
+		NullCheck(L_301);
+		int32_t L_302;
+		L_302 = List_1_get_Count_mE83B689121E912DC573E56AB0C2E6E3BAE0A5716_inline(L_301, List_1_get_Count_mE83B689121E912DC573E56AB0C2E6E3BAE0A5716_RuntimeMethod_var);
+		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		int32_t L_303;
+		L_303 = Math_Min_m53C488772A34D53917BCA2A491E79A0A5356ED52(L_302, ((int32_t)30), NULL);
+		V_26 = L_303;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:306>
+		int32_t L_304 = V_26;
+		if ((((int32_t)L_304) <= ((int32_t)0)))
+		{
+			goto IL_07b5;
+		}
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:306>
+		List_1_t13126CA31257DBCACDAE419100C519CD749758BE* L_305 = V_25;
+		VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63 L_306 = V_1;
+		JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954* L_307 = L_306.___rightHandJoints;
+		int32_t L_308 = V_26;
+		NullCheck(L_305);
+		List_1_CopyTo_m30B5CB0635B35DD5CA920AE66D45EEF78CF83F45(L_305, 0, L_307, 0, L_308, List_1_CopyTo_m30B5CB0635B35DD5CA920AE66D45EEF78CF83F45_RuntimeMethod_var);
+	}
+
+IL_07b5:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:307>
+		int32_t L_309 = V_26;
+		(&V_1)->___rightHandJointCount = L_309;
+	}
+
+IL_07be:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:311>
+		TelemetriaAPI_telemetry_record_frame_m8743F70BF80E6E44476267F50496A0A08EFC83BE((&V_1), NULL);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:312>
+		return;
+	}
+}
+// Method Definition Index: 91568
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TelemetriaBootstrap_Update_mB387860DAA6971096D71A1CC7FDAE216AE07BA46 (TelemetriaBootstrap_t288DC21743CA958EC6417176DAEBA8D29CFA403B* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:314>
+		return;
+	}
+}
+// Method Definition Index: 91569
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TelemetriaBootstrap_OnDestroy_mBDEC6FB444B4A4E3F3F0880F5A18953AD5CFD69F (TelemetriaBootstrap_t288DC21743CA958EC6417176DAEBA8D29CFA403B* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Marshal_tD976A56A90263C3CE2B780D4B1CADADE2E70B4A7_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TelemetriaBootstrap_OnBeforeRenderTick_m524AF961CBA7656B1B0879837A3B74A38B17BD03_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:319>
+		bool L_0 = __this->___subscribed;
+		if (!L_0)
+		{
+			goto IL_0020;
+		}
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:321>
+		UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* L_1 = (UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7*)il2cpp_codegen_object_new(UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7_il2cpp_TypeInfo_var);
+		UnityAction__ctor_mC53E20D6B66E0D5688CD81B88DBB34F5A58B7131(L_1, __this, (intptr_t)((void*)TelemetriaBootstrap_OnBeforeRenderTick_m524AF961CBA7656B1B0879837A3B74A38B17BD03_RuntimeMethod_var), NULL);
+		il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+		Application_remove_onBeforeRender_m9F54448ED4059A26C9972E5C9ED2F6DCD58B4E24(L_1, NULL);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:322>
+		__this->___subscribed = (bool)0;
+	}
+
+IL_0020:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:324>
+		TelemetriaAPI_telemetry_force_upload_m633D9A719E1E989A9D74A88FFE96756A23A0354E(NULL);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:325>
+		TelemetriaAPI_telemetry_shutdown_mA4ECC107D7ECAF5B3DAC7C58A2655257184C568D(NULL);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:327>
+		intptr_t L_2 = __this->___sessPtr;
+		bool L_3;
+		L_3 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_2, 0, NULL);
+		if (!L_3)
+		{
+			goto IL_0047;
+		}
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:327>
+		intptr_t L_4 = __this->___sessPtr;
+		il2cpp_codegen_runtime_class_init_inline(Marshal_tD976A56A90263C3CE2B780D4B1CADADE2E70B4A7_il2cpp_TypeInfo_var);
+		Marshal_FreeHGlobal_m298EF0650E82E326EDA8048488DC384BB9171EB9(L_4, NULL);
+	}
+
+IL_0047:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:328>
+		intptr_t L_5 = __this->___devInfoPtr;
+		bool L_6;
+		L_6 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_5, 0, NULL);
+		if (!L_6)
+		{
+			goto IL_0064;
+		}
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:328>
+		intptr_t L_7 = __this->___devInfoPtr;
+		il2cpp_codegen_runtime_class_init_inline(Marshal_tD976A56A90263C3CE2B780D4B1CADADE2E70B4A7_il2cpp_TypeInfo_var);
+		Marshal_FreeHGlobal_m298EF0650E82E326EDA8048488DC384BB9171EB9(L_7, NULL);
+	}
+
+IL_0064:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:329>
+		return;
+	}
+}
+// Method Definition Index: 91570
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TelemetriaBootstrap_OnDeviceEvent_mE80CE79E1E8A87173F0E3F3E4142B28F805831D8 (TelemetriaBootstrap_t288DC21743CA958EC6417176DAEBA8D29CFA403B* __this, InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD ___0_device, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:334>
+		TelemetriaBootstrap_AsignarDispositivos_m126A6F5C2F88526BA56B5913D18F780EE27E3FE6(__this, NULL);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:335>
+		return;
+	}
+}
+// Method Definition Index: 91571
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TelemetriaBootstrap_AsignarDispositivos_m126A6F5C2F88526BA56B5913D18F780EE27E3FE6 (TelemetriaBootstrap_t288DC21743CA958EC6417176DAEBA8D29CFA403B* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Clear_m90BE1F9C540971223AE0CE4E333ACFC27CDA0275_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Count_m9C3EC7FE1A9401268B3C9761A4D96A37197AD0E7_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Item_mB0ED54544433CE428ACEC0FE2E6FEE53E11EE6D2_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	TelemetriaBootstrap_t288DC21743CA958EC6417176DAEBA8D29CFA403B* G_B2_0 = NULL;
+	TelemetriaBootstrap_t288DC21743CA958EC6417176DAEBA8D29CFA403B* G_B1_0 = NULL;
+	InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD G_B3_0;
+	memset((&G_B3_0), 0, sizeof(G_B3_0));
+	TelemetriaBootstrap_t288DC21743CA958EC6417176DAEBA8D29CFA403B* G_B3_1 = NULL;
+	TelemetriaBootstrap_t288DC21743CA958EC6417176DAEBA8D29CFA403B* G_B5_0 = NULL;
+	TelemetriaBootstrap_t288DC21743CA958EC6417176DAEBA8D29CFA403B* G_B4_0 = NULL;
+	InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD G_B6_0;
+	memset((&G_B6_0), 0, sizeof(G_B6_0));
+	TelemetriaBootstrap_t288DC21743CA958EC6417176DAEBA8D29CFA403B* G_B6_1 = NULL;
+	TelemetriaBootstrap_t288DC21743CA958EC6417176DAEBA8D29CFA403B* G_B8_0 = NULL;
+	TelemetriaBootstrap_t288DC21743CA958EC6417176DAEBA8D29CFA403B* G_B7_0 = NULL;
+	InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD G_B9_0;
+	memset((&G_B9_0), 0, sizeof(G_B9_0));
+	TelemetriaBootstrap_t288DC21743CA958EC6417176DAEBA8D29CFA403B* G_B9_1 = NULL;
+	TelemetriaBootstrap_t288DC21743CA958EC6417176DAEBA8D29CFA403B* G_B12_0 = NULL;
+	TelemetriaBootstrap_t288DC21743CA958EC6417176DAEBA8D29CFA403B* G_B11_0 = NULL;
+	InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD G_B13_0;
+	memset((&G_B13_0), 0, sizeof(G_B13_0));
+	TelemetriaBootstrap_t288DC21743CA958EC6417176DAEBA8D29CFA403B* G_B13_1 = NULL;
+	TelemetriaBootstrap_t288DC21743CA958EC6417176DAEBA8D29CFA403B* G_B15_0 = NULL;
+	TelemetriaBootstrap_t288DC21743CA958EC6417176DAEBA8D29CFA403B* G_B14_0 = NULL;
+	InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD G_B16_0;
+	memset((&G_B16_0), 0, sizeof(G_B16_0));
+	TelemetriaBootstrap_t288DC21743CA958EC6417176DAEBA8D29CFA403B* G_B16_1 = NULL;
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:339>
+		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_0 = __this->___devs;
+		NullCheck(L_0);
+		List_1_Clear_m90BE1F9C540971223AE0CE4E333ACFC27CDA0275_inline(L_0, List_1_Clear_m90BE1F9C540971223AE0CE4E333ACFC27CDA0275_RuntimeMethod_var);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:340>
+		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_1 = __this->___devs;
+		InputDevices_GetDevicesWithCharacteristics_m82F54DE2802FCE4EB730FCFBF8731CA91A27DEB0(1, L_1, NULL);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:341>
+		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_2 = __this->___devs;
+		NullCheck(L_2);
+		int32_t L_3;
+		L_3 = List_1_get_Count_m9C3EC7FE1A9401268B3C9761A4D96A37197AD0E7_inline(L_2, List_1_get_Count_m9C3EC7FE1A9401268B3C9761A4D96A37197AD0E7_RuntimeMethod_var);
+		if ((((int32_t)L_3) > ((int32_t)0)))
+		{
+			G_B2_0 = __this;
+			goto IL_0031;
+		}
+		G_B1_0 = __this;
+	}
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD));
+		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD L_4 = V_0;
+		G_B3_0 = L_4;
+		G_B3_1 = G_B1_0;
+		goto IL_003d;
+	}
+
+IL_0031:
+	{
+		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_5 = __this->___devs;
+		NullCheck(L_5);
+		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD L_6;
+		L_6 = List_1_get_Item_mB0ED54544433CE428ACEC0FE2E6FEE53E11EE6D2(L_5, 0, List_1_get_Item_mB0ED54544433CE428ACEC0FE2E6FEE53E11EE6D2_RuntimeMethod_var);
+		G_B3_0 = L_6;
+		G_B3_1 = G_B2_0;
+	}
+
+IL_003d:
+	{
+		NullCheck(G_B3_1);
+		G_B3_1->___hmd = G_B3_0;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:342>
+		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_7 = __this->___devs;
+		NullCheck(L_7);
+		List_1_Clear_m90BE1F9C540971223AE0CE4E333ACFC27CDA0275_inline(L_7, List_1_Clear_m90BE1F9C540971223AE0CE4E333ACFC27CDA0275_RuntimeMethod_var);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:344>
+		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_8 = __this->___devs;
+		InputDevices_GetDevicesWithCharacteristics_m82F54DE2802FCE4EB730FCFBF8731CA91A27DEB0(((int32_t)320), L_8, NULL);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:345>
+		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_9 = __this->___devs;
+		NullCheck(L_9);
+		int32_t L_10;
+		L_10 = List_1_get_Count_m9C3EC7FE1A9401268B3C9761A4D96A37197AD0E7_inline(L_9, List_1_get_Count_m9C3EC7FE1A9401268B3C9761A4D96A37197AD0E7_RuntimeMethod_var);
+		if ((((int32_t)L_10) > ((int32_t)0)))
+		{
+			G_B5_0 = __this;
+			goto IL_0077;
+		}
+		G_B4_0 = __this;
+	}
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD));
+		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD L_11 = V_0;
+		G_B6_0 = L_11;
+		G_B6_1 = G_B4_0;
+		goto IL_0083;
+	}
+
+IL_0077:
+	{
+		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_12 = __this->___devs;
+		NullCheck(L_12);
+		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD L_13;
+		L_13 = List_1_get_Item_mB0ED54544433CE428ACEC0FE2E6FEE53E11EE6D2(L_12, 0, List_1_get_Item_mB0ED54544433CE428ACEC0FE2E6FEE53E11EE6D2_RuntimeMethod_var);
+		G_B6_0 = L_13;
+		G_B6_1 = G_B5_0;
+	}
+
+IL_0083:
+	{
+		NullCheck(G_B6_1);
+		G_B6_1->___left = G_B6_0;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:346>
+		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_14 = __this->___devs;
+		NullCheck(L_14);
+		List_1_Clear_m90BE1F9C540971223AE0CE4E333ACFC27CDA0275_inline(L_14, List_1_Clear_m90BE1F9C540971223AE0CE4E333ACFC27CDA0275_RuntimeMethod_var);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:348>
+		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_15 = __this->___devs;
+		InputDevices_GetDevicesWithCharacteristics_m82F54DE2802FCE4EB730FCFBF8731CA91A27DEB0(((int32_t)576), L_15, NULL);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:349>
+		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_16 = __this->___devs;
+		NullCheck(L_16);
+		int32_t L_17;
+		L_17 = List_1_get_Count_m9C3EC7FE1A9401268B3C9761A4D96A37197AD0E7_inline(L_16, List_1_get_Count_m9C3EC7FE1A9401268B3C9761A4D96A37197AD0E7_RuntimeMethod_var);
+		if ((((int32_t)L_17) > ((int32_t)0)))
+		{
+			G_B8_0 = __this;
+			goto IL_00bd;
+		}
+		G_B7_0 = __this;
+	}
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD));
+		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD L_18 = V_0;
+		G_B9_0 = L_18;
+		G_B9_1 = G_B7_0;
+		goto IL_00c9;
+	}
+
+IL_00bd:
+	{
+		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_19 = __this->___devs;
+		NullCheck(L_19);
+		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD L_20;
+		L_20 = List_1_get_Item_mB0ED54544433CE428ACEC0FE2E6FEE53E11EE6D2(L_19, 0, List_1_get_Item_mB0ED54544433CE428ACEC0FE2E6FEE53E11EE6D2_RuntimeMethod_var);
+		G_B9_0 = L_20;
+		G_B9_1 = G_B8_0;
+	}
+
+IL_00c9:
+	{
+		NullCheck(G_B9_1);
+		G_B9_1->___right = G_B9_0;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:350>
+		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_21 = __this->___devs;
+		NullCheck(L_21);
+		List_1_Clear_m90BE1F9C540971223AE0CE4E333ACFC27CDA0275_inline(L_21, List_1_Clear_m90BE1F9C540971223AE0CE4E333ACFC27CDA0275_RuntimeMethod_var);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:352>
+		bool L_22 = __this->___fHand;
+		if (!L_22)
+		{
+			goto IL_0170;
+		}
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:354>
+		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_23 = __this->___devs;
+		InputDevices_GetDevicesWithCharacteristics_m82F54DE2802FCE4EB730FCFBF8731CA91A27DEB0(((int32_t)264), L_23, NULL);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:355>
+		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_24 = __this->___devs;
+		NullCheck(L_24);
+		int32_t L_25;
+		L_25 = List_1_get_Count_m9C3EC7FE1A9401268B3C9761A4D96A37197AD0E7_inline(L_24, List_1_get_Count_m9C3EC7FE1A9401268B3C9761A4D96A37197AD0E7_RuntimeMethod_var);
+		if ((((int32_t)L_25) > ((int32_t)0)))
+		{
+			G_B12_0 = __this;
+			goto IL_010e;
+		}
+		G_B11_0 = __this;
+	}
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD));
+		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD L_26 = V_0;
+		G_B13_0 = L_26;
+		G_B13_1 = G_B11_0;
+		goto IL_011a;
+	}
+
+IL_010e:
+	{
+		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_27 = __this->___devs;
+		NullCheck(L_27);
+		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD L_28;
+		L_28 = List_1_get_Item_mB0ED54544433CE428ACEC0FE2E6FEE53E11EE6D2(L_27, 0, List_1_get_Item_mB0ED54544433CE428ACEC0FE2E6FEE53E11EE6D2_RuntimeMethod_var);
+		G_B13_0 = L_28;
+		G_B13_1 = G_B12_0;
+	}
+
+IL_011a:
+	{
+		NullCheck(G_B13_1);
+		G_B13_1->___leftMano = G_B13_0;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:356>
+		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_29 = __this->___devs;
+		NullCheck(L_29);
+		List_1_Clear_m90BE1F9C540971223AE0CE4E333ACFC27CDA0275_inline(L_29, List_1_Clear_m90BE1F9C540971223AE0CE4E333ACFC27CDA0275_RuntimeMethod_var);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:358>
+		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_30 = __this->___devs;
+		InputDevices_GetDevicesWithCharacteristics_m82F54DE2802FCE4EB730FCFBF8731CA91A27DEB0(((int32_t)520), L_30, NULL);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:359>
+		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_31 = __this->___devs;
+		NullCheck(L_31);
+		int32_t L_32;
+		L_32 = List_1_get_Count_m9C3EC7FE1A9401268B3C9761A4D96A37197AD0E7_inline(L_31, List_1_get_Count_m9C3EC7FE1A9401268B3C9761A4D96A37197AD0E7_RuntimeMethod_var);
+		if ((((int32_t)L_32) > ((int32_t)0)))
+		{
+			G_B15_0 = __this;
+			goto IL_0154;
+		}
+		G_B14_0 = __this;
+	}
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD));
+		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD L_33 = V_0;
+		G_B16_0 = L_33;
+		G_B16_1 = G_B14_0;
+		goto IL_0160;
+	}
+
+IL_0154:
+	{
+		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_34 = __this->___devs;
+		NullCheck(L_34);
+		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD L_35;
+		L_35 = List_1_get_Item_mB0ED54544433CE428ACEC0FE2E6FEE53E11EE6D2(L_34, 0, List_1_get_Item_mB0ED54544433CE428ACEC0FE2E6FEE53E11EE6D2_RuntimeMethod_var);
+		G_B16_0 = L_35;
+		G_B16_1 = G_B15_0;
+	}
+
+IL_0160:
+	{
+		NullCheck(G_B16_1);
+		G_B16_1->___rightMano = G_B16_0;
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:360>
+		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_36 = __this->___devs;
+		NullCheck(L_36);
+		List_1_Clear_m90BE1F9C540971223AE0CE4E333ACFC27CDA0275_inline(L_36, List_1_Clear_m90BE1F9C540971223AE0CE4E333ACFC27CDA0275_RuntimeMethod_var);
+	}
+
+IL_0170:
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:362>
+		return;
+	}
+}
+// Method Definition Index: 91572
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TelemetriaBootstrap__ctor_mA3109892E470C191304C315E2C69D8F90147A006 (TelemetriaBootstrap_t288DC21743CA958EC6417176DAEBA8D29CFA403B* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_mF7ACC153F11A3260DAACDCA56B0A70A4BFA61EA4_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:15>
+		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_0 = (List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE*)il2cpp_codegen_object_new(List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE_il2cpp_TypeInfo_var);
+		List_1__ctor_mF7ACC153F11A3260DAACDCA56B0A70A4BFA61EA4(L_0, List_1__ctor_mF7ACC153F11A3260DAACDCA56B0A70A4BFA61EA4_RuntimeMethod_var);
+		__this->___devs = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___devs), (void*)L_0);
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:22>
+		__this->___frameRateHz = ((int32_t)60);
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 91573
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Readme__ctor_m69C325C4C171DCB0312B646A9034AA91EA8C39C6 (Readme_tE17B99201D0F52BD5727638AD3F41072A65B3BBB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -246,7 +4203,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Readme__ctor_m69C325C4C171DCB0312B646A90
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 102226
+// Method Definition Index: 91574
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Section__ctor_m5F732533E4DFC0167D965E5F5DB332E46055399B (Section_t50C894D0A717C2368EBAAE5477D4E8626D0B5401* __this, const RuntimeMethod* method) 
 {
 	{
@@ -262,41 +4219,41 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Section__ctor_m5F732533E4DFC0167D965E5F5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 102227
+// Method Definition Index: 91575
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mBEB95BEB954BB63E9710BBC7AD5E78C4CB0A0033 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____90089C247F46AE4548550AF022FBCC2DD138641D093E56C28A32DC531C3E01A2_FieldInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____CDB4585BE44E7FD3FC19BC1E0DECA62733799A9B9373CE8E13550CD1800E98DD_FieldInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____8DA7E475F6596733655EA32319D41E1D30BEFC5B17FD0D9EE7EC0ABE348FDD1D_FieldInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____B7694D2CC7AD23896C0A2987EFF0B51C5F012584E309A614F2047C161218DD16_FieldInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
 	MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
 		il2cpp_codegen_initobj((&V_0), sizeof(MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E));
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)46));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)132));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = L_0;
-		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_2 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____90089C247F46AE4548550AF022FBCC2DD138641D093E56C28A32DC531C3E01A2_FieldInfo_var) };
+		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_2 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____8DA7E475F6596733655EA32319D41E1D30BEFC5B17FD0D9EE7EC0ABE348FDD1D_FieldInfo_var) };
 		RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B((RuntimeArray*)L_1, L_2, NULL);
 		(&V_0)->___FilePathsData = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___FilePathsData), (void*)L_1);
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)31));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)188));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = L_3;
-		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_5 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____CDB4585BE44E7FD3FC19BC1E0DECA62733799A9B9373CE8E13550CD1800E98DD_FieldInfo_var) };
+		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_5 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____B7694D2CC7AD23896C0A2987EFF0B51C5F012584E309A614F2047C161218DD16_FieldInfo_var) };
 		RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B((RuntimeArray*)L_4, L_5, NULL);
 		(&V_0)->___TypesData = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___TypesData), (void*)L_4);
-		(&V_0)->___TotalFiles = 1;
-		(&V_0)->___TotalTypes = 2;
+		(&V_0)->___TotalFiles = 3;
+		(&V_0)->___TotalTypes = ((int32_t)9);
 		(&V_0)->___IsEditorOnly = (bool)0;
 		MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E L_6 = V_0;
 		return L_6;
 	}
 }
-// Method Definition Index: 102228
+// Method Definition Index: 91576
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mE70FB23ACC1EA12ABC948AA22C2E78B2D0AA39B1 (UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tC95F24D0C6E6B77389433852BB389F39C692926E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -401,3 +4358,208 @@ IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_ma
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
+// Method Definition Index: 84190
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t XRHandJoint_get_trackingState_mD1202D64E796D92C38FA87BD02DFBD58AF5E4696_inline (XRHandJoint_tDB955774276659AFD2294D516FC8A76A51E94783* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.hands@3e241be20642/Runtime/XRHandJoint.cs:41>
+		int32_t L_0 = __this->___m_TrackingState;
+		return L_0;
+	}
+}
+// Method Definition Index: 50245
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___zeroVector;
+		return L_0;
+	}
+}
+// Method Definition Index: 50288
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_0 = ((Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_StaticFields*)il2cpp_codegen_static_fields_for(Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_il2cpp_TypeInfo_var))->___identityQuaternion;
+		return L_0;
+	}
+}
+// Method Definition Index: 50287
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Quaternion__ctor_m868FD60AA65DD5A8AC0C5DEB0608381A8D85FCD8_inline (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974* __this, float ___0_x, float ___1_y, float ___2_z, float ___3_w, const RuntimeMethod* method) 
+{
+	{
+		float L_0 = ___0_x;
+		__this->___x = L_0;
+		float L_1 = ___1_y;
+		__this->___y = L_1;
+		float L_2 = ___2_z;
+		__this->___z = L_2;
+		float L_3 = ___3_w;
+		__this->___w = L_3;
+		return;
+	}
+}
+// Method Definition Index: 91221
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR XRGeneralSettings_t8F8D096944606B5AD845D010706BF7094ADEC8CE* XRGeneralSettings_get_Instance_m9F222F982E62E066E119754858D8E73CFE42048C_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&XRGeneralSettings_t8F8D096944606B5AD845D010706BF7094ADEC8CE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.management@e3a3882b360a/Runtime/XRGeneralSettings.cs:44>
+		il2cpp_codegen_runtime_class_init_inline(XRGeneralSettings_t8F8D096944606B5AD845D010706BF7094ADEC8CE_il2cpp_TypeInfo_var);
+		XRGeneralSettings_t8F8D096944606B5AD845D010706BF7094ADEC8CE* L_0 = ((XRGeneralSettings_t8F8D096944606B5AD845D010706BF7094ADEC8CE_StaticFields*)il2cpp_codegen_static_fields_for(XRGeneralSettings_t8F8D096944606B5AD845D010706BF7094ADEC8CE_il2cpp_TypeInfo_var))->___s_RuntimeSettingsInstance;
+		return L_0;
+	}
+}
+// Method Definition Index: 91219
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR XRManagerSettings_t7923B66EB3FEE58C7B9F85FF61749B774D3B9E52* XRGeneralSettings_get_Manager_m112FEB4E6DFB7B5F5C4A2DEC4E975CF2EBD51B42_inline (XRGeneralSettings_t8F8D096944606B5AD845D010706BF7094ADEC8CE* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.management@e3a3882b360a/Runtime/XRGeneralSettings.cs:28>
+		XRManagerSettings_t7923B66EB3FEE58C7B9F85FF61749B774D3B9E52* L_0 = __this->___m_LoaderManagerInstance;
+		return L_0;
+	}
+}
+// Method Definition Index: 91262
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR XRLoader_t80B1B1934C40561C5352ABC95D567DC2A7C9C976* XRManagerSettings_get_activeLoader_mFB3B679005792D3DF871EAA7120DD86DCA1D5DEA_inline (XRManagerSettings_t7923B66EB3FEE58C7B9F85FF61749B774D3B9E52* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.management@e3a3882b360a/Runtime/XRManagerSettings.cs:141>
+		XRLoader_t80B1B1934C40561C5352ABC95D567DC2A7C9C976* L_0 = __this->___U3CactiveLoaderU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 84283
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB XRHandSubsystem_get_jointsInLayout_m4C3FFC2BE1D371669B3A0EE43E496D69AA20952A_inline (XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.hands@3e241be20642/Runtime/XRHandSubsystem.cs:156>
+		NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB L_0 = __this->___m_JointsInLayout;
+		return L_0;
+	}
+}
+// Method Definition Index: 84275
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 XRHandSubsystem_get_leftHand_mD3B931E5129348FEE34C3965A0CF8E62A0CFFB97_inline (XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.hands@3e241be20642/Runtime/XRHandSubsystem.cs:74>
+		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 L_0 = __this->___m_LeftHand;
+		return L_0;
+	}
+}
+// Method Definition Index: 84126
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool XRHand_get_isTracked_mDFC9D4FDE271E2DC90D5459B1A6EA304F97B7428_inline (XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.hands@3e241be20642/Runtime/XRHand.cs:52>
+		bool L_0 = __this->___U3CisTrackedU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 84277
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 XRHandSubsystem_get_rightHand_mDE333FDF35460E1A06BE051AF9C2144B7053ED3C_inline (XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.hands@3e241be20642/Runtime/XRHandSubsystem.cs:97>
+		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 L_0 = __this->___m_RightHand;
+		return L_0;
+	}
+}
+// Method Definition Index: 3441
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline (intptr_t ___0_value1, intptr_t ___1_value2, const RuntimeMethod* method) 
+{
+	{
+		intptr_t L_0 = ___0_value1;
+		intptr_t L_1 = ___1_value2;
+		return (bool)((((int32_t)((((intptr_t)L_0) == ((intptr_t)L_1))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+	}
+}
+// Method Definition Index: 9379
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m9E76AA6A72E085E88D26A69D65F00586D85C17C7_gshared_inline (List_1_t13126CA31257DBCACDAE419100C519CD749758BE* __this, JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774 ___0_item, const RuntimeMethod* method) 
+{
+	JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954* V_0 = NULL;
+	int32_t V_1 = 0;
+	{
+		int32_t L_0 = __this->____version;
+		__this->____version = ((int32_t)il2cpp_codegen_add(L_0, 1));
+		JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954* L_1 = __this->____items;
+		V_0 = L_1;
+		int32_t L_2 = __this->____size;
+		V_1 = L_2;
+		int32_t L_3 = V_1;
+		JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954* L_4 = V_0;
+		NullCheck(L_4);
+		if ((!(((uint32_t)L_3) < ((uint32_t)((int32_t)(((RuntimeArray*)L_4)->max_length))))))
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		int32_t L_5 = V_1;
+		__this->____size = ((int32_t)il2cpp_codegen_add(L_5, 1));
+		JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954* L_6 = V_0;
+		int32_t L_7 = V_1;
+		JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774 L_8 = ___0_item;
+		NullCheck(L_6);
+		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(L_7), (JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774)L_8);
+		return;
+	}
+
+IL_0034:
+	{
+		JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774 L_9 = ___0_item;
+		List_1_AddWithResize_mA6BEA6F3101DBE9CE95BB9178C9315E03F0416F0(__this, L_9, il2cpp_rgctx_method(method->klass->rgctx_data, 14));
+		return;
+	}
+}
+// Method Definition Index: 9369
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mE83B689121E912DC573E56AB0C2E6E3BAE0A5716_gshared_inline (List_1_t13126CA31257DBCACDAE419100C519CD749758BE* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->____size;
+		return L_0;
+	}
+}
+// Method Definition Index: 9387
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Clear_m90BE1F9C540971223AE0CE4E333ACFC27CDA0275_gshared_inline (List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* __this, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		int32_t L_0 = __this->____version;
+		__this->____version = ((int32_t)il2cpp_codegen_add(L_0, 1));
+		goto IL_0035;
+	}
+
+IL_0035:
+	{
+		__this->____size = 0;
+	}
+
+IL_003c:
+	{
+		return;
+	}
+}
+// Method Definition Index: 9369
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m9C3EC7FE1A9401268B3C9761A4D96A37197AD0E7_gshared_inline (List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->____size;
+		return L_0;
+	}
+}

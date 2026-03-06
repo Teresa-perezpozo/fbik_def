@@ -7,53 +7,7 @@
 
 
 
-extern void SR_GetString_m2213C501E26D6A1AE8D0644E9685AF8A4204CA7F (void);
 extern void SR_Format_m7198B645F5C0A5E33F30AEF003C1F1D1415A9F86 (void);
-extern void AesManaged__ctor_mDE017C6ECB4AF587B6C2A7A4BCBB2E0FA3E81241 (void);
-extern void AesManaged_get_FeedbackSize_m64E5628557B4EF7068388EE50E431E102BA48CF9 (void);
-extern void AesManaged_get_IV_m3CF0BDF7CC0EA199B5EE57F2CBD97404842C0D0B (void);
-extern void AesManaged_set_IV_m7063E5F586634E8B2C1DB1FD9D8D745BFAFD57A7 (void);
-extern void AesManaged_get_Key_m2E60F74962BECA399636BDC297DF3AD2386D92DF (void);
-extern void AesManaged_set_Key_m4FC5EDB90F6003EE726496D1A374AD0AD5B9911D (void);
-extern void AesManaged_get_KeySize_mD9766E2E53FB15EA3761BF801D3ED2BC938A667F (void);
-extern void AesManaged_set_KeySize_m2E4BE0748CCF8473E2AFE656DFBB143845FD1BE7 (void);
-extern void AesManaged_get_Mode_m3B58BE00374E135C8B9F27B1CD481B91E59993E5 (void);
-extern void AesManaged_set_Mode_m154C8319F26FA466C54C7B2BDA602909EEA258C0 (void);
-extern void AesManaged_get_Padding_mF366F82D52635E2A5DA750541D7903E5FF1659C2 (void);
-extern void AesManaged_set_Padding_m9D52DA6A45835F49CC4385AC2767AA3A83C01BE3 (void);
-extern void AesManaged_CreateDecryptor_m68C406635252C68B27FBDB1356574A3B5DEE25DB (void);
-extern void AesManaged_CreateDecryptor_m3E4110743E227B1B7568B7D497573631E26C3246 (void);
-extern void AesManaged_CreateEncryptor_mBC3DC59E0DF5DC791B45806DE319EAF3DDB0E646 (void);
-extern void AesManaged_CreateEncryptor_mB200E46332CFFD19367E042932042F4A1DFFD5AF (void);
-extern void AesManaged_Dispose_m2C247F5F1B5CCB32C545F4DEE427295C801D7619 (void);
-extern void AesManaged_GenerateIV_m3B6E3EEFAA38CEF038DA0D5FF64B1B120343EBF4 (void);
-extern void AesManaged_GenerateKey_m6AC884BFD7DEA4A22DAD79479E69DF34BED96B33 (void);
-extern void AesCryptoServiceProvider__ctor_m9D6C427427E5B697AE1C37D2BFCAEF0BECB6C198 (void);
-extern void AesCryptoServiceProvider_GenerateIV_mE464DEEC37B9CA36588D409C16AEF59E4B570239 (void);
-extern void AesCryptoServiceProvider_GenerateKey_m1168A3D594466B39BFB601A670B444E05A1AA3D2 (void);
-extern void AesCryptoServiceProvider_CreateDecryptor_mEF140D70C76BF0EBCD5B70270E590C87AC82691B (void);
-extern void AesCryptoServiceProvider_CreateEncryptor_m5974B7BE1CBA7D7CEA83DA32396470FDA6F89817 (void);
-extern void AesCryptoServiceProvider_get_IV_m2FC301A6EB3295F1D815884C7DB9A6D250B5C748 (void);
-extern void AesCryptoServiceProvider_set_IV_m33319C5603EE9537BA68A62AEE48AB3971FFDED0 (void);
-extern void AesCryptoServiceProvider_get_Key_mC5E58ADED610CDB91EC45DD8F5ED5C7100F57763 (void);
-extern void AesCryptoServiceProvider_set_Key_mE9C9F3CADC14E6E6AAD77C7EAB16CD12BDD65A72 (void);
-extern void AesCryptoServiceProvider_get_KeySize_m1CA3AF07D7F43FD7E53501B4CC147FDE40105237 (void);
-extern void AesCryptoServiceProvider_set_KeySize_mCA930D57B9D87A2FCDA3EA3F64C0BA6AFB9DD5FE (void);
-extern void AesCryptoServiceProvider_get_FeedbackSize_mA75F139C56BE26803358D8F55F503C440CF60896 (void);
-extern void AesCryptoServiceProvider_get_Mode_m2C4AF6018029680736D3CC1677844A5E07C2C8AC (void);
-extern void AesCryptoServiceProvider_set_Mode_m8A46A629A129042D257241F376A5ADF7399E0E4D (void);
-extern void AesCryptoServiceProvider_get_Padding_m0970C4CE846AA57A6ED95AFAED915A2511188F8E (void);
-extern void AesCryptoServiceProvider_set_Padding_m4B055E68544EC094942F624AA7725B5DDE383994 (void);
-extern void AesCryptoServiceProvider_CreateDecryptor_mF13EB3E91096FD373E2FEAC578BD8E5A51D16289 (void);
-extern void AesCryptoServiceProvider_CreateEncryptor_m6FBFBED01A28E05CB49165B5E5A73302B9FF99D1 (void);
-extern void AesCryptoServiceProvider_Dispose_mA4070CD6F1FE6E6BDFE951DB89A5945E69E5C6F1 (void);
-extern void AesTransform__ctor_mE07BFBE72989989ACB3B6E9B8E9E721C9C506230 (void);
-extern void AesTransform_ECB_mDDB23F9CE0C18DC39E4CDB8EB2B3BADE8720D9E4 (void);
-extern void AesTransform_SubByte_m60B33BA16B1E903228D4E1D617406447361AF4B9 (void);
-extern void AesTransform_Encrypt128_m13E7312EDC83EA276711B00930214389563B443D (void);
-extern void AesTransform_Decrypt128_m816017B5640FB6B39593703AE4468166D52C88BE (void);
-extern void AesTransform__cctor_m79025F31553E42B9E7035CCC3263B58528C69045 (void);
-extern void RSACertificateExtensions_GetRSAPublicKey_m8DDF940D409724E136FD6E36146F4E481DC07B54 (void);
 extern void Error_ArgumentNull_m1141D2C9AF8AB6ACC45E7488789598C5283D4EEE (void);
 extern void Error_ArgumentOutOfRange_m7B22062E664153625DA782374A7CB9CBD3B2C01D (void);
 extern void Error_NoElements_m49C996124733B026EA2FDBE9382AAD136CA22362 (void);
@@ -85,55 +39,9 @@ extern void BitHelper__ctor_m795A92E9A03F57547FD78A8E50F730C2778DDD19 (void);
 extern void BitHelper_MarkBit_m12EFF71C5444F4E4D076F514C0C0723B39E50F86 (void);
 extern void BitHelper_IsMarked_m0A02826959B4EF6381B8F6C7DF0EDBFC55EE8EF2 (void);
 extern void BitHelper_ToIntArrayLength_m59204C3775D26A8B9532246C2F384C92D02E713C (void);
-static Il2CppMethodPointer s_methodPointers[397] = 
+static Il2CppMethodPointer s_methodPointers[357] = 
 {
-	SR_GetString_m2213C501E26D6A1AE8D0644E9685AF8A4204CA7F,
 	SR_Format_m7198B645F5C0A5E33F30AEF003C1F1D1415A9F86,
-	AesManaged__ctor_mDE017C6ECB4AF587B6C2A7A4BCBB2E0FA3E81241,
-	AesManaged_get_FeedbackSize_m64E5628557B4EF7068388EE50E431E102BA48CF9,
-	AesManaged_get_IV_m3CF0BDF7CC0EA199B5EE57F2CBD97404842C0D0B,
-	AesManaged_set_IV_m7063E5F586634E8B2C1DB1FD9D8D745BFAFD57A7,
-	AesManaged_get_Key_m2E60F74962BECA399636BDC297DF3AD2386D92DF,
-	AesManaged_set_Key_m4FC5EDB90F6003EE726496D1A374AD0AD5B9911D,
-	AesManaged_get_KeySize_mD9766E2E53FB15EA3761BF801D3ED2BC938A667F,
-	AesManaged_set_KeySize_m2E4BE0748CCF8473E2AFE656DFBB143845FD1BE7,
-	AesManaged_get_Mode_m3B58BE00374E135C8B9F27B1CD481B91E59993E5,
-	AesManaged_set_Mode_m154C8319F26FA466C54C7B2BDA602909EEA258C0,
-	AesManaged_get_Padding_mF366F82D52635E2A5DA750541D7903E5FF1659C2,
-	AesManaged_set_Padding_m9D52DA6A45835F49CC4385AC2767AA3A83C01BE3,
-	AesManaged_CreateDecryptor_m68C406635252C68B27FBDB1356574A3B5DEE25DB,
-	AesManaged_CreateDecryptor_m3E4110743E227B1B7568B7D497573631E26C3246,
-	AesManaged_CreateEncryptor_mBC3DC59E0DF5DC791B45806DE319EAF3DDB0E646,
-	AesManaged_CreateEncryptor_mB200E46332CFFD19367E042932042F4A1DFFD5AF,
-	AesManaged_Dispose_m2C247F5F1B5CCB32C545F4DEE427295C801D7619,
-	AesManaged_GenerateIV_m3B6E3EEFAA38CEF038DA0D5FF64B1B120343EBF4,
-	AesManaged_GenerateKey_m6AC884BFD7DEA4A22DAD79479E69DF34BED96B33,
-	AesCryptoServiceProvider__ctor_m9D6C427427E5B697AE1C37D2BFCAEF0BECB6C198,
-	AesCryptoServiceProvider_GenerateIV_mE464DEEC37B9CA36588D409C16AEF59E4B570239,
-	AesCryptoServiceProvider_GenerateKey_m1168A3D594466B39BFB601A670B444E05A1AA3D2,
-	AesCryptoServiceProvider_CreateDecryptor_mEF140D70C76BF0EBCD5B70270E590C87AC82691B,
-	AesCryptoServiceProvider_CreateEncryptor_m5974B7BE1CBA7D7CEA83DA32396470FDA6F89817,
-	AesCryptoServiceProvider_get_IV_m2FC301A6EB3295F1D815884C7DB9A6D250B5C748,
-	AesCryptoServiceProvider_set_IV_m33319C5603EE9537BA68A62AEE48AB3971FFDED0,
-	AesCryptoServiceProvider_get_Key_mC5E58ADED610CDB91EC45DD8F5ED5C7100F57763,
-	AesCryptoServiceProvider_set_Key_mE9C9F3CADC14E6E6AAD77C7EAB16CD12BDD65A72,
-	AesCryptoServiceProvider_get_KeySize_m1CA3AF07D7F43FD7E53501B4CC147FDE40105237,
-	AesCryptoServiceProvider_set_KeySize_mCA930D57B9D87A2FCDA3EA3F64C0BA6AFB9DD5FE,
-	AesCryptoServiceProvider_get_FeedbackSize_mA75F139C56BE26803358D8F55F503C440CF60896,
-	AesCryptoServiceProvider_get_Mode_m2C4AF6018029680736D3CC1677844A5E07C2C8AC,
-	AesCryptoServiceProvider_set_Mode_m8A46A629A129042D257241F376A5ADF7399E0E4D,
-	AesCryptoServiceProvider_get_Padding_m0970C4CE846AA57A6ED95AFAED915A2511188F8E,
-	AesCryptoServiceProvider_set_Padding_m4B055E68544EC094942F624AA7725B5DDE383994,
-	AesCryptoServiceProvider_CreateDecryptor_mF13EB3E91096FD373E2FEAC578BD8E5A51D16289,
-	AesCryptoServiceProvider_CreateEncryptor_m6FBFBED01A28E05CB49165B5E5A73302B9FF99D1,
-	AesCryptoServiceProvider_Dispose_mA4070CD6F1FE6E6BDFE951DB89A5945E69E5C6F1,
-	AesTransform__ctor_mE07BFBE72989989ACB3B6E9B8E9E721C9C506230,
-	AesTransform_ECB_mDDB23F9CE0C18DC39E4CDB8EB2B3BADE8720D9E4,
-	AesTransform_SubByte_m60B33BA16B1E903228D4E1D617406447361AF4B9,
-	AesTransform_Encrypt128_m13E7312EDC83EA276711B00930214389563B443D,
-	AesTransform_Decrypt128_m816017B5640FB6B39593703AE4468166D52C88BE,
-	AesTransform__cctor_m79025F31553E42B9E7035CCC3263B58528C69045,
-	RSACertificateExtensions_GetRSAPublicKey_m8DDF940D409724E136FD6E36146F4E481DC07B54,
 	Error_ArgumentNull_m1141D2C9AF8AB6ACC45E7488789598C5283D4EEE,
 	Error_ArgumentOutOfRange_m7B22062E664153625DA782374A7CB9CBD3B2C01D,
 	Error_NoElements_m49C996124733B026EA2FDBE9382AAD136CA22362,
@@ -193,8 +101,6 @@ static Il2CppMethodPointer s_methodPointers[397] =
 	NULL,
 	Enumerable_Min_m3D3C3E5CE25D27D94448CA832FB5AB9F702D5443,
 	Enumerable_Max_mF33848068459BE74BF534D16F6B678BB677EE704,
-	NULL,
-	NULL,
 	NULL,
 	NULL,
 	NULL,
@@ -484,61 +390,23 @@ static Il2CppMethodPointer s_methodPointers[397] =
 	NULL,
 	NULL,
 	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
 };
-static const int32_t s_InvokerIndices[397] = 
+static const int32_t s_InvokerIndices[357] = 
 {
-	30508,
-	26701,
-	19576,
-	19267,
-	19349,
-	14881,
-	19349,
-	14881,
-	19267,
-	14799,
-	19267,
-	14799,
-	19267,
-	14799,
-	19349,
-	5650,
-	19349,
-	5650,
-	14651,
-	19576,
-	19576,
-	19576,
-	19576,
-	19576,
-	5650,
-	5650,
-	19349,
-	14881,
-	19349,
-	14881,
-	19267,
-	14799,
-	19267,
-	19267,
-	14799,
-	19267,
-	14799,
-	19349,
-	19349,
-	14651,
-	2350,
-	7599,
-	13261,
-	3401,
-	3401,
-	32337,
-	30508,
-	30508,
-	30508,
-	32234,
-	32234,
-	32234,
+	26024,
+	29790,
+	29790,
+	31491,
+	31491,
+	31491,
 	-1,
 	-1,
 	-1,
@@ -581,8 +449,8 @@ static const int32_t s_InvokerIndices[397] =
 	-1,
 	-1,
 	-1,
-	26676,
-	26676,
+	26000,
+	26000,
 	-1,
 	-1,
 	-1,
@@ -591,8 +459,8 @@ static const int32_t s_InvokerIndices[397] =
 	-1,
 	-1,
 	-1,
-	30274,
-	30274,
+	29579,
+	29579,
 	-1,
 	-1,
 	-1,
@@ -733,16 +601,16 @@ static const int32_t s_InvokerIndices[397] =
 	-1,
 	-1,
 	-1,
+	14342,
+	19011,
+	18560,
+	18704,
+	19011,
+	18788,
+	18788,
+	18788,
 	-1,
 	-1,
-	14799,
-	19576,
-	19118,
-	19267,
-	19576,
-	19349,
-	19349,
-	19349,
 	-1,
 	-1,
 	-1,
@@ -816,24 +684,30 @@ static const int32_t s_InvokerIndices[397] =
 	-1,
 	-1,
 	-1,
+	18704,
+	31595,
+	29790,
+	18788,
+	18788,
+	18788,
+	29790,
+	18788,
 	-1,
 	-1,
-	19267,
-	32337,
-	30508,
-	19349,
-	19349,
-	19349,
-	30508,
-	19349,
+	31491,
+	5860,
+	7313,
+	14342,
+	10213,
+	29575,
 	-1,
 	-1,
-	32234,
-	6100,
-	7589,
-	14799,
-	10565,
-	30270,
+	-1,
+	-1,
+	-1,
+	-1,
+	-1,
+	-1,
 	-1,
 	-1,
 	-1,
@@ -885,106 +759,104 @@ static const int32_t s_InvokerIndices[397] =
 	-1,
 	-1,
 };
-static const Il2CppTokenRangePair s_rgctxIndices[98] = 
+static const Il2CppTokenRangePair s_rgctxIndices[96] = 
 {
-	{ 0x02000009, { 296, 6 } },
-	{ 0x0200000A, { 302, 14 } },
-	{ 0x0200000B, { 320, 12 } },
-	{ 0x0200000C, { 336, 17 } },
-	{ 0x0200000D, { 357, 20 } },
-	{ 0x0200000E, { 383, 17 } },
-	{ 0x0200000F, { 406, 22 } },
-	{ 0x02000010, { 434, 12 } },
-	{ 0x02000011, { 446, 4 } },
-	{ 0x02000012, { 450, 8 } },
-	{ 0x02000013, { 458, 18 } },
-	{ 0x02000014, { 476, 11 } },
-	{ 0x02000015, { 487, 14 } },
-	{ 0x02000016, { 501, 15 } },
-	{ 0x02000017, { 516, 15 } },
-	{ 0x02000018, { 531, 14 } },
-	{ 0x02000019, { 545, 9 } },
-	{ 0x0200001A, { 554, 7 } },
-	{ 0x0200001B, { 561, 7 } },
-	{ 0x0200001D, { 568, 4 } },
-	{ 0x0200001E, { 572, 5 } },
-	{ 0x0200001F, { 577, 4 } },
-	{ 0x02000022, { 581, 24 } },
-	{ 0x02000023, { 614, 11 } },
-	{ 0x02000024, { 625, 4 } },
-	{ 0x02000025, { 629, 4 } },
-	{ 0x02000026, { 633, 14 } },
-	{ 0x02000028, { 647, 11 } },
-	{ 0x02000029, { 658, 7 } },
-	{ 0x0200002A, { 669, 10 } },
-	{ 0x0200002B, { 679, 14 } },
-	{ 0x0200002C, { 693, 5 } },
-	{ 0x0200002D, { 698, 15 } },
-	{ 0x0200002E, { 713, 11 } },
-	{ 0x0200003B, { 724, 5 } },
-	{ 0x0200003F, { 729, 57 } },
-	{ 0x02000042, { 786, 7 } },
-	{ 0x06000035, { 0, 12 } },
-	{ 0x06000036, { 12, 3 } },
-	{ 0x06000037, { 15, 4 } },
-	{ 0x06000038, { 19, 14 } },
-	{ 0x06000039, { 33, 5 } },
-	{ 0x0600003A, { 38, 7 } },
-	{ 0x0600003B, { 45, 4 } },
-	{ 0x0600003C, { 49, 5 } },
-	{ 0x0600003D, { 54, 6 } },
-	{ 0x0600003E, { 60, 6 } },
-	{ 0x0600003F, { 66, 4 } },
-	{ 0x06000040, { 70, 9 } },
-	{ 0x06000041, { 79, 9 } },
-	{ 0x06000042, { 88, 2 } },
-	{ 0x06000043, { 90, 3 } },
-	{ 0x06000044, { 93, 3 } },
-	{ 0x06000045, { 96, 4 } },
-	{ 0x06000046, { 100, 3 } },
-	{ 0x06000047, { 103, 4 } },
-	{ 0x06000048, { 107, 3 } },
-	{ 0x06000049, { 110, 4 } },
-	{ 0x0600004A, { 114, 3 } },
-	{ 0x0600004B, { 117, 4 } },
-	{ 0x0600004C, { 121, 2 } },
-	{ 0x0600004D, { 123, 3 } },
-	{ 0x0600004E, { 126, 3 } },
-	{ 0x0600004F, { 129, 10 } },
-	{ 0x06000050, { 139, 6 } },
-	{ 0x06000051, { 145, 3 } },
-	{ 0x06000052, { 148, 6 } },
-	{ 0x06000053, { 154, 15 } },
-	{ 0x06000054, { 169, 2 } },
-	{ 0x06000055, { 171, 3 } },
-	{ 0x06000056, { 174, 2 } },
-	{ 0x06000057, { 176, 3 } },
-	{ 0x06000058, { 179, 9 } },
-	{ 0x06000059, { 188, 7 } },
-	{ 0x0600005A, { 195, 9 } },
-	{ 0x0600005B, { 204, 7 } },
-	{ 0x0600005C, { 211, 9 } },
-	{ 0x0600005D, { 220, 9 } },
-	{ 0x0600005E, { 229, 7 } },
-	{ 0x06000061, { 236, 4 } },
-	{ 0x06000062, { 240, 3 } },
-	{ 0x06000063, { 243, 7 } },
-	{ 0x06000064, { 250, 7 } },
-	{ 0x06000065, { 257, 5 } },
-	{ 0x06000066, { 262, 7 } },
-	{ 0x06000067, { 269, 6 } },
-	{ 0x06000068, { 275, 10 } },
-	{ 0x0600006B, { 285, 3 } },
-	{ 0x0600006C, { 288, 4 } },
-	{ 0x0600006D, { 292, 4 } },
-	{ 0x0600007D, { 316, 4 } },
-	{ 0x06000082, { 332, 4 } },
-	{ 0x06000087, { 353, 4 } },
-	{ 0x0600008D, { 377, 6 } },
-	{ 0x06000092, { 400, 6 } },
-	{ 0x06000097, { 428, 6 } },
-	{ 0x06000108, { 605, 9 } },
-	{ 0x06000138, { 665, 4 } },
+	{ 0x02000005, { 288, 6 } },
+	{ 0x02000006, { 294, 14 } },
+	{ 0x02000007, { 312, 12 } },
+	{ 0x02000008, { 328, 17 } },
+	{ 0x02000009, { 349, 20 } },
+	{ 0x0200000A, { 375, 17 } },
+	{ 0x0200000B, { 398, 22 } },
+	{ 0x0200000C, { 426, 12 } },
+	{ 0x0200000D, { 438, 4 } },
+	{ 0x0200000E, { 442, 8 } },
+	{ 0x0200000F, { 450, 18 } },
+	{ 0x02000010, { 468, 11 } },
+	{ 0x02000011, { 479, 14 } },
+	{ 0x02000012, { 493, 15 } },
+	{ 0x02000013, { 508, 15 } },
+	{ 0x02000014, { 523, 14 } },
+	{ 0x02000015, { 537, 9 } },
+	{ 0x02000016, { 546, 7 } },
+	{ 0x02000017, { 553, 7 } },
+	{ 0x02000019, { 560, 4 } },
+	{ 0x0200001A, { 564, 5 } },
+	{ 0x0200001B, { 569, 4 } },
+	{ 0x0200001E, { 573, 24 } },
+	{ 0x0200001F, { 606, 11 } },
+	{ 0x02000020, { 617, 4 } },
+	{ 0x02000021, { 621, 4 } },
+	{ 0x02000022, { 625, 14 } },
+	{ 0x02000024, { 639, 11 } },
+	{ 0x02000025, { 650, 7 } },
+	{ 0x02000026, { 661, 10 } },
+	{ 0x02000027, { 671, 14 } },
+	{ 0x02000028, { 685, 5 } },
+	{ 0x02000029, { 690, 15 } },
+	{ 0x0200002A, { 705, 11 } },
+	{ 0x02000037, { 716, 5 } },
+	{ 0x0200003B, { 721, 63 } },
+	{ 0x0200003E, { 784, 7 } },
+	{ 0x06000007, { 0, 12 } },
+	{ 0x06000008, { 12, 3 } },
+	{ 0x06000009, { 15, 4 } },
+	{ 0x0600000A, { 19, 14 } },
+	{ 0x0600000B, { 33, 5 } },
+	{ 0x0600000C, { 38, 7 } },
+	{ 0x0600000D, { 45, 4 } },
+	{ 0x0600000E, { 49, 5 } },
+	{ 0x0600000F, { 54, 6 } },
+	{ 0x06000010, { 60, 6 } },
+	{ 0x06000011, { 66, 4 } },
+	{ 0x06000012, { 70, 9 } },
+	{ 0x06000013, { 79, 9 } },
+	{ 0x06000014, { 88, 2 } },
+	{ 0x06000015, { 90, 3 } },
+	{ 0x06000016, { 93, 3 } },
+	{ 0x06000017, { 96, 4 } },
+	{ 0x06000018, { 100, 3 } },
+	{ 0x06000019, { 103, 4 } },
+	{ 0x0600001A, { 107, 3 } },
+	{ 0x0600001B, { 110, 4 } },
+	{ 0x0600001C, { 114, 3 } },
+	{ 0x0600001D, { 117, 4 } },
+	{ 0x0600001E, { 121, 2 } },
+	{ 0x0600001F, { 123, 3 } },
+	{ 0x06000020, { 126, 3 } },
+	{ 0x06000021, { 129, 10 } },
+	{ 0x06000022, { 139, 6 } },
+	{ 0x06000023, { 145, 3 } },
+	{ 0x06000024, { 148, 6 } },
+	{ 0x06000025, { 154, 15 } },
+	{ 0x06000026, { 169, 2 } },
+	{ 0x06000027, { 171, 3 } },
+	{ 0x06000028, { 174, 2 } },
+	{ 0x06000029, { 176, 3 } },
+	{ 0x0600002A, { 179, 9 } },
+	{ 0x0600002B, { 188, 7 } },
+	{ 0x0600002C, { 195, 9 } },
+	{ 0x0600002D, { 204, 7 } },
+	{ 0x0600002E, { 211, 9 } },
+	{ 0x0600002F, { 220, 9 } },
+	{ 0x06000030, { 229, 7 } },
+	{ 0x06000033, { 236, 4 } },
+	{ 0x06000034, { 240, 3 } },
+	{ 0x06000035, { 243, 7 } },
+	{ 0x06000036, { 250, 7 } },
+	{ 0x06000037, { 257, 5 } },
+	{ 0x06000038, { 262, 7 } },
+	{ 0x06000039, { 269, 6 } },
+	{ 0x0600003A, { 275, 10 } },
+	{ 0x0600003D, { 285, 3 } },
+	{ 0x0600004D, { 308, 4 } },
+	{ 0x06000052, { 324, 4 } },
+	{ 0x06000057, { 345, 4 } },
+	{ 0x0600005D, { 369, 6 } },
+	{ 0x06000062, { 392, 6 } },
+	{ 0x06000067, { 420, 6 } },
+	{ 0x060000D8, { 597, 9 } },
+	{ 0x06000108, { 657, 4 } },
 };
 extern const uint32_t g_rgctx_IEnumerable_1_t3AF8F557A5415169D4617DBCB1364D33309B7891;
 extern const uint32_t g_rgctx_Func_2_tD2F5833EE6E6464E0A5DF0D394FCC308F9B20D62;
@@ -1274,14 +1146,6 @@ extern const uint32_t g_rgctx_IEqualityComparer_1_Equals_mBA41CDA0188EDB9E4464E0
 extern const uint32_t g_rgctx_IEnumerable_1_tA1664FE27A3D2F0011A32FA06D8296D0C399B280;
 extern const uint32_t g_rgctx_Func_2_t0CDE3FC5519CE823271633D82D94085A13523C11;
 extern const uint32_t g_rgctx_Enumerable_Select_TisTSource_tF87D24CDBA550DEE35EB9FA1FA8D057E4B578FE1_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m352AFE4BDA32912D188376BEEC003C440A1ECEF6;
-extern const uint32_t g_rgctx_IEnumerable_1_t35F11FEF57FB088A719FCE58725343C361E94A88;
-extern const uint32_t g_rgctx_Enumerable_ToHashSet_TisTSource_t14EF035D3B2144D7BDF3C86F500E8C42C639824D_m582F76D3EAAE20C51F9ADB2C8B9885D20CED8992;
-extern const uint32_t g_rgctx_IEqualityComparer_1_tD9807FD7A28EE6B79FEE667826F748139A3E8B36;
-extern const uint32_t g_rgctx_HashSet_1_t0024F4A140CBB776AC761B0D1F50C2546F6FC810;
-extern const uint32_t g_rgctx_IEnumerable_1_t40AA1459DEA9A1F9AFBE5C864C2BDC2F98D466AC;
-extern const uint32_t g_rgctx_IEqualityComparer_1_t35878E24B0605B49497C29953699FD785D2854E1;
-extern const uint32_t g_rgctx_HashSet_1_t6CEAC8CB85165BA360B00F8D54F0D3F684F30E74;
-extern const uint32_t g_rgctx_HashSet_1__ctor_m22EC99CECC69947E5701C647E1AE12A1C9C6BC83;
 extern const uint32_t g_rgctx_Iterator_1_t8E009DFA0514DB4E4987BB392D13A5A8170ECCE4;
 extern const uint32_t g_rgctx_TSource_tE11DAFD922BE8DFEB5489CBD1813EB0466BC3D79;
 extern const uint32_t g_rgctx_Iterator_1_Clone_m06A7D1B0BDA308E69987DDED84FFC6B95859AA62;
@@ -1753,6 +1617,12 @@ extern const uint32_t g_rgctx_IEqualityComparer_1_t66DFFD1D981BA05FF20035307F86B
 extern const uint32_t g_rgctx_SlotU5BU5D_tCF3C9EE13C54F730A642AD5F260A5A7D2F9F73F7;
 extern const uint32_t g_rgctx_IEnumerable_1_GetEnumerator_mD059A216A04E59863006CEE9F7C3BD8AA41F1D5C;
 extern const uint32_t g_rgctx_IEnumerator_1_get_Current_m149653A74BD91288C695A04557C5D768E16EA745;
+extern const uint32_t g_rgctx_HashSet_1_Clear_mBCB831BE78A9259AAEFB3051763BAE40121F9D11;
+extern const uint32_t g_rgctx_HashSet_1_IntersectWithHashSetWithSameEC_m44EC438AB13789AE47C1FE321760937D6B93586F;
+extern const uint32_t g_rgctx_HashSet_1_IntersectWithEnumerable_m7A0EB45FE7BD56851D687DBFA37C331E4CE25E77;
+extern const uint32_t g_rgctx_HashSet_1_Remove_mFD3EA80DFC96201A988DBFBD52A4F920AFB5384D;
+extern const uint32_t g_rgctx_HashSet_1_SymmetricExceptWithUniqueHashSet_mD194BE9E68BDFEEAC21CC0AEF0A29B09B0AE16B7;
+extern const uint32_t g_rgctx_HashSet_1_SymmetricExceptWithEnumerable_m8B945926110C56656B148F3F7A52ED0DB7894DE3;
 extern const uint32_t g_rgctx_HashSet_1_get_Count_mF76AC662D895CC68C20E848F79874EAB1A79DA31;
 extern const uint32_t g_rgctx_HashSet_1_IsSubsetOfHashSetWithSameEC_m9E35091BBA5F31F05AAD8A0E2C2EBA07AC600E6A;
 extern const uint32_t g_rgctx_HashSet_1_CheckUniqueAndUnfoundElements_mEA361D87EEB7BAD67D2F3CE429595DEFA932A5DE;
@@ -1761,7 +1631,6 @@ extern const uint32_t g_rgctx_HashSet_1_ContainsAllElements_mCF6E110D72174582EF1
 extern const uint32_t g_rgctx_HashSet_1_Contains_m9FC46B9B95724A3C501B1AB2A623A4DDEE540ED3;
 extern const uint32_t g_rgctx_Predicate_1_t1F12E2E3D79CAB6F034E6063432D655A79E0C690;
 extern const uint32_t g_rgctx_Predicate_1_Invoke_m1E90162EC37F65593DEE945DFC92BA7B4259B3B7;
-extern const uint32_t g_rgctx_HashSet_1_Remove_mFD3EA80DFC96201A988DBFBD52A4F920AFB5384D;
 extern const uint32_t g_rgctx_HashSet_1_SetCapacity_mBAE6B90A5CE1BD75B08B8527763700172A4ADB69;
 extern const uint32_t g_rgctx_HashSet_1_IncreaseCapacity_mC430EB8352A6B45A9776BF3373EEE6551FC85ABE;
 extern const uint32_t g_rgctx_HashSet_1_GetEnumerator_m477CCED045EA6DDD1DD1A3EB43BC20397E889D37;
@@ -1770,6 +1639,7 @@ extern const uint32_t g_rgctx_Enumerator_t45B9839DDB003D337DAD360EE2D7537B7E8F9F
 extern const uint32_t g_rgctx_Enumerator_MoveNext_m8945184F458AB61968C5BCB26E20FAD91B6114D1;
 extern const Il2CppRGCTXConstrainedData g_rgctx_Enumerator_t45B9839DDB003D337DAD360EE2D7537B7E8F9F2D_IDisposable_Dispose_m3C902735BE731EE30AC1185E7AEF6ACE7A9D9CC7;
 extern const uint32_t g_rgctx_HashSet_1_InternalIndexOf_m2D447E428750224983163A2C527019856AFDBFBC;
+extern const uint32_t g_rgctx_HashSet_1_AddOrGetLocation_mAE6A7B28983C117BB3D9C8C21448236DF99B922A;
 extern const uint32_t g_rgctx_HashSet_1_get_Comparer_m313EEB5FFD720AD1F35ABB61097076D8ABE48A73;
 extern const uint32_t g_rgctx_IEqualityComparer_1_GetHashCode_mB43AB2E622EB30D675693CDC96CA5D836DE43336;
 extern const uint32_t g_rgctx_HashSet_1_t4303F708FBAA10F4AEFFF032066BB6ABA20E29F3;
@@ -1779,7 +1649,7 @@ extern const uint32_t g_rgctx_SlotU5BU5D_t60EAC05F1274FA013F450CFD354680AA56C10E
 extern const uint32_t g_rgctx_Slot_t58F6F802D1D0CF12016B76609C3A54B33273FD13;
 extern const uint32_t g_rgctx_Enumerator_get_Current_m6F22509C5AEA1EA15942F7F9C9866256CB3EA347;
 extern const uint32_t g_rgctx_Enumerator_tB091A59F0E047A76EF2099D441944326FE3C0B97;
-static const Il2CppRGCTXDefinition s_rgctxValues[793] = 
+static const Il2CppRGCTXDefinition s_rgctxValues[791] = 
 {
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IEnumerable_1_t3AF8F557A5415169D4617DBCB1364D33309B7891 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_Func_2_tD2F5833EE6E6464E0A5DF0D394FCC308F9B20D62 },
@@ -2069,14 +1939,6 @@ static const Il2CppRGCTXDefinition s_rgctxValues[793] =
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IEnumerable_1_tA1664FE27A3D2F0011A32FA06D8296D0C399B280 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_Func_2_t0CDE3FC5519CE823271633D82D94085A13523C11 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_Enumerable_Select_TisTSource_tF87D24CDBA550DEE35EB9FA1FA8D057E4B578FE1_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m352AFE4BDA32912D188376BEEC003C440A1ECEF6 },
-	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IEnumerable_1_t35F11FEF57FB088A719FCE58725343C361E94A88 },
-	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_Enumerable_ToHashSet_TisTSource_t14EF035D3B2144D7BDF3C86F500E8C42C639824D_m582F76D3EAAE20C51F9ADB2C8B9885D20CED8992 },
-	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IEqualityComparer_1_tD9807FD7A28EE6B79FEE667826F748139A3E8B36 },
-	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_HashSet_1_t0024F4A140CBB776AC761B0D1F50C2546F6FC810 },
-	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IEnumerable_1_t40AA1459DEA9A1F9AFBE5C864C2BDC2F98D466AC },
-	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IEqualityComparer_1_t35878E24B0605B49497C29953699FD785D2854E1 },
-	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_HashSet_1_t6CEAC8CB85165BA360B00F8D54F0D3F684F30E74 },
-	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_HashSet_1__ctor_m22EC99CECC69947E5701C647E1AE12A1C9C6BC83 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_Iterator_1_t8E009DFA0514DB4E4987BB392D13A5A8170ECCE4 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_TSource_tE11DAFD922BE8DFEB5489CBD1813EB0466BC3D79 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_Iterator_1_Clone_m06A7D1B0BDA308E69987DDED84FFC6B95859AA62 },
@@ -2548,6 +2410,12 @@ static const Il2CppRGCTXDefinition s_rgctxValues[793] =
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_SlotU5BU5D_tCF3C9EE13C54F730A642AD5F260A5A7D2F9F73F7 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_IEnumerable_1_GetEnumerator_mD059A216A04E59863006CEE9F7C3BD8AA41F1D5C },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_IEnumerator_1_get_Current_m149653A74BD91288C695A04557C5D768E16EA745 },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_HashSet_1_Clear_mBCB831BE78A9259AAEFB3051763BAE40121F9D11 },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_HashSet_1_IntersectWithHashSetWithSameEC_m44EC438AB13789AE47C1FE321760937D6B93586F },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_HashSet_1_IntersectWithEnumerable_m7A0EB45FE7BD56851D687DBFA37C331E4CE25E77 },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_HashSet_1_Remove_mFD3EA80DFC96201A988DBFBD52A4F920AFB5384D },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_HashSet_1_SymmetricExceptWithUniqueHashSet_mD194BE9E68BDFEEAC21CC0AEF0A29B09B0AE16B7 },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_HashSet_1_SymmetricExceptWithEnumerable_m8B945926110C56656B148F3F7A52ED0DB7894DE3 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_HashSet_1_get_Count_mF76AC662D895CC68C20E848F79874EAB1A79DA31 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_HashSet_1_IsSubsetOfHashSetWithSameEC_m9E35091BBA5F31F05AAD8A0E2C2EBA07AC600E6A },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_HashSet_1_CheckUniqueAndUnfoundElements_mEA361D87EEB7BAD67D2F3CE429595DEFA932A5DE },
@@ -2556,7 +2424,6 @@ static const Il2CppRGCTXDefinition s_rgctxValues[793] =
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_HashSet_1_Contains_m9FC46B9B95724A3C501B1AB2A623A4DDEE540ED3 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_Predicate_1_t1F12E2E3D79CAB6F034E6063432D655A79E0C690 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_Predicate_1_Invoke_m1E90162EC37F65593DEE945DFC92BA7B4259B3B7 },
-	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_HashSet_1_Remove_mFD3EA80DFC96201A988DBFBD52A4F920AFB5384D },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_HashSet_1_SetCapacity_mBAE6B90A5CE1BD75B08B8527763700172A4ADB69 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_HashSet_1_IncreaseCapacity_mC430EB8352A6B45A9776BF3373EEE6551FC85ABE },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_HashSet_1_GetEnumerator_m477CCED045EA6DDD1DD1A3EB43BC20397E889D37 },
@@ -2565,6 +2432,7 @@ static const Il2CppRGCTXDefinition s_rgctxValues[793] =
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_Enumerator_MoveNext_m8945184F458AB61968C5BCB26E20FAD91B6114D1 },
 	{ (Il2CppRGCTXDataType)5, (const void *)&g_rgctx_Enumerator_t45B9839DDB003D337DAD360EE2D7537B7E8F9F2D_IDisposable_Dispose_m3C902735BE731EE30AC1185E7AEF6ACE7A9D9CC7 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_HashSet_1_InternalIndexOf_m2D447E428750224983163A2C527019856AFDBFBC },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_HashSet_1_AddOrGetLocation_mAE6A7B28983C117BB3D9C8C21448236DF99B922A },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_HashSet_1_get_Comparer_m313EEB5FFD720AD1F35ABB61097076D8ABE48A73 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_IEqualityComparer_1_GetHashCode_mB43AB2E622EB30D675693CDC96CA5D836DE43336 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_HashSet_1_t4303F708FBAA10F4AEFFF032066BB6ABA20E29F3 },
@@ -2579,16 +2447,16 @@ IL2CPP_EXTERN_C const Il2CppCodeGenModule g_System_Core_CodeGenModule;
 const Il2CppCodeGenModule g_System_Core_CodeGenModule = 
 {
 	"System.Core.dll",
-	397,
+	357,
 	s_methodPointers,
 	0,
 	NULL,
 	s_InvokerIndices,
 	0,
 	NULL,
-	98,
+	96,
 	s_rgctxIndices,
-	793,
+	791,
 	s_rgctxValues,
 	NULL,
 	NULL,
