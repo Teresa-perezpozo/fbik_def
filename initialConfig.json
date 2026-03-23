@@ -1,0 +1,13 @@
+{
+ 
+  "endpoint": "https://webhook.site/a62750f2-9b0b-49dc-8ba9-5938ab085785",
+  "framesPerFile": 150,
+  "frameRate": 72,
+  "handTracking": true,
+  "primaryButton": true,
+  "secondaryButton":true,
+  "grip":true,
+  "trigger":true,
+  "joystick":true
+
+} 

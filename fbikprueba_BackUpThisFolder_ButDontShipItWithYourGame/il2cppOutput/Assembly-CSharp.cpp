@@ -1491,7 +1491,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TelemetriaAPI_InyectarContextoJava_m47E0
 	AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* V_0 = NULL;
 	AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* V_1 = NULL;
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaAPI.cs:28>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaAPI.cs:28>
 		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = (AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03*)il2cpp_codegen_object_new(AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03_il2cpp_TypeInfo_var);
 		AndroidJavaClass__ctor_mB5466169E1151B8CC44C8FED234D79984B431389(L_0, _stringLiteral4D613657609485AE586A3379BA0E3FC13C1E1078, NULL);
 		V_0 = L_0;
@@ -1524,7 +1524,7 @@ IL_003c:
 		try
 		{
 			{
-				//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaAPI.cs:29>
+				//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaAPI.cs:29>
 				AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_3 = V_0;
 				NullCheck(L_3);
 				AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_4;
@@ -1558,13 +1558,13 @@ IL_0032_1:
 				});
 				try
 				{
-					//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaAPI.cs:31>
+					//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaAPI.cs:31>
 					AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_7 = V_1;
 					NullCheck(L_7);
 					intptr_t L_8;
 					L_8 = AndroidJavaObject_GetRawObject_m536F043B5CE2C21369FF6173C9D2A9A62136BC48(L_7, NULL);
 					TelemetriaAPI_telemetry_set_java_context_m5A96DB33F2BAA90B067307D2AD47874B392AE020(0, L_8, NULL);
-					//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaAPI.cs:32>
+					//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaAPI.cs:32>
 					goto IL_003d;
 				}
 				catch(Il2CppExceptionWrapper& e)
@@ -1581,7 +1581,7 @@ IL_0032_1:
 
 IL_003d:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaAPI.cs:34>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaAPI.cs:34>
 		return;
 	}
 }
@@ -2051,27 +2051,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TelemetriaBootstrap_TryWriteJoint_m97C10
 	JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774* G_B9_1 = NULL;
 	JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774* G_B9_2 = NULL;
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:41>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:41>
 		JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774* L_0 = ___2_js;
 		il2cpp_codegen_initobj(L_0, sizeof(JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774));
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:42>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:42>
 		int32_t L_1 = ___1_id;
 		XRHandJoint_tDB955774276659AFD2294D516FC8A76A51E94783 L_2;
 		L_2 = XRHand_GetJoint_mDD5E7D4F45C9701AF8911EA4394F258CB5E68035((&___0_hand), L_1, NULL);
 		V_0 = L_2;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:45>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:45>
 		int32_t L_3;
 		L_3 = XRHandJoint_get_trackingState_mD1202D64E796D92C38FA87BD02DFBD58AF5E4696_inline((&V_0), NULL);
 		V_1 = L_3;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:46>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:46>
 		int32_t L_4;
 		L_4 = XRHandJoint_get_trackingState_mD1202D64E796D92C38FA87BD02DFBD58AF5E4696_inline((&V_0), NULL);
 		V_2 = (bool)((!(((uint32_t)((int32_t)((int32_t)L_4&2))) <= ((uint32_t)0)))? 1 : 0);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:50>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:50>
 		bool L_5;
 		L_5 = XRHandJoint_TryGetPose_m1AA1E69E7753E1CC4E64F8649751BF7D30CE113E((&V_0), (&V_3), NULL);
 		V_4 = L_5;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:51>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:51>
 		bool L_6 = V_4;
 		if (L_6)
 		{
@@ -2095,7 +2095,7 @@ IL_003b:
 IL_0041:
 	{
 		V_5 = G_B3_0;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:52>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:52>
 		bool L_10 = V_4;
 		if (L_10)
 		{
@@ -2119,11 +2119,11 @@ IL_004e:
 IL_0054:
 	{
 		V_6 = G_B6_0;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:55>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:55>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14 = V_5;
 		float L_15 = L_14.___z;
 		(&V_5)->___z = ((-L_15));
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:56>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:56>
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_16 = V_6;
 		float L_17 = L_16.___x;
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_18 = V_6;
@@ -2133,14 +2133,14 @@ IL_0054:
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_22 = V_6;
 		float L_23 = L_22.___w;
 		Quaternion__ctor_m868FD60AA65DD5A8AC0C5DEB0608381A8D85FCD8_inline((&V_6), ((-L_17)), ((-L_19)), L_21, L_23, NULL);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:58>
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:59>
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:60>
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:61>
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:62>
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:63>
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:64>
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:65>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:58>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:59>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:60>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:61>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:62>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:63>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:64>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:65>
 		JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774* L_24 = ___2_js;
 		il2cpp_codegen_initobj((&V_7), sizeof(JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774));
 		int32_t L_25 = ___1_id;
@@ -2200,7 +2200,7 @@ IL_00b4:
 		(&V_7)->___qw = L_43;
 		JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774 L_44 = V_7;
 		*(JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774*)G_B9_2 = L_44;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:66>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:66>
 		return (bool)1;
 	}
 }
@@ -2224,7 +2224,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* TelemetriaBootstrap_GenerateSession
 	Guid_t V_3;
 	memset((&V_3), 0, sizeof(V_3));
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:72>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:72>
 		il2cpp_codegen_runtime_class_init_inline(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var);
 		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_0;
 		L_0 = DateTime_get_UtcNow_m06B6E9995FE16846A0F71EC9DB23E90BE2C5F9FA(NULL);
@@ -2232,7 +2232,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* TelemetriaBootstrap_GenerateSession
 		String_t* L_1;
 		L_1 = DateTime_ToString_m6963A84785C320DA776C9FCFFEDAF26C8F1A8D78((&V_2), _stringLiteral845601714FB132030B7585887918D078E9CE2267, NULL);
 		V_0 = L_1;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:73>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:73>
 		Guid_t L_2;
 		L_2 = Guid_NewGuid_m1F4894E8DC089811D6252148AD5858E58D43A7BD(NULL);
 		V_3 = L_2;
@@ -2242,7 +2242,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* TelemetriaBootstrap_GenerateSession
 		String_t* L_4;
 		L_4 = String_Substring_mB1D94F47935D22E130FF2C01DBB6A4135FBB76CE(L_3, 0, 6, NULL);
 		V_1 = L_4;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:74>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:74>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_5 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)5);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_6 = L_5;
 		String_t* L_7 = ___0_appPrefix;
@@ -2301,7 +2301,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TelemetriaBootstrap_Awake_mFCBB13885A4EB
 	XRManagerSettings_t7923B66EB3FEE58C7B9F85FF61749B774D3B9E52* G_B4_0 = NULL;
 	XRManagerSettings_t7923B66EB3FEE58C7B9F85FF61749B774D3B9E52* G_B3_0 = NULL;
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:80>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:80>
 		il2cpp_codegen_runtime_class_init_inline(XRGeneralSettings_t8F8D096944606B5AD845D010706BF7094ADEC8CE_il2cpp_TypeInfo_var);
 		XRGeneralSettings_t8F8D096944606B5AD845D010706BF7094ADEC8CE* L_0;
 		L_0 = XRGeneralSettings_get_Instance_m9F222F982E62E066E119754858D8E73CFE42048C_inline(NULL);
@@ -2347,7 +2347,7 @@ IL_0018:
 IL_001d:
 	{
 		V_0 = G_B5_0;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:81>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:81>
 		XRLoader_t80B1B1934C40561C5352ABC95D567DC2A7C9C976* L_5 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_6;
@@ -2358,7 +2358,7 @@ IL_001d:
 		}
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:82>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:82>
 		XRLoader_t80B1B1934C40561C5352ABC95D567DC2A7C9C976* L_7 = V_0;
 		NullCheck(L_7);
 		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_8;
@@ -2369,16 +2369,16 @@ IL_001d:
 
 IL_0033:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:84>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:84>
 		TelemetriaAPI_InyectarContextoJava_m47E0D5F2A6B998801F810BFD3EF9AB7E48143F4D(NULL);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:87>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:87>
 		il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
 		String_t* L_9;
 		L_9 = Application_get_productName_m9314FB94C4DE1F1731084FF30B9555F44BA477EB(NULL);
 		String_t* L_10;
 		L_10 = TelemetriaBootstrap_GenerateSessionIdHuman_m08063A0629DCE84445FC51848847D94BA57CA0F8(L_9, NULL);
 		V_1 = L_10;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:88>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:88>
 		String_t* L_11;
 		L_11 = SystemInfo_get_deviceModel_m308FFBADED4BF6CB34C318A0BBDA762D09A7F185(NULL);
 		String_t* L_12;
@@ -2386,22 +2386,22 @@ IL_0033:
 		String_t* L_13;
 		L_13 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(L_11, _stringLiteral960E5E7F211EFF3243DF14EDD1901DC9EF314D62, L_12, NULL);
 		V_2 = L_13;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:91>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:91>
 		String_t* L_14 = V_1;
 		il2cpp_codegen_runtime_class_init_inline(Marshal_tD976A56A90263C3CE2B780D4B1CADADE2E70B4A7_il2cpp_TypeInfo_var);
 		intptr_t L_15;
 		L_15 = Marshal_StringToHGlobalAnsi_mE6070591B7CC1DC279324657D93B6EB0FD4CACDD(L_14, NULL);
 		__this->___sessPtr = L_15;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:92>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:92>
 		String_t* L_16 = V_2;
 		intptr_t L_17;
 		L_17 = Marshal_StringToHGlobalAnsi_mE6070591B7CC1DC279324657D93B6EB0FD4CACDD(L_16, NULL);
 		__this->___devInfoPtr = L_17;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:94>
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:95>
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:96>
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:97>
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:98>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:94>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:95>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:96>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:97>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:98>
 		il2cpp_codegen_initobj((&V_6), sizeof(TelemetryConfigPlain_t2AC994D2BABA2EB2D5E249C31FC76F035E21E766));
 		intptr_t L_18 = __this->___sessPtr;
 		(&V_6)->___sessionId = L_18;
@@ -2409,18 +2409,18 @@ IL_0033:
 		(&V_6)->___deviceInfo = L_19;
 		TelemetryConfigPlain_t2AC994D2BABA2EB2D5E249C31FC76F035E21E766 L_20 = V_6;
 		V_3 = L_20;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:100>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:100>
 		int32_t L_21;
 		L_21 = TelemetriaAPI_telemetry_initialize_m18ECDE3E53E92BD00482AA95A60F01E257576ED6((&V_3), NULL);
 		V_4 = L_21;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:101>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:101>
 		String_t* L_22;
 		L_22 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_4), NULL);
 		String_t* L_23;
 		L_23 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteralFC5603D8C561BECE88290490810020B9B8F93EFD, L_22, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_23, NULL);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:104>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:104>
 		int32_t L_24 = V_4;
 		if ((((int32_t)L_24) < ((int32_t)1)))
 		{
@@ -2435,7 +2435,7 @@ IL_0033:
 		}
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:105>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:105>
 		int32_t L_26 = V_4;
 		__this->___frameRateHz = L_26;
 		goto IL_00d4;
@@ -2443,41 +2443,41 @@ IL_0033:
 
 IL_00cc:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:107>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:107>
 		__this->___frameRateHz = ((int32_t)60);
 	}
 
 IL_00d4:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:108>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:108>
 		int32_t L_27 = __this->___frameRateHz;
 		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
 		int32_t L_28;
 		L_28 = Math_Max_m530EBA549AFD98CFC2BD29FE86C6376E67DF11CF(1, L_27, NULL);
 		__this->___periodSec = ((double)((1.0)/((double)L_28)));
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:111>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:111>
 		uint32_t L_29;
 		L_29 = TelemetriaAPI_telemetry_get_feature_flags_mBFCC5E3E128A1995CD5EF4C40529B573250FF53E(NULL);
 		V_5 = L_29;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:112>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:112>
 		uint32_t L_30 = V_5;
 		__this->___fHand = (bool)((!(((uint32_t)((int32_t)((int32_t)L_30&1))) <= ((uint32_t)0)))? 1 : 0);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:113>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:113>
 		uint32_t L_31 = V_5;
 		__this->___fPrimary = (bool)((!(((uint32_t)((int32_t)((int32_t)L_31&2))) <= ((uint32_t)0)))? 1 : 0);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:114>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:114>
 		uint32_t L_32 = V_5;
 		__this->___fSecondary = (bool)((!(((uint32_t)((int32_t)((int32_t)L_32&4))) <= ((uint32_t)0)))? 1 : 0);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:115>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:115>
 		uint32_t L_33 = V_5;
 		__this->___fGrip = (bool)((!(((uint32_t)((int32_t)((int32_t)L_33&8))) <= ((uint32_t)0)))? 1 : 0);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:116>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:116>
 		uint32_t L_34 = V_5;
 		__this->___fTrigger = (bool)((!(((uint32_t)((int32_t)((int32_t)L_34&((int32_t)16)))) <= ((uint32_t)0)))? 1 : 0);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:117>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:117>
 		uint32_t L_35 = V_5;
 		__this->___fJoystick = (bool)((!(((uint32_t)((int32_t)((int32_t)L_35&((int32_t)32)))) <= ((uint32_t)0)))? 1 : 0);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:118>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:118>
 		uint32_t L_36 = V_5;
 		uint32_t L_37 = L_36;
 		RuntimeObject* L_38 = Box(il2cpp_defaults.uint32_class, &L_37);
@@ -2485,9 +2485,9 @@ IL_00d4:
 		L_39 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteral467B41F32BDEC0B129056D727B0CA9CD5B59B324, L_38, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_39, NULL);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:121>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:121>
 		TelemetriaBootstrap_AsignarDispositivos_m126A6F5C2F88526BA56B5913D18F780EE27E3FE6(__this, NULL);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:123>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:123>
 		bool L_40 = __this->___fHand;
 		if (!L_40)
 		{
@@ -2495,7 +2495,7 @@ IL_00d4:
 		}
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:125>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:125>
 		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_41 = __this->____xrHands;
 		if (L_41)
 		{
@@ -2503,7 +2503,7 @@ IL_00d4:
 		}
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:125>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:125>
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteral2C7BDCEAB6ABAA301B735827EA3F18D1C3B9B6DB, NULL);
 		return;
@@ -2511,7 +2511,7 @@ IL_00d4:
 
 IL_017f:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:126>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:126>
 		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_42 = __this->____xrHands;
 		NullCheck(L_42);
 		NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB L_43;
@@ -2521,7 +2521,7 @@ IL_017f:
 
 IL_0190:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:128>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:128>
 		return;
 	}
 }
@@ -2539,22 +2539,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TelemetriaBootstrap_OnEnable_m3EDA4D82E3
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:132>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:132>
 		Action_1_tFAB0B519749BBE2B7AAD946105FAE8116636A8BC* L_0 = (Action_1_tFAB0B519749BBE2B7AAD946105FAE8116636A8BC*)il2cpp_codegen_object_new(Action_1_tFAB0B519749BBE2B7AAD946105FAE8116636A8BC_il2cpp_TypeInfo_var);
 		Action_1__ctor_m9EFC6656FE579E4D72FFCA991DE5860FA28DD71E(L_0, __this, (intptr_t)((void*)TelemetriaBootstrap_OnDeviceEvent_mE80CE79E1E8A87173F0E3F3E4142B28F805831D8_RuntimeMethod_var), NULL);
 		InputDevices_add_deviceConnected_m0329DBAE47CA4A20778F7DCBA470FCF9A672E9C9(L_0, NULL);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:133>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:133>
 		Action_1_tFAB0B519749BBE2B7AAD946105FAE8116636A8BC* L_1 = (Action_1_tFAB0B519749BBE2B7AAD946105FAE8116636A8BC*)il2cpp_codegen_object_new(Action_1_tFAB0B519749BBE2B7AAD946105FAE8116636A8BC_il2cpp_TypeInfo_var);
 		Action_1__ctor_m9EFC6656FE579E4D72FFCA991DE5860FA28DD71E(L_1, __this, (intptr_t)((void*)TelemetriaBootstrap_OnDeviceEvent_mE80CE79E1E8A87173F0E3F3E4142B28F805831D8_RuntimeMethod_var), NULL);
 		InputDevices_add_deviceDisconnected_mADAB4CDAFF3655811C41D7715B29DCC0A2082F1B(L_1, NULL);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:136>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:136>
 		UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* L_2 = (UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7*)il2cpp_codegen_object_new(UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7_il2cpp_TypeInfo_var);
 		UnityAction__ctor_mC53E20D6B66E0D5688CD81B88DBB34F5A58B7131(L_2, __this, (intptr_t)((void*)TelemetriaBootstrap_OnBeforeRenderTick_m524AF961CBA7656B1B0879837A3B74A38B17BD03_RuntimeMethod_var), NULL);
 		il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
 		Application_add_onBeforeRender_mEE8925294C807AD08FA0FF35D4C663E098510394(L_2, NULL);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:137>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:137>
 		__this->___subscribed = (bool)1;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:138>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:138>
 		return;
 	}
 }
@@ -2572,15 +2572,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TelemetriaBootstrap_OnDisable_mC7AFA57A3
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:142>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:142>
 		Action_1_tFAB0B519749BBE2B7AAD946105FAE8116636A8BC* L_0 = (Action_1_tFAB0B519749BBE2B7AAD946105FAE8116636A8BC*)il2cpp_codegen_object_new(Action_1_tFAB0B519749BBE2B7AAD946105FAE8116636A8BC_il2cpp_TypeInfo_var);
 		Action_1__ctor_m9EFC6656FE579E4D72FFCA991DE5860FA28DD71E(L_0, __this, (intptr_t)((void*)TelemetriaBootstrap_OnDeviceEvent_mE80CE79E1E8A87173F0E3F3E4142B28F805831D8_RuntimeMethod_var), NULL);
 		InputDevices_remove_deviceConnected_m52D0C5E73A9BBEEF775E21DF93DDF0DD4F7D1BB5(L_0, NULL);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:143>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:143>
 		Action_1_tFAB0B519749BBE2B7AAD946105FAE8116636A8BC* L_1 = (Action_1_tFAB0B519749BBE2B7AAD946105FAE8116636A8BC*)il2cpp_codegen_object_new(Action_1_tFAB0B519749BBE2B7AAD946105FAE8116636A8BC_il2cpp_TypeInfo_var);
 		Action_1__ctor_m9EFC6656FE579E4D72FFCA991DE5860FA28DD71E(L_1, __this, (intptr_t)((void*)TelemetriaBootstrap_OnDeviceEvent_mE80CE79E1E8A87173F0E3F3E4142B28F805831D8_RuntimeMethod_var), NULL);
 		InputDevices_remove_deviceDisconnected_m1F052759E0E0911D2AB2B1275D49381BBFDCED1A(L_1, NULL);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:145>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:145>
 		bool L_2 = __this->___subscribed;
 		if (!L_2)
 		{
@@ -2588,18 +2588,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TelemetriaBootstrap_OnDisable_mC7AFA57A3
 		}
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:147>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:147>
 		UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* L_3 = (UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7*)il2cpp_codegen_object_new(UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7_il2cpp_TypeInfo_var);
 		UnityAction__ctor_mC53E20D6B66E0D5688CD81B88DBB34F5A58B7131(L_3, __this, (intptr_t)((void*)TelemetriaBootstrap_OnBeforeRenderTick_m524AF961CBA7656B1B0879837A3B74A38B17BD03_RuntimeMethod_var), NULL);
 		il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
 		Application_remove_onBeforeRender_m9F54448ED4059A26C9972E5C9ED2F6DCD58B4E24(L_3, NULL);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:148>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:148>
 		__this->___subscribed = (bool)0;
 	}
 
 IL_0042:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:150>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:150>
 		return;
 	}
 }
@@ -2684,11 +2684,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TelemetriaBootstrap_OnBeforeRenderTick_m
 	JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954* G_B87_0 = NULL;
 	VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63* G_B87_1 = NULL;
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:155>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:155>
 		double L_0;
 		L_0 = Time_get_realtimeSinceStartupAsDouble_m0CACE59E6CF8330D285551AE87951FF6749975B0(NULL);
 		V_0 = L_0;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:157>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:157>
 		bool L_1 = __this->___zeroed;
 		if (L_1)
 		{
@@ -2696,16 +2696,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TelemetriaBootstrap_OnBeforeRenderTick_m
 		}
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:159>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:159>
 		double L_2 = V_0;
 		__this->___t0 = L_2;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:160>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:160>
 		__this->___zeroed = (bool)1;
 	}
 
 IL_001c:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:164>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:164>
 		double L_3 = V_0;
 		double L_4 = __this->___nextTickSec;
 		if ((!(((double)L_3) < ((double)L_4))))
@@ -2714,13 +2714,13 @@ IL_001c:
 		}
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:165>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:165>
 		return;
 	}
 
 IL_0026:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:169>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:169>
 		double L_5 = V_0;
 		double L_6 = __this->___nextTickSec;
 		if ((!(((double)((double)il2cpp_codegen_subtract(L_5, L_6))) > ((double)(0.5)))))
@@ -2729,7 +2729,7 @@ IL_0026:
 		}
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:170>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:170>
 		double L_7 = V_0;
 		double L_8 = __this->___periodSec;
 		__this->___nextTickSec = ((double)il2cpp_codegen_add(L_7, L_8));
@@ -2738,7 +2738,7 @@ IL_0026:
 
 IL_0049:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:172>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:172>
 		double L_9 = __this->___nextTickSec;
 		double L_10 = __this->___periodSec;
 		__this->___nextTickSec = ((double)il2cpp_codegen_add(L_9, L_10));
@@ -2746,18 +2746,18 @@ IL_0049:
 
 IL_005c:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:175>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:175>
 		il2cpp_codegen_initobj((&V_1), sizeof(VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63));
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:176>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:176>
 		double L_11 = V_0;
 		double L_12 = __this->___t0;
 		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
 		double L_13;
 		L_13 = Math_Max_m7BAC743E1752A51F258BB82DEBDD13E7C6D3ED26((0.0), ((double)il2cpp_codegen_subtract(L_11, L_12)), NULL);
 		(&V_1)->___timestampSec = L_13;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:179>
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:180>
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:181>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:179>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:180>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:181>
 		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* L_14 = (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD*)(&__this->___hmd);
 		bool L_15;
 		L_15 = InputDevice_get_isValid_mA908CF8195CECA44FF457430AFF9198C3FEC0948(L_14, NULL);
@@ -2789,7 +2789,7 @@ IL_005c:
 		}
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:183>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:183>
 		VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1* L_22 = (VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1*)(&(&V_1)->___hmdPose);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_23 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)3);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_24 = L_23;
@@ -2809,7 +2809,7 @@ IL_005c:
 		(L_30)->SetAt(static_cast<il2cpp_array_size_t>(2), (float)((-L_32)));
 		L_22->___position = L_30;
 		Il2CppCodeGenWriteBarrier((void**)(&L_22->___position), (void*)L_30);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:184>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:184>
 		VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1* L_33 = (VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1*)(&(&V_1)->___hmdPose);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_34 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)4);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_35 = L_34;
@@ -2839,12 +2839,12 @@ IL_005c:
 
 IL_0121:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:188>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:188>
 		VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1* L_47 = (VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1*)(&(&V_1)->___hmdPose);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_48 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)3);
 		L_47->___position = L_48;
 		Il2CppCodeGenWriteBarrier((void**)(&L_47->___position), (void*)L_48);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:189>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:189>
 		VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1* L_49 = (VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1*)(&(&V_1)->___hmdPose);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_50 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)4);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_51 = L_50;
@@ -2856,7 +2856,7 @@ IL_0121:
 
 IL_014d:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:193>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:193>
 		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_52 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___leftCtrl);
 		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* L_53 = (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD*)(&__this->___left);
 		bool L_54;
@@ -2883,7 +2883,7 @@ IL_0164:
 IL_0165:
 	{
 		G_B15_1->___isActive = G_B15_0;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:194>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:194>
 		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* L_55 = (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD*)(&__this->___left);
 		bool L_56;
 		L_56 = InputDevice_get_isValid_mA908CF8195CECA44FF457430AFF9198C3FEC0948(L_55, NULL);
@@ -2893,18 +2893,18 @@ IL_0165:
 		}
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:196>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:196>
 		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* L_57 = (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD*)(&__this->___left);
 		il2cpp_codegen_runtime_class_init_inline(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var);
 		InputFeatureUsage_1_t2E901FA41650EB29399194768CAA93D477CEBC58 L_58 = ((CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_StaticFields*)il2cpp_codegen_static_fields_for(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var))->___devicePosition;
 		bool L_59;
 		L_59 = InputDevice_TryGetFeatureValue_m472B5ECE996FB7440CACCF1E85722DA4963E3167(L_57, L_58, (&V_4), NULL);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:197>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:197>
 		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* L_60 = (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD*)(&__this->___left);
 		InputFeatureUsage_1_t8489CEC68B1EC178F2634079A9D7CD9E90D3CF5D L_61 = ((CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_StaticFields*)il2cpp_codegen_static_fields_for(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var))->___deviceRotation;
 		bool L_62;
 		L_62 = InputDevice_TryGetFeatureValue_m0C1A9761DD0D1C6D1EF4BAB2FAF1BC1A9541BB9F(L_60, L_61, (&V_5), NULL);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:198>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:198>
 		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_63 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___leftCtrl);
 		VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1* L_64 = (VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1*)(&L_63->___pose);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_65 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)3);
@@ -2925,7 +2925,7 @@ IL_0165:
 		(L_72)->SetAt(static_cast<il2cpp_array_size_t>(2), (float)((-L_74)));
 		L_64->___position = L_72;
 		Il2CppCodeGenWriteBarrier((void**)(&L_64->___position), (void*)L_72);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:199>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:199>
 		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_75 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___leftCtrl);
 		VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1* L_76 = (VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1*)(&L_75->___pose);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_77 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)4);
@@ -2951,7 +2951,7 @@ IL_0165:
 		(L_87)->SetAt(static_cast<il2cpp_array_size_t>(3), (float)L_89);
 		L_76->___rotation = L_87;
 		Il2CppCodeGenWriteBarrier((void**)(&L_76->___rotation), (void*)L_87);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:201>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:201>
 		bool L_90 = __this->___fTrigger;
 		if (!L_90)
 		{
@@ -2970,7 +2970,7 @@ IL_0165:
 		}
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:202>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:202>
 		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_94 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___leftCtrl);
 		float L_95 = V_6;
 		L_94->___trigger = L_95;
@@ -2979,14 +2979,14 @@ IL_0165:
 
 IL_0243:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:204>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:204>
 		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_96 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___leftCtrl);
 		L_96->___trigger = (0.0f);
 	}
 
 IL_0254:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:206>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:206>
 		bool L_97 = __this->___fGrip;
 		if (!L_97)
 		{
@@ -3005,7 +3005,7 @@ IL_0254:
 		}
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:207>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:207>
 		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_101 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___leftCtrl);
 		float L_102 = V_7;
 		L_101->___grip = L_102;
@@ -3014,14 +3014,14 @@ IL_0254:
 
 IL_0280:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:209>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:209>
 		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_103 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___leftCtrl);
 		L_103->___grip = (0.0f);
 	}
 
 IL_0291:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:211>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:211>
 		bool L_104 = __this->___fPrimary;
 		if (!L_104)
 		{
@@ -3052,7 +3052,7 @@ IL_02ae:
 		}
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:212>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:212>
 		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_109 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___leftCtrl);
 		uint32_t* L_110 = (uint32_t*)(&L_109->___buttons);
 		uint32_t* L_111 = L_110;
@@ -3062,7 +3062,7 @@ IL_02ae:
 
 IL_02c4:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:213>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:213>
 		bool L_113 = __this->___fSecondary;
 		if (!L_113)
 		{
@@ -3093,7 +3093,7 @@ IL_02e1:
 		}
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:214>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:214>
 		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_118 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___leftCtrl);
 		uint32_t* L_119 = (uint32_t*)(&L_118->___buttons);
 		uint32_t* L_120 = L_119;
@@ -3103,7 +3103,7 @@ IL_02e1:
 
 IL_02f7:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:215>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:215>
 		bool L_122 = __this->___fJoystick;
 		if (!L_122)
 		{
@@ -3111,7 +3111,7 @@ IL_02f7:
 		}
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:218>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:218>
 		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* L_123 = (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD*)(&__this->___left);
 		il2cpp_codegen_runtime_class_init_inline(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var);
 		InputFeatureUsage_1_tEB160A05BCDCCA4F96072CBA0866498D06B9A27C L_124 = ((CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_StaticFields*)il2cpp_codegen_static_fields_for(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var))->___primary2DAxis;
@@ -3123,7 +3123,7 @@ IL_02f7:
 		}
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:219>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:219>
 		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_126 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___leftCtrl);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_127 = V_10;
 		float L_128 = L_127.___x;
@@ -3132,7 +3132,7 @@ IL_02f7:
 
 IL_0329:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:220>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:220>
 		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_129 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___leftCtrl);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_130 = V_10;
 		float L_131 = L_130.___y;
@@ -3142,13 +3142,13 @@ IL_0329:
 
 IL_033e:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:225>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:225>
 		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_132 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___leftCtrl);
 		VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1* L_133 = (VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1*)(&L_132->___pose);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_134 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)3);
 		L_133->___position = L_134;
 		Il2CppCodeGenWriteBarrier((void**)(&L_133->___position), (void*)L_134);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:226>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:226>
 		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_135 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___leftCtrl);
 		VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1* L_136 = (VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1*)(&L_135->___pose);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_137 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)4);
@@ -3157,20 +3157,20 @@ IL_033e:
 		(L_138)->SetAt(static_cast<il2cpp_array_size_t>(3), (float)(1.0f));
 		L_136->___rotation = L_138;
 		Il2CppCodeGenWriteBarrier((void**)(&L_136->___rotation), (void*)L_138);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:227>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:227>
 		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_139 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___leftCtrl);
 		L_139->___trigger = (0.0f);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:227>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:227>
 		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_140 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___leftCtrl);
 		L_140->___grip = (0.0f);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:227>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:227>
 		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_141 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___leftCtrl);
 		L_141->___buttons = 0;
 	}
 
 IL_03a3:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:232>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:232>
 		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_142 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___rightCtrl);
 		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* L_143 = (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD*)(&__this->___right);
 		bool L_144;
@@ -3197,7 +3197,7 @@ IL_03ba:
 IL_03bb:
 	{
 		G_B42_1->___isActive = G_B42_0;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:233>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:233>
 		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* L_145 = (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD*)(&__this->___right);
 		bool L_146;
 		L_146 = InputDevice_get_isValid_mA908CF8195CECA44FF457430AFF9198C3FEC0948(L_145, NULL);
@@ -3207,18 +3207,18 @@ IL_03bb:
 		}
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:235>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:235>
 		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* L_147 = (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD*)(&__this->___right);
 		il2cpp_codegen_runtime_class_init_inline(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var);
 		InputFeatureUsage_1_t2E901FA41650EB29399194768CAA93D477CEBC58 L_148 = ((CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_StaticFields*)il2cpp_codegen_static_fields_for(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var))->___devicePosition;
 		bool L_149;
 		L_149 = InputDevice_TryGetFeatureValue_m472B5ECE996FB7440CACCF1E85722DA4963E3167(L_147, L_148, (&V_11), NULL);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:236>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:236>
 		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* L_150 = (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD*)(&__this->___right);
 		InputFeatureUsage_1_t8489CEC68B1EC178F2634079A9D7CD9E90D3CF5D L_151 = ((CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_StaticFields*)il2cpp_codegen_static_fields_for(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var))->___deviceRotation;
 		bool L_152;
 		L_152 = InputDevice_TryGetFeatureValue_m0C1A9761DD0D1C6D1EF4BAB2FAF1BC1A9541BB9F(L_150, L_151, (&V_12), NULL);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:237>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:237>
 		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_153 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___rightCtrl);
 		VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1* L_154 = (VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1*)(&L_153->___pose);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_155 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)3);
@@ -3239,7 +3239,7 @@ IL_03bb:
 		(L_162)->SetAt(static_cast<il2cpp_array_size_t>(2), (float)((-L_164)));
 		L_154->___position = L_162;
 		Il2CppCodeGenWriteBarrier((void**)(&L_154->___position), (void*)L_162);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:238>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:238>
 		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_165 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___rightCtrl);
 		VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1* L_166 = (VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1*)(&L_165->___pose);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_167 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)4);
@@ -3265,7 +3265,7 @@ IL_03bb:
 		(L_177)->SetAt(static_cast<il2cpp_array_size_t>(3), (float)L_179);
 		L_166->___rotation = L_177;
 		Il2CppCodeGenWriteBarrier((void**)(&L_166->___rotation), (void*)L_177);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:240>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:240>
 		bool L_180 = __this->___fTrigger;
 		if (!L_180)
 		{
@@ -3284,7 +3284,7 @@ IL_03bb:
 		}
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:241>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:241>
 		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_184 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___rightCtrl);
 		float L_185 = V_13;
 		L_184->___trigger = L_185;
@@ -3293,14 +3293,14 @@ IL_03bb:
 
 IL_0499:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:243>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:243>
 		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_186 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___rightCtrl);
 		L_186->___trigger = (0.0f);
 	}
 
 IL_04aa:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:245>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:245>
 		bool L_187 = __this->___fGrip;
 		if (!L_187)
 		{
@@ -3319,7 +3319,7 @@ IL_04aa:
 		}
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:246>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:246>
 		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_191 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___rightCtrl);
 		float L_192 = V_14;
 		L_191->___grip = L_192;
@@ -3328,14 +3328,14 @@ IL_04aa:
 
 IL_04d6:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:248>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:248>
 		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_193 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___rightCtrl);
 		L_193->___grip = (0.0f);
 	}
 
 IL_04e7:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:250>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:250>
 		bool L_194 = __this->___fPrimary;
 		if (!L_194)
 		{
@@ -3366,7 +3366,7 @@ IL_0504:
 		}
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:251>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:251>
 		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_199 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___rightCtrl);
 		uint32_t* L_200 = (uint32_t*)(&L_199->___buttons);
 		uint32_t* L_201 = L_200;
@@ -3376,7 +3376,7 @@ IL_0504:
 
 IL_051a:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:252>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:252>
 		bool L_203 = __this->___fSecondary;
 		if (!L_203)
 		{
@@ -3407,7 +3407,7 @@ IL_0537:
 		}
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:253>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:253>
 		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_208 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___rightCtrl);
 		uint32_t* L_209 = (uint32_t*)(&L_208->___buttons);
 		uint32_t* L_210 = L_209;
@@ -3417,7 +3417,7 @@ IL_0537:
 
 IL_054d:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:254>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:254>
 		bool L_212 = __this->___fJoystick;
 		if (!L_212)
 		{
@@ -3425,7 +3425,7 @@ IL_054d:
 		}
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:256>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:256>
 		InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD* L_213 = (InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD*)(&__this->___right);
 		il2cpp_codegen_runtime_class_init_inline(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var);
 		InputFeatureUsage_1_tEB160A05BCDCCA4F96072CBA0866498D06B9A27C L_214 = ((CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_StaticFields*)il2cpp_codegen_static_fields_for(CommonUsages_t9208F514F1E77BE70AC53EFEC94D57EDDAF3B8E1_il2cpp_TypeInfo_var))->___primary2DAxis;
@@ -3437,12 +3437,12 @@ IL_054d:
 		}
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:257>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:257>
 		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_216 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___rightCtrl);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_217 = V_17;
 		float L_218 = L_217.___x;
 		L_216->___stickX = L_218;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:258>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:258>
 		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_219 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___rightCtrl);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_220 = V_17;
 		float L_221 = L_220.___y;
@@ -3452,13 +3452,13 @@ IL_054d:
 
 IL_0597:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:264>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:264>
 		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_222 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___rightCtrl);
 		VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1* L_223 = (VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1*)(&L_222->___pose);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_224 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)3);
 		L_223->___position = L_224;
 		Il2CppCodeGenWriteBarrier((void**)(&L_223->___position), (void*)L_224);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:265>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:265>
 		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_225 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___rightCtrl);
 		VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1* L_226 = (VRPosePlain_t7B01C5C1497DFB32A6AED44A87529665EF5864C1*)(&L_225->___pose);
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_227 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)4);
@@ -3467,20 +3467,20 @@ IL_0597:
 		(L_228)->SetAt(static_cast<il2cpp_array_size_t>(3), (float)(1.0f));
 		L_226->___rotation = L_228;
 		Il2CppCodeGenWriteBarrier((void**)(&L_226->___rotation), (void*)L_228);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:266>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:266>
 		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_229 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___rightCtrl);
 		L_229->___trigger = (0.0f);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:266>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:266>
 		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_230 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___rightCtrl);
 		L_230->___grip = (0.0f);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:266>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:266>
 		ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965* L_231 = (ControllerStatePlain_t100678F97E86B162AB0E5D02B268A5A62997C965*)(&(&V_1)->___rightCtrl);
 		L_231->___buttons = 0;
 	}
 
 IL_05fc:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:270>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:270>
 		bool L_232 = __this->___fHand;
 		if (!L_232)
 		{
@@ -3495,13 +3495,13 @@ IL_05fc:
 		}
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:273>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:273>
 		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_234 = __this->____xrHands;
 		NullCheck(L_234);
 		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 L_235;
 		L_235 = XRHandSubsystem_get_leftHand_mD3B931E5129348FEE34C3965A0CF8E62A0CFFB97_inline(L_234, NULL);
 		V_18 = L_235;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:274>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:274>
 		bool L_236;
 		L_236 = XRHand_get_isTracked_mDFC9D4FDE271E2DC90D5459B1A6EA304F97B7428_inline((&V_18), NULL);
 		if (!L_236)
@@ -3511,21 +3511,21 @@ IL_05fc:
 	}
 	{
 		NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB L_237 = __this->___jointsAvailable;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:276>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:276>
 		NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB* L_238 = (NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB*)(&__this->___jointsAvailable);
 		int32_t L_239;
 		L_239 = IL2CPP_NATIVEARRAY_GET_LENGTH((L_238)->___m_Length);
 		List_1_t13126CA31257DBCACDAE419100C519CD749758BE* L_240 = (List_1_t13126CA31257DBCACDAE419100C519CD749758BE*)il2cpp_codegen_object_new(List_1_t13126CA31257DBCACDAE419100C519CD749758BE_il2cpp_TypeInfo_var);
 		List_1__ctor_mCF8E925690C05591DC3F16CFA29F5548C7535F82(L_240, L_239, List_1__ctor_mCF8E925690C05591DC3F16CFA29F5548C7535F82_RuntimeMethod_var);
 		V_20 = L_240;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:277>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:277>
 		V_22 = 0;
 		goto IL_067e;
 	}
 
 IL_0649:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:279>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:279>
 		NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB* L_241 = (NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB*)(&__this->___jointsAvailable);
 		int32_t L_242 = V_22;
 		bool L_243;
@@ -3536,12 +3536,12 @@ IL_0649:
 		}
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:280>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:280>
 		int32_t L_244 = V_22;
 		int32_t L_245;
 		L_245 = XRHandJointIDUtility_FromIndex_m3A7C3DE3C3C5F89090C7B3B01B2E93ADC526BA2E(L_244, NULL);
 		V_23 = L_245;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:281>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:281>
 		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 L_246 = V_18;
 		int32_t L_247 = V_23;
 		bool L_248;
@@ -3552,7 +3552,7 @@ IL_0649:
 		}
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:282>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:282>
 		List_1_t13126CA31257DBCACDAE419100C519CD749758BE* L_249 = V_20;
 		JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774 L_250 = V_24;
 		NullCheck(L_249);
@@ -3561,14 +3561,14 @@ IL_0649:
 
 IL_0678:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:277>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:277>
 		int32_t L_251 = V_22;
 		V_22 = ((int32_t)il2cpp_codegen_add(L_251, 1));
 	}
 
 IL_067e:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:277>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:277>
 		int32_t L_252 = V_22;
 		NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB* L_253 = (NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB*)(&__this->___jointsAvailable);
 		int32_t L_254;
@@ -3579,7 +3579,7 @@ IL_067e:
 		}
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:284>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:284>
 		VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63 L_255 = V_1;
 		JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954* L_256 = L_255.___leftHandJoints;
 		JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954* L_257 = L_256;
@@ -3602,14 +3602,14 @@ IL_06a0:
 	{
 		G_B76_1->___leftHandJoints = G_B76_0;
 		Il2CppCodeGenWriteBarrier((void**)(&G_B76_1->___leftHandJoints), (void*)G_B76_0);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:285>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:285>
 		VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63 L_259 = V_1;
 		JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954* L_260 = L_259.___leftHandJoints;
 		VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63 L_261 = V_1;
 		JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954* L_262 = L_261.___leftHandJoints;
 		NullCheck(L_262);
 		Array_Clear_m50BAA3751899858B097D3FF2ED31F284703FE5CB((RuntimeArray*)L_260, 0, ((int32_t)(((RuntimeArray*)L_262)->max_length)), NULL);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:286>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:286>
 		List_1_t13126CA31257DBCACDAE419100C519CD749758BE* L_263 = V_20;
 		NullCheck(L_263);
 		int32_t L_264;
@@ -3618,7 +3618,7 @@ IL_06a0:
 		int32_t L_265;
 		L_265 = Math_Min_m53C488772A34D53917BCA2A491E79A0A5356ED52(L_264, ((int32_t)30), NULL);
 		V_21 = L_265;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:287>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:287>
 		int32_t L_266 = V_21;
 		if ((((int32_t)L_266) <= ((int32_t)0)))
 		{
@@ -3626,7 +3626,7 @@ IL_06a0:
 		}
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:287>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:287>
 		List_1_t13126CA31257DBCACDAE419100C519CD749758BE* L_267 = V_20;
 		VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63 L_268 = V_1;
 		JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954* L_269 = L_268.___leftHandJoints;
@@ -3637,20 +3637,20 @@ IL_06a0:
 
 IL_06df:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:288>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:288>
 		int32_t L_271 = V_21;
 		(&V_1)->___leftHandJointCount = L_271;
 	}
 
 IL_06e8:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:292>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:292>
 		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_272 = __this->____xrHands;
 		NullCheck(L_272);
 		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 L_273;
 		L_273 = XRHandSubsystem_get_rightHand_mDE333FDF35460E1A06BE051AF9C2144B7053ED3C_inline(L_272, NULL);
 		V_19 = L_273;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:293>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:293>
 		bool L_274;
 		L_274 = XRHand_get_isTracked_mDFC9D4FDE271E2DC90D5459B1A6EA304F97B7428_inline((&V_19), NULL);
 		if (!L_274)
@@ -3660,21 +3660,21 @@ IL_06e8:
 	}
 	{
 		NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB L_275 = __this->___jointsAvailable;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:295>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:295>
 		NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB* L_276 = (NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB*)(&__this->___jointsAvailable);
 		int32_t L_277;
 		L_277 = IL2CPP_NATIVEARRAY_GET_LENGTH((L_276)->___m_Length);
 		List_1_t13126CA31257DBCACDAE419100C519CD749758BE* L_278 = (List_1_t13126CA31257DBCACDAE419100C519CD749758BE*)il2cpp_codegen_object_new(List_1_t13126CA31257DBCACDAE419100C519CD749758BE_il2cpp_TypeInfo_var);
 		List_1__ctor_mCF8E925690C05591DC3F16CFA29F5548C7535F82(L_278, L_277, List_1__ctor_mCF8E925690C05591DC3F16CFA29F5548C7535F82_RuntimeMethod_var);
 		V_25 = L_278;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:296>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:296>
 		V_27 = 0;
 		goto IL_0754;
 	}
 
 IL_071f:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:298>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:298>
 		NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB* L_279 = (NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB*)(&__this->___jointsAvailable);
 		int32_t L_280 = V_27;
 		bool L_281;
@@ -3685,12 +3685,12 @@ IL_071f:
 		}
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:299>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:299>
 		int32_t L_282 = V_27;
 		int32_t L_283;
 		L_283 = XRHandJointIDUtility_FromIndex_m3A7C3DE3C3C5F89090C7B3B01B2E93ADC526BA2E(L_282, NULL);
 		V_28 = L_283;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:300>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:300>
 		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 L_284 = V_19;
 		int32_t L_285 = V_28;
 		bool L_286;
@@ -3701,7 +3701,7 @@ IL_071f:
 		}
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:301>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:301>
 		List_1_t13126CA31257DBCACDAE419100C519CD749758BE* L_287 = V_25;
 		JointSamplePlain_tF021E266C4D14104010207F7851C90171A315774 L_288 = V_29;
 		NullCheck(L_287);
@@ -3710,14 +3710,14 @@ IL_071f:
 
 IL_074e:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:296>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:296>
 		int32_t L_289 = V_27;
 		V_27 = ((int32_t)il2cpp_codegen_add(L_289, 1));
 	}
 
 IL_0754:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:296>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:296>
 		int32_t L_290 = V_27;
 		NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB* L_291 = (NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB*)(&__this->___jointsAvailable);
 		int32_t L_292;
@@ -3728,7 +3728,7 @@ IL_0754:
 		}
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:303>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:303>
 		VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63 L_293 = V_1;
 		JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954* L_294 = L_293.___rightHandJoints;
 		JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954* L_295 = L_294;
@@ -3751,14 +3751,14 @@ IL_0776:
 	{
 		G_B88_1->___rightHandJoints = G_B88_0;
 		Il2CppCodeGenWriteBarrier((void**)(&G_B88_1->___rightHandJoints), (void*)G_B88_0);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:304>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:304>
 		VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63 L_297 = V_1;
 		JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954* L_298 = L_297.___rightHandJoints;
 		VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63 L_299 = V_1;
 		JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954* L_300 = L_299.___rightHandJoints;
 		NullCheck(L_300);
 		Array_Clear_m50BAA3751899858B097D3FF2ED31F284703FE5CB((RuntimeArray*)L_298, 0, ((int32_t)(((RuntimeArray*)L_300)->max_length)), NULL);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:305>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:305>
 		List_1_t13126CA31257DBCACDAE419100C519CD749758BE* L_301 = V_25;
 		NullCheck(L_301);
 		int32_t L_302;
@@ -3767,7 +3767,7 @@ IL_0776:
 		int32_t L_303;
 		L_303 = Math_Min_m53C488772A34D53917BCA2A491E79A0A5356ED52(L_302, ((int32_t)30), NULL);
 		V_26 = L_303;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:306>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:306>
 		int32_t L_304 = V_26;
 		if ((((int32_t)L_304) <= ((int32_t)0)))
 		{
@@ -3775,7 +3775,7 @@ IL_0776:
 		}
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:306>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:306>
 		List_1_t13126CA31257DBCACDAE419100C519CD749758BE* L_305 = V_25;
 		VRFrameDataPlain_t11DAD464CA59C5D51F0216F290053E8705802F63 L_306 = V_1;
 		JointSamplePlainU5BU5D_tB8362F4D53F917C02F771FA3A4EF132BCC346954* L_307 = L_306.___rightHandJoints;
@@ -3786,16 +3786,16 @@ IL_0776:
 
 IL_07b5:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:307>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:307>
 		int32_t L_309 = V_26;
 		(&V_1)->___rightHandJointCount = L_309;
 	}
 
 IL_07be:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:311>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:311>
 		TelemetriaAPI_telemetry_record_frame_m8743F70BF80E6E44476267F50496A0A08EFC83BE((&V_1), NULL);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:312>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:312>
 		return;
 	}
 }
@@ -3803,7 +3803,7 @@ IL_07be:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TelemetriaBootstrap_Update_mB387860DAA6971096D71A1CC7FDAE216AE07BA46 (TelemetriaBootstrap_t288DC21743CA958EC6417176DAEBA8D29CFA403B* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:314>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:314>
 		return;
 	}
 }
@@ -3820,7 +3820,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TelemetriaBootstrap_OnDestroy_mBDEC6FB44
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:319>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:319>
 		bool L_0 = __this->___subscribed;
 		if (!L_0)
 		{
@@ -3828,22 +3828,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TelemetriaBootstrap_OnDestroy_mBDEC6FB44
 		}
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:321>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:321>
 		UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* L_1 = (UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7*)il2cpp_codegen_object_new(UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7_il2cpp_TypeInfo_var);
 		UnityAction__ctor_mC53E20D6B66E0D5688CD81B88DBB34F5A58B7131(L_1, __this, (intptr_t)((void*)TelemetriaBootstrap_OnBeforeRenderTick_m524AF961CBA7656B1B0879837A3B74A38B17BD03_RuntimeMethod_var), NULL);
 		il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
 		Application_remove_onBeforeRender_m9F54448ED4059A26C9972E5C9ED2F6DCD58B4E24(L_1, NULL);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:322>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:322>
 		__this->___subscribed = (bool)0;
 	}
 
 IL_0020:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:324>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:324>
 		TelemetriaAPI_telemetry_force_upload_m633D9A719E1E989A9D74A88FFE96756A23A0354E(NULL);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:325>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:325>
 		TelemetriaAPI_telemetry_shutdown_mA4ECC107D7ECAF5B3DAC7C58A2655257184C568D(NULL);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:327>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:327>
 		intptr_t L_2 = __this->___sessPtr;
 		bool L_3;
 		L_3 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_2, 0, NULL);
@@ -3853,7 +3853,7 @@ IL_0020:
 		}
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:327>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:327>
 		intptr_t L_4 = __this->___sessPtr;
 		il2cpp_codegen_runtime_class_init_inline(Marshal_tD976A56A90263C3CE2B780D4B1CADADE2E70B4A7_il2cpp_TypeInfo_var);
 		Marshal_FreeHGlobal_m298EF0650E82E326EDA8048488DC384BB9171EB9(L_4, NULL);
@@ -3861,7 +3861,7 @@ IL_0020:
 
 IL_0047:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:328>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:328>
 		intptr_t L_5 = __this->___devInfoPtr;
 		bool L_6;
 		L_6 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_5, 0, NULL);
@@ -3871,7 +3871,7 @@ IL_0047:
 		}
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:328>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:328>
 		intptr_t L_7 = __this->___devInfoPtr;
 		il2cpp_codegen_runtime_class_init_inline(Marshal_tD976A56A90263C3CE2B780D4B1CADADE2E70B4A7_il2cpp_TypeInfo_var);
 		Marshal_FreeHGlobal_m298EF0650E82E326EDA8048488DC384BB9171EB9(L_7, NULL);
@@ -3879,7 +3879,7 @@ IL_0047:
 
 IL_0064:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:329>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:329>
 		return;
 	}
 }
@@ -3887,9 +3887,9 @@ IL_0064:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TelemetriaBootstrap_OnDeviceEvent_mE80CE79E1E8A87173F0E3F3E4142B28F805831D8 (TelemetriaBootstrap_t288DC21743CA958EC6417176DAEBA8D29CFA403B* __this, InputDevice_t882EE3EE8A71D8F5F38BA3F9356A49F24510E8BD ___0_device, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:334>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:334>
 		TelemetriaBootstrap_AsignarDispositivos_m126A6F5C2F88526BA56B5913D18F780EE27E3FE6(__this, NULL);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:335>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:335>
 		return;
 	}
 }
@@ -3932,14 +3932,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TelemetriaBootstrap_AsignarDispositivos_
 	memset((&G_B16_0), 0, sizeof(G_B16_0));
 	TelemetriaBootstrap_t288DC21743CA958EC6417176DAEBA8D29CFA403B* G_B16_1 = NULL;
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:339>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:339>
 		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_0 = __this->___devs;
 		NullCheck(L_0);
 		List_1_Clear_m90BE1F9C540971223AE0CE4E333ACFC27CDA0275_inline(L_0, List_1_Clear_m90BE1F9C540971223AE0CE4E333ACFC27CDA0275_RuntimeMethod_var);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:340>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:340>
 		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_1 = __this->___devs;
 		InputDevices_GetDevicesWithCharacteristics_m82F54DE2802FCE4EB730FCFBF8731CA91A27DEB0(1, L_1, NULL);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:341>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:341>
 		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_2 = __this->___devs;
 		NullCheck(L_2);
 		int32_t L_3;
@@ -3973,14 +3973,14 @@ IL_003d:
 	{
 		NullCheck(G_B3_1);
 		G_B3_1->___hmd = G_B3_0;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:342>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:342>
 		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_7 = __this->___devs;
 		NullCheck(L_7);
 		List_1_Clear_m90BE1F9C540971223AE0CE4E333ACFC27CDA0275_inline(L_7, List_1_Clear_m90BE1F9C540971223AE0CE4E333ACFC27CDA0275_RuntimeMethod_var);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:344>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:344>
 		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_8 = __this->___devs;
 		InputDevices_GetDevicesWithCharacteristics_m82F54DE2802FCE4EB730FCFBF8731CA91A27DEB0(((int32_t)320), L_8, NULL);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:345>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:345>
 		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_9 = __this->___devs;
 		NullCheck(L_9);
 		int32_t L_10;
@@ -4014,14 +4014,14 @@ IL_0083:
 	{
 		NullCheck(G_B6_1);
 		G_B6_1->___left = G_B6_0;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:346>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:346>
 		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_14 = __this->___devs;
 		NullCheck(L_14);
 		List_1_Clear_m90BE1F9C540971223AE0CE4E333ACFC27CDA0275_inline(L_14, List_1_Clear_m90BE1F9C540971223AE0CE4E333ACFC27CDA0275_RuntimeMethod_var);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:348>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:348>
 		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_15 = __this->___devs;
 		InputDevices_GetDevicesWithCharacteristics_m82F54DE2802FCE4EB730FCFBF8731CA91A27DEB0(((int32_t)576), L_15, NULL);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:349>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:349>
 		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_16 = __this->___devs;
 		NullCheck(L_16);
 		int32_t L_17;
@@ -4055,11 +4055,11 @@ IL_00c9:
 	{
 		NullCheck(G_B9_1);
 		G_B9_1->___right = G_B9_0;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:350>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:350>
 		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_21 = __this->___devs;
 		NullCheck(L_21);
 		List_1_Clear_m90BE1F9C540971223AE0CE4E333ACFC27CDA0275_inline(L_21, List_1_Clear_m90BE1F9C540971223AE0CE4E333ACFC27CDA0275_RuntimeMethod_var);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:352>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:352>
 		bool L_22 = __this->___fHand;
 		if (!L_22)
 		{
@@ -4067,10 +4067,10 @@ IL_00c9:
 		}
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:354>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:354>
 		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_23 = __this->___devs;
 		InputDevices_GetDevicesWithCharacteristics_m82F54DE2802FCE4EB730FCFBF8731CA91A27DEB0(((int32_t)264), L_23, NULL);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:355>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:355>
 		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_24 = __this->___devs;
 		NullCheck(L_24);
 		int32_t L_25;
@@ -4104,14 +4104,14 @@ IL_011a:
 	{
 		NullCheck(G_B13_1);
 		G_B13_1->___leftMano = G_B13_0;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:356>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:356>
 		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_29 = __this->___devs;
 		NullCheck(L_29);
 		List_1_Clear_m90BE1F9C540971223AE0CE4E333ACFC27CDA0275_inline(L_29, List_1_Clear_m90BE1F9C540971223AE0CE4E333ACFC27CDA0275_RuntimeMethod_var);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:358>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:358>
 		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_30 = __this->___devs;
 		InputDevices_GetDevicesWithCharacteristics_m82F54DE2802FCE4EB730FCFBF8731CA91A27DEB0(((int32_t)520), L_30, NULL);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:359>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:359>
 		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_31 = __this->___devs;
 		NullCheck(L_31);
 		int32_t L_32;
@@ -4145,7 +4145,7 @@ IL_0160:
 	{
 		NullCheck(G_B16_1);
 		G_B16_1->___rightMano = G_B16_0;
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:360>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:360>
 		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_36 = __this->___devs;
 		NullCheck(L_36);
 		List_1_Clear_m90BE1F9C540971223AE0CE4E333ACFC27CDA0275_inline(L_36, List_1_Clear_m90BE1F9C540971223AE0CE4E333ACFC27CDA0275_RuntimeMethod_var);
@@ -4153,7 +4153,7 @@ IL_0160:
 
 IL_0170:
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:362>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:362>
 		return;
 	}
 }
@@ -4168,12 +4168,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TelemetriaBootstrap__ctor_mA3109892E470C
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:15>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:15>
 		List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE* L_0 = (List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE*)il2cpp_codegen_object_new(List_1_tB66D13E0427CA48C600AEA4DBA5B173C3734C6CE_il2cpp_TypeInfo_var);
 		List_1__ctor_mF7ACC153F11A3260DAACDCA56B0A70A4BFA61EA4(L_0, List_1__ctor_mF7ACC153F11A3260DAACDCA56B0A70A4BFA61EA4_RuntimeMethod_var);
 		__this->___devs = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___devs), (void*)L_0);
-		//<source_info:C:/Users/t.perezdearenaza/fbik_def libremotion/Assets/Scripts/TelemetriaBootstrap.cs:22>
+		//<source_info:C:/Users/t.perezdearenaza/fbik_def/Assets/Scripts/TelemetriaBootstrap.cs:22>
 		__this->___frameRateHz = ((int32_t)60);
 		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
 		return;

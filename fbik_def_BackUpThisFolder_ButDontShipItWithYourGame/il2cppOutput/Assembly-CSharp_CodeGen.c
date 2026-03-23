@@ -1,0 +1,108 @@
+﻿#include "pch-c.h"
+
+
+#include "codegen/il2cpp-codegen-metadata.h"
+
+
+
+
+
+extern void IKDebugUI_Update_m66AB1E6A6B84AAA32BD6633FAB03C1827EEB7119 (void);
+extern void IKDebugUI__ctor_m1BB591BBEBE4E51A828AF48EBD9F8524E822DDAD (void);
+extern void TelemetriaAPI_telemetry_set_java_context_m5A96DB33F2BAA90B067307D2AD47874B392AE020 (void);
+extern void TelemetriaAPI_telemetry_initialize_m18ECDE3E53E92BD00482AA95A60F01E257576ED6 (void);
+extern void TelemetriaAPI_telemetry_record_frame_m8743F70BF80E6E44476267F50496A0A08EFC83BE (void);
+extern void TelemetriaAPI_telemetry_force_upload_m633D9A719E1E989A9D74A88FFE96756A23A0354E (void);
+extern void TelemetriaAPI_telemetry_shutdown_mA4ECC107D7ECAF5B3DAC7C58A2655257184C568D (void);
+extern void TelemetriaAPI_telemetry_get_feature_flags_mBFCC5E3E128A1995CD5EF4C40529B573250FF53E (void);
+extern void TelemetriaAPI_InyectarContextoJava_m47E0D5F2A6B998801F810BFD3EF9AB7E48143F4D (void);
+extern void TelemetriaBootstrap_TryWriteJoint_m97C10C78462976E55C548D0AD7EDCC2C248845AF (void);
+extern void TelemetriaBootstrap_GenerateSessionIdHuman_m08063A0629DCE84445FC51848847D94BA57CA0F8 (void);
+extern void TelemetriaBootstrap_Awake_mFCBB13885A4EB504021ADFB5431468B73057BBD7 (void);
+extern void TelemetriaBootstrap_OnEnable_m3EDA4D82E3FF75CFCBB91F9F81D11F6D764C968E (void);
+extern void TelemetriaBootstrap_OnDisable_mC7AFA57A38BD31CF1C7EC756F6C9C5FAE79B2EE3 (void);
+extern void TelemetriaBootstrap_OnBeforeRenderTick_m524AF961CBA7656B1B0879837A3B74A38B17BD03 (void);
+extern void TelemetriaBootstrap_Update_mB387860DAA6971096D71A1CC7FDAE216AE07BA46 (void);
+extern void TelemetriaBootstrap_OnDestroy_mBDEC6FB444B4A4E3F3F0880F5A18953AD5CFD69F (void);
+extern void TelemetriaBootstrap_OnDeviceEvent_mE80CE79E1E8A87173F0E3F3E4142B28F805831D8 (void);
+extern void TelemetriaBootstrap_AsignarDispositivos_m126A6F5C2F88526BA56B5913D18F780EE27E3FE6 (void);
+extern void TelemetriaBootstrap__ctor_mA3109892E470C191304C315E2C69D8F90147A006 (void);
+extern void Readme__ctor_m69C325C4C171DCB0312B646A9034AA91EA8C39C6 (void);
+extern void Section__ctor_m5F732533E4DFC0167D965E5F5DB332E46055399B (void);
+extern void UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mBEB95BEB954BB63E9710BBC7AD5E78C4CB0A0033 (void);
+extern void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mE70FB23ACC1EA12ABC948AA22C2E78B2D0AA39B1 (void);
+static Il2CppMethodPointer s_methodPointers[24] = 
+{
+	IKDebugUI_Update_m66AB1E6A6B84AAA32BD6633FAB03C1827EEB7119,
+	IKDebugUI__ctor_m1BB591BBEBE4E51A828AF48EBD9F8524E822DDAD,
+	TelemetriaAPI_telemetry_set_java_context_m5A96DB33F2BAA90B067307D2AD47874B392AE020,
+	TelemetriaAPI_telemetry_initialize_m18ECDE3E53E92BD00482AA95A60F01E257576ED6,
+	TelemetriaAPI_telemetry_record_frame_m8743F70BF80E6E44476267F50496A0A08EFC83BE,
+	TelemetriaAPI_telemetry_force_upload_m633D9A719E1E989A9D74A88FFE96756A23A0354E,
+	TelemetriaAPI_telemetry_shutdown_mA4ECC107D7ECAF5B3DAC7C58A2655257184C568D,
+	TelemetriaAPI_telemetry_get_feature_flags_mBFCC5E3E128A1995CD5EF4C40529B573250FF53E,
+	TelemetriaAPI_InyectarContextoJava_m47E0D5F2A6B998801F810BFD3EF9AB7E48143F4D,
+	TelemetriaBootstrap_TryWriteJoint_m97C10C78462976E55C548D0AD7EDCC2C248845AF,
+	TelemetriaBootstrap_GenerateSessionIdHuman_m08063A0629DCE84445FC51848847D94BA57CA0F8,
+	TelemetriaBootstrap_Awake_mFCBB13885A4EB504021ADFB5431468B73057BBD7,
+	TelemetriaBootstrap_OnEnable_m3EDA4D82E3FF75CFCBB91F9F81D11F6D764C968E,
+	TelemetriaBootstrap_OnDisable_mC7AFA57A38BD31CF1C7EC756F6C9C5FAE79B2EE3,
+	TelemetriaBootstrap_OnBeforeRenderTick_m524AF961CBA7656B1B0879837A3B74A38B17BD03,
+	TelemetriaBootstrap_Update_mB387860DAA6971096D71A1CC7FDAE216AE07BA46,
+	TelemetriaBootstrap_OnDestroy_mBDEC6FB444B4A4E3F3F0880F5A18953AD5CFD69F,
+	TelemetriaBootstrap_OnDeviceEvent_mE80CE79E1E8A87173F0E3F3E4142B28F805831D8,
+	TelemetriaBootstrap_AsignarDispositivos_m126A6F5C2F88526BA56B5913D18F780EE27E3FE6,
+	TelemetriaBootstrap__ctor_mA3109892E470C191304C315E2C69D8F90147A006,
+	Readme__ctor_m69C325C4C171DCB0312B646A9034AA91EA8C39C6,
+	Section__ctor_m5F732533E4DFC0167D965E5F5DB332E46055399B,
+	UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mBEB95BEB954BB63E9710BBC7AD5E78C4CB0A0033,
+	UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mE70FB23ACC1EA12ABC948AA22C2E78B2D0AA39B1,
+};
+static const int32_t s_InvokerIndices[24] = 
+{
+	19011,
+	19011,
+	26812,
+	29565,
+	30185,
+	31595,
+	31595,
+	31587,
+	31595,
+	2636,
+	29790,
+	19011,
+	19011,
+	19011,
+	19011,
+	19011,
+	19011,
+	14327,
+	19011,
+	19011,
+	19011,
+	19011,
+	31636,
+	19011,
+};
+IL2CPP_EXTERN_C const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule;
+const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule = 
+{
+	"Assembly-CSharp.dll",
+	24,
+	s_methodPointers,
+	0,
+	NULL,
+	s_InvokerIndices,
+	0,
+	NULL,
+	0,
+	NULL,
+	0,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+};
